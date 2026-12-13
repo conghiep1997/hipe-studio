@@ -1,0 +1,75 @@
+[
+  {
+    "file": "shop-profit-lite.png",
+    "source": "Niche Forge · products/shop-profit-calculator/marketing/preview/01-lite-calculator.png",
+    "basis": "Excel desktop export of Shop Profit Calculator Lite v0.1.0",
+    "sharing": "review image; no workbook copied"
+  },
+  {
+    "file": "shop-profit-pro-inputs.png",
+    "source": "Niche Forge · products/shop-profit-calculator/marketing/preview/pro-products-inputs-zoom.png",
+    "basis": "Excel export, Pro input columns",
+    "sharing": "fictional sample row"
+  },
+  {
+    "file": "shop-profit-pro-results.png",
+    "source": "Niche Forge · products/shop-profit-calculator/marketing/preview/pro-products-calculations-zoom.png",
+    "basis": "Excel export, calculated columns",
+    "sharing": "fictional sample row"
+  },
+  {
+    "file": "shop-profit-scenarios.png",
+    "source": "Niche Forge · products/shop-profit-calculator/marketing/preview/04-pro-scenarios.png",
+    "basis": "Excel desktop export",
+    "sharing": "review image"
+  },
+  {
+    "file": "budget-start-here.png",
+    "source": "Niche Forge · work/hipe-studio-irregular-income-budget-2027-rc5/qa/captures/start-here.png",
+    "basis": "RC5 capture manifest sha256 aa3b9bd9e3e18ac34633e0d3d330f601349114a9f1b458a106a19811a64f6cf2",
+    "sharing": "review capture"
+  },
+  {
+    "file": "budget-transactions.png",
+    "source": "Niche Forge · work/hipe-studio-irregular-income-budget-2027-rc5/qa/captures/transactions.png",
+    "basis": "RC5 capture manifest sha256 6701f63be4c3e9137b0ede2f1dd5d487d7dffe9a279ebd71164f75e3d221e5fc",
+    "sharing": "review capture"
+  },
+  {
+    "file": "budget-dashboard.png",
+    "source": "Niche Forge · work/hipe-studio-irregular-income-budget-2027-rc5/qa/captures/dashboard.png",
+    "basis": "RC5 capture manifest sha256 ae43963212434f4e9e852661ca1aefbbb875b697c4bbca023534a84c9eeadcfb",
+    "sharing": "review capture"
+  },
+  {
+    "file": "reelday-audition-v7.png",
+    "source": "ReelDay · docs/qa/product-demo-audition-20261212/phone-review-sheet-v7.png",
+    "basis": "ProductDemo v7 audition review sheet",
+    "sharing": "review only; distribution rights pending"
+  },
+  {
+    "file": "hipe-studio.png",
+    "source": "E:/Downloads/hipe-studio.png · ảnh do người dùng cung cấp",
+    "basis": "Ảnh logo Hipe Studio gốc; biểu tượng được đóng khung bằng CSS",
+    "sharing": "Ảnh thương hiệu do người dùng cung cấp cho showcase",
+    "role": "brand"
+  },
+  {
+    "file": "image-batch-lite.png",
+    "source": "Niche Forge · products/product-image-batch-kit/marketing/preview/01-lite-actual-app.png",
+    "basis": "Actual Lite GUI capture v1.0.0",
+    "sharing": "review image"
+  },
+  {
+    "file": "image-batch-pro.png",
+    "source": "Niche Forge · products/product-image-batch-kit/marketing/preview/02-pro-actual-app.png",
+    "basis": "Actual Pro GUI capture v1.0.0",
+    "sharing": "review image"
+  },
+  {
+    "file": "image-batch-output.png",
+    "source": "Niche Forge · products/product-image-batch-kit/marketing/preview/03-actual-resize-output.png",
+    "basis": "Actual resize/WebP output preview v1.0.0",
+    "sharing": "review image"
+  }
+]

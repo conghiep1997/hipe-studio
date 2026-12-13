@@ -1,0 +1,213 @@
+[
+  {
+    "slug": "shop-profit-calculator",
+    "name": "Shop Profit Calculator",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Bản duyệt v1.0.0",
+    "utmCampaign": "sku01-shop-profit",
+    "summary": "Tính lợi nhuận sau phí sàn, chi phí, quảng cáo và hoàn tiền trước khi chốt giá bán.",
+    "body": "Bản Lite giữ phép tính gọn trong một trang; Pro mở rộng sang danh mục và kịch bản. Ảnh là bản xuất từ bảng tính Excel thật. Mẫu tương tác bên dưới tính ở trình duyệt và không lưu dữ liệu.",
+    "media": [
+      "shop-profit-lite.png",
+      "shop-profit-pro-inputs.png",
+      "shop-profit-pro-results.png",
+      "shop-profit-scenarios.png"
+    ],
+    "demoKind": "shop-profit",
+    "cta": "Thử với số liệu mẫu"
+  },
+  {
+    "slug": "irregular-income-budget-2027",
+    "name": "2027 Irregular Income Budget & Cash-Flow Buffer",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Bản duyệt RC5",
+    "summary": "Lập ngân sách theo thu nhập thất thường và theo dõi khoản dự phòng an toàn.",
+    "body": "Quy trình xem đi theo đúng thứ tự trong bảng tính: bắt đầu với cấu hình, ghi giao dịch, rồi đọc Dashboard. Số liệu hiển thị là mẫu duyệt; chú ý safe-to-spend và reserve runway.",
+    "media": [
+      "budget-start-here.png",
+      "budget-transactions.png",
+      "budget-dashboard.png"
+    ],
+    "cta": "Xem quy trình lập ngân sách"
+  },
+  {
+    "slug": "product-listing-ai-playbook",
+    "name": "Product Listing AI Playbook",
+    "group": "Concept đang phát triển",
+    "stage": "Concept",
+    "summary": "Biến bản mô tả sản phẩm thành nội dung đăng bán, rồi kiểm tra các khẳng định trước khi đăng.",
+    "body": "Điền thông tin sản phẩm để soạn prompt đăng bán và danh sách khẳng định cần kiểm tra. Bản xem trước dùng mẫu có sẵn, không gọi AI hay gửi dữ liệu.",
+    "demoTitle": "Mô tả → nội dung → kiểm tra khẳng định",
+    "example": [
+      "Đầu vào: tệp PDF tĩnh, không chỉnh sửa, 12 trang lập kế hoạch tuần; khổ A4 và US Letter.",
+      "Tiêu đề nháp: Bộ lập kế hoạch tuần dạng PDF, 12 trang, khổ A4 và US Letter.",
+      "Mô tả nháp: Tải tệp PDF 12 trang để in hoặc xem bằng phần mềm đọc PDF; tệp không chỉnh sửa được.",
+      "Cần kiểm tra: khả năng dùng với ứng dụng ghi chú chưa được xác nhận."
+    ],
+    "cta": "Xem ví dụ nội dung đăng bán"
+  },
+  {
+    "slug": "product-image-batch-kit",
+    "name": "Product Image Batch Kit",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Bản duyệt v1.0.0",
+    "utmCampaign": "sku03-image-batch",
+    "summary": "Resize, nén, chuyển WebP và đổi tên hàng loạt ảnh sản phẩm trên Windows (GUI + CLI).",
+    "body": "Bản Lite hỗ trợ resize hàng loạt; Pro bổ sung nén, chuyển WebP, đổi tên theo mẫu và preview trước khi xuất. Ảnh dưới đây chụp trực tiếp từ ứng dụng và kết quả chạy thực tế.",
+    "demoTitle": "Luồng xử lý thực tế (v1.0.0)",
+    "example": [
+      "Chọn thư mục ảnh đầu vào (hỗ trợ Unicode, giữ nguyên ảnh gốc)",
+      "Preview kế hoạch đổi tên và kích thước trước khi chạy",
+      "Xuất sang thư mục riêng, báo cáo số lượng thành công/bỏ qua/lỗi"
+    ],
+    "media": [
+      "image-batch-lite.png",
+      "image-batch-pro.png",
+      "image-batch-output.png"
+    ],
+    "cta": "Xem giao diện & kết quả mẫu"
+  },
+  {
+    "slug": "n8n-content-research-pack",
+    "name": "n8n Content Research Pack",
+    "group": "Concept đang phát triển",
+    "stage": "Concept",
+    "summary": "Thu thập RSS và gom ý tưởng thành bảng nghiên cứu có thể biên tập.",
+    "body": "Bản ghi minh họa, không phải dữ liệu nghiên cứu thực tế. Quy trình đọc nguồn tin, chuẩn hóa tiêu đề và nguồn, sau đó đưa bản tóm tắt vào bảng chờ biên tập.",
+    "demoTitle": "Một bản ghi minh họa",
+    "example": [
+      "RSS · maker.example / “Ba cách chụp sản phẩm số”",
+      "Chủ đề: hình ảnh sản phẩm",
+      "Trạng thái: chờ biên tập"
+    ],
+    "cta": "Xem luồng nghiên cứu"
+  },
+  {
+    "slug": "freelancer-delivery-os",
+    "name": "Freelancer Delivery OS",
+    "group": "Concept đang phát triển",
+    "stage": "Concept",
+    "summary": "Theo dõi một dự án dịch vụ từ khách hàng đến bàn giao và hóa đơn.",
+    "body": "Tình huống giả lập cho thấy các đối tượng kết nối với nhau, không phải dữ liệu khách hàng thật.",
+    "demoTitle": "Dự án mẫu · giả lập",
+    "example": [
+      "Khách hàng: An Studio",
+      "Dự án: bộ nhận diện cửa hàng",
+      "Công việc: duyệt 3 phương án → bàn giao → hóa đơn"
+    ],
+    "cta": "Xem dự án mẫu"
+  },
+  {
+    "slug": "indie-launch-directory",
+    "name": "Indie Launch Directory",
+    "group": "Concept đang phát triển",
+    "stage": "Concept",
+    "summary": "Cấu trúc danh mục ra mắt sản phẩm độc lập; hiện CSV mới có hàng tiêu đề.",
+    "body": "Chưa có bản ghi. Các trường dự kiến giải thích danh mục cần thu thập, không giả vờ có sản phẩm đã được niêm yết.",
+    "demoTitle": "Các cột hiện có",
+    "example": [
+      "name — tên sản phẩm",
+      "url — trang sản phẩm",
+      "category — nhóm",
+      "launch_date — ngày ra mắt",
+      "description — giới thiệu ngắn"
+    ],
+    "cta": "Xem cấu trúc danh mục"
+  },
+  {
+    "slug": "table-to-csv-extension",
+    "name": "Table to CSV Extension",
+    "group": "Concept đang phát triển",
+    "stage": "Concept",
+    "summary": "Chuyển bảng HTML đang xem thành CSV có thể tải về.",
+    "body": "Thử chọn cột từ bảng HTML mẫu, xem và sao chép CSV ngay trong trình duyệt. Ô có thể bị hiểu là công thức được thêm dấu nháy đơn trước khi xuất.",
+    "demoTitle": "Bảng HTML · dữ liệu minh họa",
+    "table": [
+      [
+        "Tên",
+        "Giá",
+        "Tình trạng"
+      ],
+      [
+        "Bộ lập kế hoạch tuần",
+        "$12",
+        "Có sẵn"
+      ],
+      [
+        "Bộ icon",
+        "$8",
+        "Bản nháp"
+      ],
+      [
+        "=1+1",
+        "$0",
+        "Mẫu kiểm tra công thức"
+      ]
+    ],
+    "cta": "Xem ví dụ xuất CSV"
+  },
+  {
+    "slug": "commerce-outline-icons",
+    "name": "Commerce Outline Icons",
+    "group": "Concept đang phát triển",
+    "stage": "Concept",
+    "summary": "Bộ icon nét mảnh dự kiến cho các giao diện thương mại điện tử.",
+    "body": "Danh mục dự thảo được chia theo tác vụ mua sắm; đây là nhóm chủ đề dự kiến, chưa phải gói icon phát hành.",
+    "demoTitle": "Nhóm icon dự kiến",
+    "example": [
+      "Khám phá: tìm kiếm · danh mục · bộ lọc",
+      "Giao dịch: giỏ hàng · thanh toán · vận chuyển",
+      "Quản lý: đơn hàng · hoàn tiền · tồn kho"
+    ],
+    "cta": "Xem danh mục dự kiến"
+  },
+  {
+    "slug": "creator-desk-sfx",
+    "name": "Creator Desk SFX",
+    "group": "Concept đang phát triển",
+    "stage": "Concept",
+    "summary": "Danh mục âm thanh giao diện cho các khoảnh khắc làm việc của người sáng tạo.",
+    "body": "Chưa có tệp âm thanh trong bản duyệt. Danh mục mô tả tình huống sử dụng dự kiến.",
+    "demoTitle": "Tình huống sử dụng dự kiến",
+    "example": [
+      "Lưu thành công",
+      "Hoàn tất xuất tệp",
+      "Nhắc quay lại bản nháp"
+    ],
+    "cta": "Xem danh mục dự kiến"
+  },
+  {
+    "slug": "digital-download-starter",
+    "name": "Digital Download Starter",
+    "group": "Concept đang phát triển",
+    "stage": "Concept",
+    "summary": "Mô tả luồng từ thanh toán đến cấp quyền tải cho sản phẩm số.",
+    "body": "Sơ đồ là tình huống minh họa trạng thái đơn; chưa kết nối cổng thanh toán hay kho tệp.",
+    "demoTitle": "Đơn mẫu · giả lập",
+    "example": [
+      "Thanh toán hoàn tất",
+      "Đơn xác nhận",
+      "Quyền tải được cấp",
+      "Email hướng dẫn gửi"
+    ],
+    "cta": "Xem luồng giao hàng số"
+  },
+  {
+    "slug": "reelday-studio",
+    "name": "ReelDay Studio",
+    "group": "Công cụ liên quan",
+    "stage": "Ứng dụng cục bộ",
+    "summary": "Studio cục bộ để tạo tác vụ video, theo dõi tiến trình và nhận MP4.",
+    "body": "Luồng chạy tại máy: nhập chủ đề, dựng video, kiểm tra tác vụ và xem hoặc tải MP4. Ảnh là bảng ảnh của bản thử nghiệm v7; hiện chỉ phục vụ duyệt, giọng chưa được thông qua và quyền phân phối vẫn đang chờ.",
+    "media": [
+      "reelday-audition-v7.png"
+    ],
+    "demoTitle": "Luồng dựng video",
+    "example": [
+      "Nhập chủ đề vào ReelDay Studio đang chạy cục bộ",
+      "Tạo tác vụ và đợi dựng hoàn tất",
+      "Xem hoặc tải MP4 để duyệt trước khi tự đăng"
+    ],
+    "cta": "Xem quy trình dựng video"
+  }
+]

@@ -1,0 +1,9 @@
+case_id,units,list_price,unit_cost,discount_rate,fee_rate,fixed_fee,shipping,refunds,ad_spend,expected_gross_sales,expected_discount,expected_net_sales,expected_variable_fee,expected_profit,expected_margin,expected_break_even_units
+profit,10,25,8,0,0.10,2,5,0,20,250,0,250,25,118,0.4720,2
+loss,5,20,12,0,0.08,1,4,0,30,100,0,100,8,-3,-0.0300,6
+break_even,10,20,10,0,0.05,0,0,0,50,200,0,200,10,40,0.2000,6
+zero_units,0,20,10,0,0.05,2,5,0,0,0,0,0,0,-7,,1
+deep_discount,3,100,20,0.80,0.10,5,6,0,10,300,240,60,6,-27,-0.4500,
+fixed_fee,2,50,15,0,0,8,4,0,0,100,0,100,0,58,0.5800,1
+ads,4,30,10,0,0.05,0,0,0,25,120,0,120,6,49,0.4083,2
+refunds,6,40,15,0.10,0.06,3,12,20,15,240,24,216,12.96,63.04,0.2919,3
