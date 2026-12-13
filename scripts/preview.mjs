@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../dist');
-const types = { '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.mjs':'text/javascript; charset=utf-8', '.png':'image/png', '.jpg':'image/jpeg', '.woff2':'font/woff2' };
+const types = { '.xml':'application/xml; charset=utf-8', '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.mjs':'text/javascript; charset=utf-8', '.png':'image/png', '.jpg':'image/jpeg', '.woff2':'font/woff2' };
 const server = createServer(async (request, response) => {
   let pathname;
   try { pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname); }
@@ -20,7 +20,7 @@ const server = createServer(async (request, response) => {
     response.end(await readFile(file));
   } catch {
     response.writeHead(404, { 'content-type':'text/html; charset=utf-8' });
-    response.end(await readFile(path.join(root,'404.html')));
+    response.end(await readFile(path.join(root, (['vi','es','pt','fr','de','ja','ko','zh-cn','hi'].includes(pathname.split('/')[1]) ? pathname.split('/')[1] + '/404.html' : '404.html'))));
   }
 });
 server.listen(Number(process.env.PORT || 4173), '127.0.0.1', () => console.log(`Preview: http://127.0.0.1:${server.address().port}`));

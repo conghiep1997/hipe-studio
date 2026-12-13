@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import { once } from 'node:events';
+import { locales } from '../src/i18n.mjs';
 
 const products = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
 const manifest = JSON.parse(await readFile(new URL('../content/media-sources.json', import.meta.url), 'utf8'));
@@ -25,12 +26,22 @@ try {
   const home = await fetch(`${address}/`);
   assert.equal(home.status, 200);
   assert.match(await home.text(), /Shop Profit Calculator/);
-  for (const product of products) {
-    const response = await fetch(`${address}/products/${product.slug}/`);
-    assert.equal(response.status, 200, product.slug);
-    const html = await response.text();
-    assert.ok(html.includes(product.name.replaceAll('&','&amp;')), `${product.slug}: missing title`);
+  for (const locale of locales) {
+    const prefix = locale === 'en' ? '' : `/${locale.toLowerCase()}`;
+    const localizedHome = await fetch(`${address}${prefix}/`);
+    assert.equal(localizedHome.status, 200);
+    assert.ok((await localizedHome.text()).includes(`<html lang="${locale}">`));
+    for (const product of products) {
+      const response = await fetch(`${address}${prefix}/products/${product.slug}/`);
+      assert.equal(response.status, 200, product.slug);
+      const html = await response.text();
+      assert.ok(html.includes(product.name.replaceAll('&','&amp;')), `${product.slug}: missing title`);
+    }
   }
+  const sitemap = await fetch(`${address}/sitemap.xml`);
+  assert.equal(sitemap.status, 200);
+  assert.match(sitemap.headers.get('content-type'), /^application\/xml/);
+  assert.equal(((await sitemap.text()).match(/<loc>/g) || []).length, (products.length + 1) * locales.length);
   for (const {file} of manifest) {
     const response = await fetch(`${address}/media/${file}`);
     assert.equal(response.status, 200, file);
@@ -38,15 +49,18 @@ try {
     assert.ok((await response.arrayBuffer()).byteLength > 0, `${file}: empty media`);
   }
   const missing = await fetch(`${address}/not-a-product/`);
-  for (const module of ['product-page.mjs', 'product-demos.mjs', 'shop-profit-demo.mjs', 'shop-profit.mjs']) {
+  for (const module of ['product-page.mjs', 'product-demos.mjs', 'shop-profit-demo.mjs', 'shop-profit.mjs', 'i18n.mjs', 'translations-en.mjs', 'translations-extra.mjs']) {
     const response = await fetch(`${address}/${module}`);
     assert.equal(response.status, 200, module);
     assert.match(response.headers.get('content-type'), /^text\/javascript/);
     assert.ok((await response.text()).length > 0, `${module}: empty browser module`);
   }
   assert.equal(missing.status, 404);
-  assert.match(await missing.text(), /Không tìm thấy/);
-  console.log(`HTTP smoke passed: home, ${products.length} direct routes, ${manifest.length} media, and 404.`);
+  assert.match(await missing.text(), /Not found/);
+  const missingVi = await fetch(`${address}/vi/not-a-product/`);
+  assert.equal(missingVi.status, 404);
+  assert.match(await missingVi.text(), /Không tìm thấy/);
+  console.log(`HTTP smoke passed: both homepages, ${products.length * locales.length} direct routes, sitemap, ${manifest.length} media, and localized 404s.`);
 } finally {
   child.kill();
   if (child.exitCode === null && child.signalCode === null) await once(child, 'exit');

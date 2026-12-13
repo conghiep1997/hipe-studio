@@ -1,0 +1,244 @@
+// Vietnamese is the source copy. Keys stay stable so the original text is preserved.
+export const english = Object.fromEntries(`
+Công cụ số cho người làm độc lập|Digital tools for independent workers
+Chuyển đến nội dung chính|Skip to main content
+Sản phẩm số giúp người làm độc lập hiểu tiền, chuẩn bị nội dung và hoàn tất công việc thường ngày.|Digital products that help independent workers understand their finances, prepare content, and finish everyday tasks.
+Công cụ nhỏ, việc làm rõ ràng.|Small tools. Clear tasks.
+Khám phá sản phẩm|Explore products
+Sản phẩm có sẵn|Available products
+Có sẵn trên Whop|Available on Whop
+Mua trên Whop|Buy on Whop
+Sản phẩm đang duyệt|Products in review
+Concept đang phát triển|Concepts in development
+Công cụ liên quan|Related tools
+Sản phẩm|Products
+Bản duyệt v1.0.0|Review v1.0.0
+Bản duyệt RC5|Review RC5
+Số liệu mẫu từ bảng tính|Sample spreadsheet data
+Tính lợi nhuận sau phí sàn, chi phí, quảng cáo và hoàn tiền trước khi chốt giá bán.|Calculate profit after platform fees, costs, advertising, and refunds before setting your price.
+lợi nhuận sau chi phí|profit after costs
+47.2% biên · hòa vốn 2 đơn vị|47.2% margin · break even at 2 units
+Thử với số liệu mẫu|Try the sample calculator
+Mở ảnh lớn trong tab mới:|Open full image in a new tab:
+Mở ảnh lớn (tab mới)|Open full image (new tab)
+Bản Lite v0.1.0 · ảnh xuất trực tiếp từ Excel|Lite v0.1.0 · exported directly from Excel
+Lập ngân sách theo thu nhập thất thường và theo dõi khoản dự phòng an toàn.|Budget for irregular income and track your cash buffer.
+Xem quy trình lập ngân sách|Explore the budgeting workflow
+Ý tưởng và concept|Ideas and concepts
+ý tưởng đang phát triển|ideas in development
+Biến bản mô tả sản phẩm thành nội dung đăng bán, rồi kiểm tra các khẳng định trước khi đăng.|Turn a product brief into listing copy, then check its claims before publishing.
+Thu thập RSS và gom ý tưởng thành bảng nghiên cứu có thể biên tập.|Collect RSS feeds and organize ideas into an editable research table.
+Theo dõi một dự án dịch vụ từ khách hàng đến bàn giao và hóa đơn.|Track a service project from client intake to delivery and invoicing.
+Cấu trúc danh mục ra mắt sản phẩm độc lập; hiện CSV mới có hàng tiêu đề.|A directory structure for independent product launches; the CSV currently contains only column headers.
+Chuyển bảng HTML đang xem thành CSV có thể tải về.|Convert an HTML table into a downloadable CSV file.
+Bộ icon nét mảnh dự kiến cho các giao diện thương mại điện tử.|A planned outline icon set for ecommerce interfaces.
+Danh mục âm thanh giao diện cho các khoảnh khắc làm việc của người sáng tạo.|A catalog of interface sounds for everyday creative work.
+Mô tả luồng từ thanh toán đến cấp quyền tải cho sản phẩm số.|A workflow from payment to download access for digital products.
+Chạy trên máy cá nhân|Runs on your computer
+Ứng dụng cục bộ|Local application
+Studio cục bộ để tạo tác vụ video, theo dõi tiến trình và nhận MP4.|A local studio for creating video jobs, tracking progress, and receiving MP4 files.
+ Sơ đồ bên cạnh minh họa luồng sử dụng.| The diagram illustrates the workflow.
+Xem quy trình dựng video|Explore the video workflow
+Luồng minh họa|Example workflow
+Tạo tác vụ|Create a job
+Nhập chủ đề|Enter a topic
+Dựng video|Render video
+Theo dõi tiến trình|Track progress
+Nhận MP4|Get the MP4
+Xem và duyệt|Watch and review
+Bản duyệt cục bộ · 12 sản phẩm|Hipe Studio · 12 products
+Hipe Studio, trang chủ|Hipe Studio, home
+Điều hướng chính|Main navigation
+Ảnh Excel thật của Shop Profit Calculator Lite|Actual Excel screenshot of Shop Profit Calculator Lite
+Luồng ReelDay minh họa|Example ReelDay workflow
+Không tìm thấy trang|Page not found
+Trang này chưa có trong danh mục.|This page is not in the catalog.
+404 · Không tìm thấy|404 · Not found
+Địa chỉ có thể đã thay đổi hoặc chưa được thêm vào bản duyệt.|The address may have changed or has not yet been added to the showcase.
+Về trang chủ Hipe Studio|Return to Hipe Studio home
+← Về danh mục sản phẩm|← Back to products
+Bản Lite giữ phép tính gọn trong một trang; Pro mở rộng sang danh mục và kịch bản. Ảnh là bản xuất từ bảng tính Excel thật. Mẫu tương tác bên dưới tính ở trình duyệt và không lưu dữ liệu.|Lite keeps the calculation on one page; Pro adds a product catalog and scenarios. The images come from real Excel spreadsheets. The interactive sample runs in your browser without saving data.
+Thay số để xem lợi nhuận|Change the numbers to see your profit
+Đặt lại mẫu|Reset sample
+Số liệu chỉ nằm trong trang này. Vận chuyển là tổng khoản của cả lô, không phải chi phí cho từng đơn vị. Công thức trừ phí sàn, giá vốn và các khoản chi đã nhập.|Your numbers stay on this page. Shipping is the total for the batch. The formula subtracts platform fees, product costs, and the expenses you enter.
+Giá và đơn hàng|Pricing and orders
+Số đơn vị|Units
+Giá niêm yết mỗi đơn vị ($)|List price per unit ($)
+Giảm giá (%)|Discount (%)
+Chi phí theo đơn vị|Per-unit costs
+Chi phí mỗi đơn vị ($)|Cost per unit ($)
+Phí sàn (%)|Platform fee (%)
+Chi phí cho cả lô|Batch costs
+Phí cố định ($)|Fixed fee ($)
+Vận chuyển (tổng cho lô, $)|Shipping (batch total, $)
+Hoàn tiền ($)|Refunds ($)
+Quảng cáo ($)|Advertising ($)
+Lợi nhuận sau chi phí|Profit after costs
+Biên lợi nhuận|Profit margin
+Điểm hòa vốn|Break-even point
+đơn vị|units
+Theo công thức bảng tính: lợi nhuận = doanh thu sau giảm giá − phí biến đổi − chi phí đơn vị − phí cố định − vận chuyển − hoàn tiền − quảng cáo.|Spreadsheet formula: profit = sales after discounts − variable fees − unit costs − fixed fees − shipping − refunds − advertising.
+Pro · mẫu giả lập: 10 đơn vị, giá $25 và chi phí đơn vị $8|Pro · sample: 10 units, $25 price, and $8 unit cost
+Pro · cùng dòng mẫu: lợi nhuận $118, biên 47.2%, hòa vốn 2 đơn vị|Pro · same sample: $118 profit, 47.2% margin, break even at 2 units
+Pro · kịch bản tính trong Excel: tăng giá lên $27.50 cho lợi nhuận $140.50; giảm giá 15% cho $84.25|Pro · Excel scenarios: raising the price to $27.50 gives $140.50 profit; a 15% discount gives $84.25
+Quan tâm bản Lite?|Interested in Lite?
+ — để lại email trong bản demo.| — try the demo email form.
+Biểu mẫu chỉ kiểm tra trên trang này. Email không được gửi hay lưu; chưa đăng ký nhận tin hoặc gửi bản Lite.|This form validates only on this page. Your email is neither sent nor saved; it does not subscribe you or deliver Lite.
+Tôi muốn nhận thông tin bản Lite khi có bản phát hành.|I would like updates when Lite is released.
+Thử đăng ký bản Lite|Try the Lite signup demo
+Bật JavaScript để kiểm tra biểu mẫu. Không có email nào được gửi.|Enable JavaScript to validate the form. No email is sent.
+← Trang chủ|← Home
+Mở một concept|Explore a concept
+Cận cảnh vùng nhập liệu trong bảng Pro Products|Close-up of the Pro Products input area
+Kết quả tính toán trong bảng Pro Products|Calculation results in the Pro Products sheet
+Các kịch bản tính toán trong workbook Pro|Calculation scenarios in the Pro workbook
+Điều hướng sản phẩm|Product navigation
+Quy trình xem đi theo đúng thứ tự trong bảng tính: bắt đầu với cấu hình, ghi giao dịch, rồi đọc Dashboard. Số liệu hiển thị là mẫu duyệt; chú ý safe-to-spend và reserve runway.|Follow the spreadsheet workflow: configure your budget, record transactions, then read the Dashboard. These are review samples; pay attention to safe-to-spend and reserve runway.
+Ba bước đọc bản duyệt RC5|Explore the workflow in three steps
+Thiết lập kỳ ngân sách, nguồn thu và khoản dự phòng mục tiêu. Mẫu kiểm tra khoản còn lại sau cam kết là $800 trong tháng 1 và $625 trong tháng 2 sau một tháng không có khoản thu (ô January G và February G).|Set the budget period, income sources, and target reserve. The sample shows $800 left after commitments in January and $625 in February after a month without income (January G and February G).
+Hipe Studio RC5 · ảnh chụp từ Excel · dữ liệu mẫu. Mở ảnh đầy đủ trong tab mới.|Hipe Studio · Excel screenshot · sample data. Open the full image in a new tab.
+Ghi các khoản thu chi theo ngày để số dư luôn có ngữ cảnh. Sáu giao dịch mẫu gồm khoản thu $2,000, chi thiết yếu $900, chi linh hoạt $300 và các khoản chuyển dự phòng.|Record income and expenses by date to give each balance context. Six sample transactions include $2,000 income, $900 essentials, $300 flexible spending, and reserve transfers.
+Đọc khoản có thể dùng sau cam kết và thời gian dự phòng. Bảng mẫu hiển thị $625 có thể dùng, $250 quỹ dự phòng và 0.6 tháng dự phòng.|Review available funds after commitments and how long the reserve will last. The sample shows $625 safe to spend, a $250 reserve, and 0.6 months of runway.
+Có thể dùng|Safe to spend
+Quỹ dự phòng|Reserve buffer
+Thời gian dự phòng|Reserve runway
+0.6 tháng|0.6 months
+ là khoản có thể dùng sau các cam kết; | is the amount available after commitments;\x20
+ cho biết quỹ dự phòng còn đủ bao lâu theo mức chi mẫu.| shows how long the reserve will last at the sample spending rate.
+Start Here RC5 hướng dẫn nhập kỳ và mục tiêu; kiểm tra mẫu January G $800, February G $625.|Start Here: set the period and goals; sample checks show January G $800 and February G $625.
+Transactions RC5 với sáu giao dịch mẫu tháng 1–2/2027, gồm khoản thu, chi thiết yếu, chi linh hoạt và chuyển quỹ dự phòng.|Transactions: six sample transactions for January–February 2027, including income, essential and flexible spending, and reserve transfers.
+Dashboard RC5: safe-to-spend $625, reserve buffer $250, runway 0.6 tháng và biểu đồ dòng tiền mẫu.|Dashboard: $625 safe to spend, $250 reserve buffer, 0.6 months of runway, and a sample cash-flow chart.
+← Về danh mục concept|← Back to concepts
+Điền thông tin sản phẩm để soạn prompt đăng bán và danh sách khẳng định cần kiểm tra. Bản xem trước dùng mẫu có sẵn, không gọi AI hay gửi dữ liệu.|Enter product details to draft a listing prompt and a checklist of claims to verify. The preview uses a template without calling AI or sending data.
+Xem ví dụ nội dung đăng bán|Explore the listing example
+Soạn prompt đăng bán|Draft a product listing prompt
+Thay thông tin để xem prompt dùng với công cụ AI của bạn. Bản xem trước ghép từ mẫu, không gọi AI và không gửi dữ liệu.|Edit the details to preview a prompt for your AI tool. This preview uses a template without calling AI or sending data.
+Tên sản phẩm|Product name
+Thông tin đã biết|Known facts
+PDF tĩnh, không chỉnh sửa; 12 trang; khổ A4 và US Letter. Khả năng dùng với ứng dụng ghi chú chưa được xác nhận.|Static, non-editable PDF; 12 pages; A4 and US Letter. Compatibility with note-taking apps is unconfirmed.
+Khách hàng|Audience
+Giọng văn|Tone
+Rõ ràng|Clear
+Thân thiện|Friendly
+Ngắn gọn|Concise
+Prompt xem trước|Prompt preview
+Sao chép prompt|Copy prompt
+Bật JavaScript để xem prompt tương tác.|Enable JavaScript for the interactive prompt preview.
+Xem sản phẩm đang duyệt|Explore products in review
+Bộ lập kế hoạch tuần|Weekly planner
+Người làm việc độc lập|Independent workers
+Resize, nén, chuyển WebP và đổi tên hàng loạt ảnh sản phẩm trên Windows (GUI + CLI).|Batch resize, compress, convert to WebP, and rename product images on Windows (GUI + CLI).
+Bản Lite hỗ trợ resize hàng loạt; Pro bổ sung nén, chuyển WebP, đổi tên theo mẫu và preview trước khi xuất. Ảnh dưới đây chụp trực tiếp từ ứng dụng và kết quả chạy thực tế.|Lite supports batch resizing; Pro adds compression, WebP conversion, pattern-based renaming, and an export preview. The images below show the actual application and its output.
+Xem giao diện &amp; kết quả mẫu|See the interface &amp; sample output
+Xem giao diện & kết quả mẫu|See the interface & sample output
+Lite · chọn thư mục đầu vào/đầu ra và preview tên file|Lite · select input/output folders and preview filenames
+Pro · thêm nén, chuyển WebP và đổi tên theo mẫu|Pro · compression, WebP conversion, and pattern-based renaming
+Kết quả thực tế · giữ nguyên ảnh gốc, báo cáo chi tiết từng file|Actual output · originals preserved, with a detailed per-file report
+Luồng xử lý thực tế (v1.0.0)|Actual processing workflow
+Luồng mẫu|Sample workflow
+Chọn thư mục ảnh đầu vào (hỗ trợ Unicode, giữ nguyên ảnh gốc)|Choose an input folder (Unicode supported; originals preserved)
+Preview kế hoạch đổi tên và kích thước trước khi chạy|Preview filenames and dimensions before running
+Xuất sang thư mục riêng, báo cáo số lượng thành công/bỏ qua/lỗi|Export to a separate folder with counts for successful, skipped, and failed files
+Giao diện Product Image Batch Kit Lite v1.0.0|Product Image Batch Kit Lite interface
+Giao diện Product Image Batch Kit Pro v1.0.0|Product Image Batch Kit Pro interface
+Kết quả xử lý ảnh thực tế từ Product Image Batch Kit|Actual image output from Product Image Batch Kit
+Bản ghi minh họa, không phải dữ liệu nghiên cứu thực tế. Quy trình đọc nguồn tin, chuẩn hóa tiêu đề và nguồn, sau đó đưa bản tóm tắt vào bảng chờ biên tập.|An illustrative record using sample research data. The workflow reads feeds, standardizes titles and sources, and queues summaries for editing.
+Xem luồng nghiên cứu|Explore the research workflow
+Một bản ghi minh họa|A sample record
+Minh họa giả lập|Simulated example
+RSS · maker.example / “Ba cách chụp sản phẩm số”|RSS · maker.example / “Three ways to photograph digital products”
+Chủ đề: hình ảnh sản phẩm|Topic: product photography
+Trạng thái: chờ biên tập|Status: awaiting editing
+Tình huống giả lập cho thấy các đối tượng kết nối với nhau, không phải dữ liệu khách hàng thật.|A simulated scenario shows how the records connect, using fictional client data.
+Xem dự án mẫu|Explore the sample project
+Dự án mẫu · giả lập|Sample project · simulated
+Khách hàng: An Studio|Client: An Studio
+Dự án: bộ nhận diện cửa hàng|Project: shop brand identity
+Công việc: duyệt 3 phương án → bàn giao → hóa đơn|Tasks: review 3 options → delivery → invoice
+Chưa có bản ghi. Các trường dự kiến giải thích danh mục cần thu thập, không giả vờ có sản phẩm đã được niêm yết.|There are no records yet. These planned fields describe the data to collect; no products have been listed.
+Xem cấu trúc danh mục|Explore the directory structure
+Các cột hiện có|Current columns
+name — tên sản phẩm|name — product name
+url — trang sản phẩm|url — product page
+category — nhóm|category — category
+launch_date — ngày ra mắt|launch_date — launch date
+description — giới thiệu ngắn|description — short introduction
+Thử chọn cột từ bảng HTML mẫu, xem và sao chép CSV ngay trong trình duyệt. Ô có thể bị hiểu là công thức được thêm dấu nháy đơn trước khi xuất.|Select columns from the sample HTML table, then preview and copy CSV in your browser. Cells that could be interpreted as formulas are prefixed with an apostrophe before export.
+Xem ví dụ xuất CSV|Try the CSV export example
+Chọn cột, xem CSV|Select columns and preview CSV
+Bảng HTML mẫu. Dấu nháy đơn được thêm trước ô có thể bị bảng tính hiểu là công thức, kể cả tiêu đề.|Sample HTML table. An apostrophe is added before any cell that a spreadsheet could interpret as a formula, including headers.
+Dữ liệu minh họa để chuyển sang CSV|Sample data for CSV conversion
+Tình trạng|Status
+Tên|Name
+Giá|Price
+Có sẵn|Available
+Bộ icon|Icon set
+Bản nháp|Draft
+Mẫu kiểm tra công thức|Formula test sample
+Cột xuất (theo thứ tự trong bảng)|Export columns (in table order)
+CSV có bảo vệ công thức|CSV with formula protection
+Sao chép CSV|Copy CSV
+Bật JavaScript để chọn cột và xem CSV.|Enable JavaScript to select columns and preview CSV.
+Bảng HTML mẫu, cuộn ngang để xem|Sample HTML table; scroll horizontally to explore
+Danh mục dự thảo được chia theo tác vụ mua sắm; đây là nhóm chủ đề dự kiến, chưa phải gói icon phát hành.|The draft catalog is organized by shopping tasks. These are planned categories; the icon pack has not been released.
+Xem danh mục dự kiến|Explore the planned catalog
+Nhóm icon dự kiến|Planned icon categories
+Khám phá: tìm kiếm · danh mục · bộ lọc|Discovery: search · categories · filters
+Giao dịch: giỏ hàng · thanh toán · vận chuyển|Transactions: cart · checkout · shipping
+Quản lý: đơn hàng · hoàn tiền · tồn kho|Management: orders · refunds · inventory
+Chưa có tệp âm thanh trong bản duyệt. Danh mục mô tả tình huống sử dụng dự kiến.|This review has no audio files yet. The catalog describes planned use cases.
+Tình huống sử dụng dự kiến|Planned use cases
+Lưu thành công|Saved successfully
+Hoàn tất xuất tệp|Export complete
+Nhắc quay lại bản nháp|Reminder to return to a draft
+Sơ đồ là tình huống minh họa trạng thái đơn; chưa kết nối cổng thanh toán hay kho tệp.|The diagram illustrates order states. No payment gateway or file storage is connected.
+Xem luồng giao hàng số|Explore digital delivery
+Đơn mẫu · giả lập|Sample order · simulated
+Thanh toán hoàn tất|Payment complete
+Đơn xác nhận|Order confirmed
+Quyền tải được cấp|Download access granted
+Email hướng dẫn gửi|Instructions emailed
+← Về công cụ liên quan|← Back to related tools
+Luồng chạy tại máy: nhập chủ đề, dựng video, kiểm tra tác vụ và xem hoặc tải MP4. Ảnh là bảng ảnh của bản thử nghiệm v7; hiện chỉ phục vụ duyệt, giọng chưa được thông qua và quyền phân phối vẫn đang chờ.|Local workflow: enter a topic, render video, check the job, and watch or download an MP4. The image is a contact sheet from the v7 trial, provided for review only. Voice approval and distribution rights are pending.
+Quy trình minh họa|Illustrative workflow
+Đây là sơ đồ minh họa luồng làm việc, không phải ảnh giao diện.|This diagram illustrates the workflow; it is not an interface screenshot.
+Bản thử nghiệm v7 · chỉ dùng để duyệt · quyền phân phối đang chờ|Trial v7 · review only · distribution rights pending
+Luồng dựng video|Video rendering workflow
+Nhập chủ đề vào ReelDay Studio đang chạy cục bộ|Enter a topic in your locally running ReelDay Studio
+Tạo tác vụ và đợi dựng hoàn tất|Create a job and wait for rendering to finish
+Xem hoặc tải MP4 để duyệt trước khi tự đăng|Watch or download the MP4 for review before publishing it yourself
+Bảng ảnh thử nghiệm ReelDay audition v7|ReelDay audition v7 trial contact sheet
+Đã sao chép.|Copied.
+Chưa sao chép được. Nội dung đã chọn; dùng Ctrl+C hoặc ⌘C để sao chép.|Copy failed. The text is selected; use Ctrl+C or ⌘C to copy it.
+Chọn ít nhất một cột để tạo CSV.|Select at least one column to generate CSV.
+Prompt đã cập nhật. Kiểm tra các khẳng định trước khi đăng bán.|Prompt updated. Check all claims before publishing your listing.
+Nhập tên sản phẩm và thông tin đã biết để tạo prompt.|Enter a product name and known facts to generate a prompt.
+Email hợp lệ. Đã hoàn tất bản demo; email chưa được gửi hay lưu và bạn chưa đăng ký nhận tin.|Valid email. Demo complete; your email has not been sent or saved, and you have not been subscribed.
+Nhập email hợp lệ, ví dụ ban@example.com.|Enter a valid email, such as you@example.com.
+ban@example.com|you@example.com
+Xác nhận bạn muốn nhận thông tin bản Lite.|Confirm that you would like Lite updates.
+Không xác định khi doanh thu bằng 0.|Undefined when revenue is zero.
+Không thể hòa vốn với giá và chi phí này.|Break-even is impossible at this price and cost.
+Đã đặt lại số liệu mẫu.|Sample values reset.
+Kết quả đã cập nhật.|Results updated.
+Sửa trường được đánh dấu để xem kết quả.|Correct the highlighted field to see results.
+Sửa trường được đánh dấu để cập nhật kết quả.|Correct the highlighted field to update results.
+Nhập một số hợp lệ.|Enter a valid number.
+Giá trị không thể âm.|The value cannot be negative.
+Số lượng phải là số nguyên.|The quantity must be a whole number.
+Tỷ lệ phải nằm từ 0% đến 100%.|The rate must be between 0% and 100%.
+Đầu vào: tệp PDF tĩnh, không chỉnh sửa, 12 trang lập kế hoạch tuần; khổ A4 và US Letter.|Input: static, non-editable PDF with 12 weekly planner pages; A4 and US Letter.
+Tiêu đề nháp: Bộ lập kế hoạch tuần dạng PDF, 12 trang, khổ A4 và US Letter.|Draft title: Weekly planner PDF, 12 pages, A4 and US Letter.
+Mô tả nháp: Tải tệp PDF 12 trang để in hoặc xem bằng phần mềm đọc PDF; tệp không chỉnh sửa được.|Draft description: Download a 12-page PDF to print or view in a PDF reader; the file is not editable.
+Cần kiểm tra: khả năng dùng với ứng dụng ghi chú chưa được xác nhận.|Needs verification: compatibility with note-taking apps is unconfirmed.
+Bảng HTML · dữ liệu minh họa|HTML table · sample data
+Mô tả → nội dung → kiểm tra khẳng định|Brief → listing copy → claim checking
+Mua Lite trên Payhip|Buy Lite on Payhip
+Mua Pro trên Payhip|Buy Pro on Payhip
+Mua trên Payhip|Buy on Payhip
+Tải Lite trên Payhip|Download Lite on Payhip
+Tải Lite trên itch.io|Download Lite on itch.io
+Mua Pro trên Gumroad|Buy Pro on Gumroad
+Mua trên Gumroad|Buy on Gumroad
+Tải Lite trên Gumroad|Download Lite on Gumroad
+`.trim().split('\n').map((line) => line.split('|')));

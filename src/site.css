@@ -22,6 +22,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #176b
 .status.review,.status.local{color:#176b60}.status.concept{color:#75440d}
 .hero-result strong,.text-link,.step-num,.field-group legend{color:#176b60}
 .hero-result span{color:#405b55}.hero-result strong{font-size:30px}
+.button{background:#21685f;color:#fff}.button:hover{background:#194f48;color:#fff}
 .button-light{background:#176b60;color:#fff}.button-light:hover{background:#10564d;color:#fff}
 .button-outline{color:#183231;border-color:#607e75}.button-outline:hover{color:#10564d;border-color:#10564d}
 .image-link{border-color:#c9d8d2}.hero-image img{max-height:380px}
@@ -79,7 +80,16 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #176b
 .demo-editor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;margin-top:24px;align-items:start}
 .interactive-demo fieldset{margin:0;padding:16px;border:1px solid #bdcec7;min-width:0}
 .interactive-demo legend,.interactive-demo label:not(.check-field),.lite-capture .field>label{font-weight:700}
-.interactive-demo input:not([type=checkbox]),.interactive-demo textarea,.interactive-demo select,.lite-capture input[type=email]{display:block;width:100%;box-sizing:border-box;min-height:44px;padding:12px;border:1px solid #78948c;border-radius:4px;background:#fff;color:#183231;font:inherit;margin:8px 0 16px}
+.interactive-demo input:not([type=checkbox]),.interactive-demo textarea,.interactive-demo select,.lite-capture input[type=email]{display:block;width:100%;box-sizing:border-box;min-height:44px;padding:12px;border:1px solid #78948c;border-radius:4px;background:#fff;color:#183231;font:inherit;margin:8px 0 16px}.interactive-demo select{-webkit-appearance:none;appearance:none;height:44px;line-height:1.2;padding:0 40px 0 12px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%23183231' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px}
+.language-switcher{position:relative}
+.language-switcher details{position:relative;display:inline-block}
+.language-switcher summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:4px;font-size:13px;color:inherit;background:transparent;white-space:nowrap}
+.language-switcher summary::-webkit-details-marker{display:none}
+.language-switcher summary::after{content:"";width:12px;height:12px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+.language-menu{position:absolute;top:calc(100% + 6px);right:0;z-index:20;min-width:100%;width:max-content;padding:6px;background:#fff;color:#183231;border:1px solid #c8d3ca;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.18);display:flex;flex-direction:column;gap:2px}
+.language-menu a{display:block;padding:7px 10px;border-radius:4px;color:#183231;font-size:13px;text-decoration:none;white-space:nowrap}
+.language-menu a:hover,.language-menu a[aria-current="page"]{background:#eef4f1;color:#102b2c;font-weight:650}
+@media(max-width:760px){.language-menu{left:0;right:auto}}
 .interactive-demo textarea{resize:vertical;line-height:1.6}.interactive-demo textarea[readonly]{background:#f5f7f5;font-size:14px}
 .check-field{display:flex;gap:10px;align-items:baseline;min-height:44px;line-height:1.5}.check-field input{flex:none;width:18px;height:18px;accent-color:#176b60}
 .lite-capture{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;padding:32px;background:#eaf3ef;border-top:3px solid #176b60;margin:40px 0}
@@ -88,3 +98,48 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #176b
 .interactive-demo .button:disabled{opacity:.55;cursor:not-allowed}
 @media(max-width:760px){.demo-editor,.lite-capture{grid-template-columns:minmax(0,1fr);gap:20px}.lite-capture{padding:20px}.interactive-demo{min-width:0}}
 @media(max-width:760px){.group-result{display:block;margin:8px 0 0;padding:10px 12px;background:#eaf3ef;color:#183231;font-size:13px;line-height:1.5;font-variant-numeric:tabular-nums}}
+.site-header .language-switcher { display: flex; align-items: center; gap: .4rem; white-space: nowrap; }
+.site-header .language-switcher a[aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: .25em; }
+@media(max-width:760px) { .site-header { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 16px; } .site-header > nav:not(.language-switcher) { order: 3; flex-basis: 100%; } }
+
+/* Hipe Studio: navy, warm paper and orange, shared with the Whop storefront. */
+:root{--ink:#0b1f3a;--paper:#fffbf5;--teal:#176b60;--line:#d9dedc;--muted:#45586b} body{background:#fffbf5;color:var(--ink)}
+.site-header{border-color:#d9dedc}.site-header nav a,.site-footer p,.back-link,.feature-meta,.image-caption,figcaption,.section-heading>span,.row-category{color:#45586b}
+.home-intro{background:#0b1f3a;color:#fff;padding:64px;align-items:end;gap:40px;margin-top:20px;margin-bottom:32px}.home-intro h1{font-size:clamp(38px,5vw,64px);max-width:560px}.home-intro .lede{color:#dce5ef;margin:0 0 24px}.home-intro .intro-content{max-width:510px}.home-intro .button-light,.button-light{background:#f26a1b;color:#0b1f3a;border-radius:4px}.home-intro .button-light:hover,.button-light:hover{background:#ff8842;color:#0b1f3a}
+.feature-shop{background:#fff;border:1px solid #e1e2df}.related-feature,.demo-panel,.concept-demo{background:#fff;border-color:#d9dedc}.feature-copy>p,.budget-heading>p,.related-feature p,.catalog-row p,.product-body,.demo-intro,.step-copy p,.concept-demo>p,.concept-demo li{color:#45586b}.catalog-row{border-color:#d9dedc}.site-header nav a:hover{color:#a74308}.button:not(.button-light):not(.button-outline){background:#0b1f3a;color:#fff}.button:not(.button-light):not(.button-outline):hover{background:#264467}.button-outline{color:#0b1f3a}.status.review{color:#176b60}.results,.budget-metrics{background:#edf5f2}.lite-capture{background:#fff1e3;border-color:#bd4d0a} a:focus-visible,button:focus-visible,input:focus-visible{outline-color:#a74308}
+@media(max-width:760px){.home-intro{display:block;padding:36px 24px;margin-top:12px}.home-intro h1{font-size:clamp(38px,10vw,56px)}.home-intro .intro-content{margin-top:22px}}
+
+.site-header .language-switcher{flex-wrap:wrap;justify-content:flex-end;white-space:normal;gap:2px 8px;max-width:570px}.site-header .language-switcher a{min-height:30px;font-size:12px}.site-header .language-switcher span{display:none}@media(max-width:760px){.site-header .language-switcher{order:2;flex-basis:100%;justify-content:flex-start}.site-header > nav:not(.language-switcher){order:3}}
+
+/* Separate adjacent product actions on every viewport. */
+.product-intro > .button{margin:0 12px 12px 0}
+
+
+/* Outline actions retain clear contrast against the light panel. */
+.button.button-outline{background:transparent;color:#0b1f3a;border-color:#52677a}.button.button-outline:hover{background:#eaf0f5;color:#0b1f3a;border-color:#0b1f3a}
+
+
+/* Unified Hipe Studio interface palette: navy, warm paper, and restrained orange. */
+:root{--ink:#0b1f3a;--paper:#fffbf5;--teal:#244c70;--line:#d4dce3;--muted:#45586b;--amber:#87400d}
+.site-header nav a,.site-footer p,.back-link,.feature-meta,.image-caption,figcaption,.section-heading>span,.row-category,.formula-note,.form-status,.not-found>p,.results small{color:#45586b}
+.site-header nav a:hover,a:hover,.text-link,.budget-thumb>span,.step-num,.field-group legend,.image-action,.hero-result strong,.results strong{color:#244c70}
+.site-header nav a:hover,.text-link:hover,.image-link:hover .image-action{color:#9a4009}
+.status.review,.status.local{color:#244c70}.status.concept{color:#87400d}
+.hero-result span,.budget-thumb small,.reelday-flow p,.reelday-flow span,.reelday-detail>p,.lite-capture #lite-note,.input-wrap span{color:#45586b}
+.feature-shop,.related-feature,.demo-panel,.concept-demo,.interactive-demo fieldset,.image-link,.mobile-crop{border-color:#d4dce3}
+.results,.budget-metrics,.reelday-flow,.group-result{background:#eff4f7;color:#0b1f3a}.results>div{border-color:#cbd6df}
+.reelday-flow{border-color:#d4dce3}.reelday-flow li{background:#fff;border-color:#bd4d0a}.reelday-flow li::before{color:#9a4009}
+.metric-note{border-color:#bd4d0a}.csv-output code,.interactive-demo textarea[readonly]{background:#f4f6f8;color:#0b1f3a}
+.input-wrap,.interactive-demo input:not([type=checkbox]),.interactive-demo textarea,.interactive-demo select,.lite-capture input[type=email]{background-color:#fff;color:#0b1f3a;border-color:#71869a}
+.input-wrap:focus-within,.interactive-demo :focus-visible,.lite-capture :focus-visible,.table-scroll:focus-visible{outline:3px solid #a74308;outline-offset:2px}
+.check-field input{accent-color:#244c70}.lite-capture{background:#fff1e3;border-color:#bd4d0a}.skip-link{background:#fff;color:#0b1f3a}
+.site-header .language-switcher{gap:4px 12px}.site-header .language-switcher a{font-size:13px;min-height:36px}
+@media(max-width:760px){.site-header .language-switcher{gap:4px 14px}.group-result{background:#eff4f7;color:#0b1f3a}}
+
+.product-intro .lede{color:#45586b}.input-wrap input{color:#0b1f3a}
+
+
+/* Make navigation easier to tap and explain destinations without changing layout flow. */
+.back-link,.product-pagination a { display:inline-flex; align-items:center; min-height:44px; }
+.new-tab-note { font-size:.8em; font-weight:400; margin-inline-start:.2em; }
+@media (max-width:760px) { .budget-crop { display:none; } .walk-step .image-link img { width:100%; } }

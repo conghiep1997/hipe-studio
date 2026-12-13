@@ -14,7 +14,25 @@
       "shop-profit-scenarios.png"
     ],
     "demoKind": "shop-profit",
-    "cta": "Thử với số liệu mẫu"
+    "cta": "Thử với số liệu mẫu",
+    "storeLinks": [
+      {
+        "url": "https://payhip.com/b/Pt4gU",
+        "label": "Mua trên Payhip"
+      },
+      {
+        "url": "https://hipestudio97.gumroad.com/l/shop-profit-calculator-pro",
+        "label": "Mua Pro trên Gumroad"
+      },
+      {
+        "url": "https://hipestudio97.gumroad.com/l/shop-profit-calculator-lite",
+        "label": "Tải Lite trên Gumroad"
+      },
+      {
+        "url": "https://whop.com/niche-forgeh/shop-profit-margin-calculator-google-sheets-excel/",
+        "label": "Mua trên Whop"
+      }
+    ]
   },
   {
     "slug": "irregular-income-budget-2027",
@@ -28,13 +46,19 @@
       "budget-transactions.png",
       "budget-dashboard.png"
     ],
-    "cta": "Xem quy trình lập ngân sách"
+    "cta": "Xem quy trình lập ngân sách",
+    "storeLinks": [
+      {
+        "url": "https://hipestudio97.gumroad.com/l/irregular-income-budget-2027",
+        "label": "Mua trên Gumroad"
+      }
+    ]
   },
   {
     "slug": "product-listing-ai-playbook",
     "name": "Product Listing AI Playbook",
-    "group": "Concept đang phát triển",
-    "stage": "Concept",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Có sẵn trên Whop",
     "summary": "Biến bản mô tả sản phẩm thành nội dung đăng bán, rồi kiểm tra các khẳng định trước khi đăng.",
     "body": "Điền thông tin sản phẩm để soạn prompt đăng bán và danh sách khẳng định cần kiểm tra. Bản xem trước dùng mẫu có sẵn, không gọi AI hay gửi dữ liệu.",
     "demoTitle": "Mô tả → nội dung → kiểm tra khẳng định",
@@ -44,7 +68,21 @@
       "Mô tả nháp: Tải tệp PDF 12 trang để in hoặc xem bằng phần mềm đọc PDF; tệp không chỉnh sửa được.",
       "Cần kiểm tra: khả năng dùng với ứng dụng ghi chú chưa được xác nhận."
     ],
-    "cta": "Xem ví dụ nội dung đăng bán"
+    "cta": "Xem ví dụ nội dung đăng bán",
+    "storeLinks": [
+      {
+        "url": "https://payhip.com/b/WDjM8",
+        "label": "Mua trên Payhip"
+      },
+      {
+        "url": "https://whop.com/niche-forgeh/e-commerce-product-listing-ai-prompt-playbook/",
+        "label": "Mua trên Whop"
+      },
+      {
+        "url": "https://hipestudio97.gumroad.com/l/product-listing-ai-playbook-pro",
+        "label": "Mua Pro trên Gumroad"
+      }
+    ]
   },
   {
     "slug": "product-image-batch-kit",
@@ -52,6 +90,24 @@
     "group": "Sản phẩm đang duyệt",
     "stage": "Bản duyệt v1.0.0",
     "utmCampaign": "sku03-image-batch",
+    "storeLinks": [
+      {
+        "url": "https://payhip.com/b/UDgIH",
+        "label": "Mua trên Payhip"
+      },
+      {
+        "url": "https://hipe-studio.itch.io/product-image-batch-kit-lite",
+        "label": "Tải Lite trên itch.io"
+      },
+      {
+        "url": "https://hipestudio97.gumroad.com/l/product-image-batch-kit-pro",
+        "label": "Mua Pro trên Gumroad"
+      },
+      {
+        "url": "https://hipestudio97.gumroad.com/l/product-image-batch-kit-lite",
+        "label": "Tải Lite trên Gumroad"
+      }
+    ],
     "summary": "Resize, nén, chuyển WebP và đổi tên hàng loạt ảnh sản phẩm trên Windows (GUI + CLI).",
     "body": "Bản Lite hỗ trợ resize hàng loạt; Pro bổ sung nén, chuyển WebP, đổi tên theo mẫu và preview trước khi xuất. Ảnh dưới đây chụp trực tiếp từ ứng dụng và kết quả chạy thực tế.",
     "demoTitle": "Luồng xử lý thực tế (v1.0.0)",
@@ -70,8 +126,8 @@
   {
     "slug": "n8n-content-research-pack",
     "name": "n8n Content Research Pack",
-    "group": "Concept đang phát triển",
-    "stage": "Concept",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Có sẵn",
     "summary": "Thu thập RSS và gom ý tưởng thành bảng nghiên cứu có thể biên tập.",
     "body": "Bản ghi minh họa, không phải dữ liệu nghiên cứu thực tế. Quy trình đọc nguồn tin, chuẩn hóa tiêu đề và nguồn, sau đó đưa bản tóm tắt vào bảng chờ biên tập.",
     "demoTitle": "Một bản ghi minh họa",
@@ -80,7 +136,17 @@
       "Chủ đề: hình ảnh sản phẩm",
       "Trạng thái: chờ biên tập"
     ],
-    "cta": "Xem luồng nghiên cứu"
+    "cta": "Xem luồng nghiên cứu",
+    "storeLinks": [
+      {
+        "url": "https://payhip.com/b/56zlX",
+        "label": "Mua trên Payhip"
+      },
+      {
+        "url": "https://hipestudio97.gumroad.com/l/uydfu",
+        "label": "Mua trên Gumroad"
+      }
+    ]
   },
   {
     "slug": "freelancer-delivery-os",
@@ -100,8 +166,8 @@
   {
     "slug": "indie-launch-directory",
     "name": "Indie Launch Directory",
-    "group": "Concept đang phát triển",
-    "stage": "Concept",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Có sẵn",
     "summary": "Cấu trúc danh mục ra mắt sản phẩm độc lập; hiện CSV mới có hàng tiêu đề.",
     "body": "Chưa có bản ghi. Các trường dự kiến giải thích danh mục cần thu thập, không giả vờ có sản phẩm đã được niêm yết.",
     "demoTitle": "Các cột hiện có",
@@ -112,13 +178,23 @@
       "launch_date — ngày ra mắt",
       "description — giới thiệu ngắn"
     ],
-    "cta": "Xem cấu trúc danh mục"
+    "cta": "Xem cấu trúc danh mục",
+    "storeLinks": [
+      {
+        "url": "https://payhip.com/b/PZeoa",
+        "label": "Mua trên Payhip"
+      },
+      {
+        "url": "https://hipestudio97.gumroad.com/l/indie-launch-directory-60",
+        "label": "Mua trên Gumroad"
+      }
+    ]
   },
   {
     "slug": "table-to-csv-extension",
     "name": "Table to CSV Extension",
-    "group": "Concept đang phát triển",
-    "stage": "Concept",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Có sẵn",
     "summary": "Chuyển bảng HTML đang xem thành CSV có thể tải về.",
     "body": "Thử chọn cột từ bảng HTML mẫu, xem và sao chép CSV ngay trong trình duyệt. Ô có thể bị hiểu là công thức được thêm dấu nháy đơn trước khi xuất.",
     "demoTitle": "Bảng HTML · dữ liệu minh họa",
@@ -144,13 +220,19 @@
         "Mẫu kiểm tra công thức"
       ]
     ],
-    "cta": "Xem ví dụ xuất CSV"
+    "cta": "Xem ví dụ xuất CSV",
+    "storeLinks": [
+      {
+        "url": "https://payhip.com/b/LRxzE",
+        "label": "Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "commerce-outline-icons",
     "name": "Commerce Outline Icons",
-    "group": "Concept đang phát triển",
-    "stage": "Concept",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Có sẵn",
     "summary": "Bộ icon nét mảnh dự kiến cho các giao diện thương mại điện tử.",
     "body": "Danh mục dự thảo được chia theo tác vụ mua sắm; đây là nhóm chủ đề dự kiến, chưa phải gói icon phát hành.",
     "demoTitle": "Nhóm icon dự kiến",
@@ -159,7 +241,13 @@
       "Giao dịch: giỏ hàng · thanh toán · vận chuyển",
       "Quản lý: đơn hàng · hoàn tiền · tồn kho"
     ],
-    "cta": "Xem danh mục dự kiến"
+    "cta": "Xem danh mục dự kiến",
+    "storeLinks": [
+      {
+        "url": "https://payhip.com/b/zgDKE",
+        "label": "Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "creator-desk-sfx",
@@ -179,8 +267,8 @@
   {
     "slug": "digital-download-starter",
     "name": "Digital Download Starter",
-    "group": "Concept đang phát triển",
-    "stage": "Concept",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Có sẵn",
     "summary": "Mô tả luồng từ thanh toán đến cấp quyền tải cho sản phẩm số.",
     "body": "Sơ đồ là tình huống minh họa trạng thái đơn; chưa kết nối cổng thanh toán hay kho tệp.",
     "demoTitle": "Đơn mẫu · giả lập",
@@ -190,7 +278,13 @@
       "Quyền tải được cấp",
       "Email hướng dẫn gửi"
     ],
-    "cta": "Xem luồng giao hàng số"
+    "cta": "Xem luồng giao hàng số",
+    "storeLinks": [
+      {
+        "url": "https://payhip.com/b/YGKk6",
+        "label": "Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "reelday-studio",

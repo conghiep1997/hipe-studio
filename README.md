@@ -2,6 +2,10 @@
 
 Portfolio tĩnh để duyệt 12 sản phẩm Hipe Studio. Build chỉ cần Node.js; không cần Niche Forge hay ReelDay sau khi checkout.
 
+## Rà soát hiện tại
+
+Kế hoạch rà soát và index sản phẩm trong workspace Niche Forge ghi kết quả kiểm tra localhost 12 trang, lỗi theo mức ưu tiên và nguồn đối chiếu. Các vấn đề đang mở bao gồm calculator trả NaN với số cực lớn, trạng thái EN/VI không nhất quán, form Lite chỉ là demo và nội dung Indie/Icons chưa đồng bộ với hiện vật. Kiểm tra zoom thực 200%, screen reader và nhiều trường hợp tương tác vẫn còn mở. Chỉ kiểm tra server sau khi cải thiện và kiểm tra lại localhost; không coi trạng thái fixture là bằng chứng marketplace.
+
 ## Chạy local
 
 ```powershell
@@ -17,12 +21,20 @@ Mở [http://127.0.0.1:4173/](http://127.0.0.1:4173/). `npm run preview` phục 
 npm run verify:ci
 ```
 
-`verify:ci` chạy bộ test, gồm 8 ca oracle; build tạo 12 route, so sánh media đầu ra với manifest và kiểm tra HTTP các route, ảnh, module trình duyệt và 404 trên server tạm. Các bước browser đã làm, ảnh trước/sau và phần chưa xác nhận được ghi trong [checklist](docs/review-checklist.md); [bảng đối chiếu nghiệm thu](docs/acceptance-audit.md) liên kết từng yêu cầu với bằng chứng.
+`verify:ci` chạy bộ test, gồm 8 ca oracle; build tạo 120+ route sản phẩm và trang chủ cho 10 ngôn ngữ, so sánh media đầu ra với manifest và kiểm tra HTTP các route, ảnh, module trình duyệt và 404 trên server tạm. Các bước browser đã làm, ảnh trước/sau và phần chưa xác nhận được ghi trong [checklist](docs/review-checklist.md); [bảng đối chiếu nghiệm thu](docs/acceptance-audit.md) liên kết từng yêu cầu với bằng chứng.
+
+## Languages and public URLs
+
+English is the default at `/` and `/products/[slug]/`; Vietnamese is under `/vi/`. The local build also generates Spanish, Portuguese, French, German, Japanese, Korean, Simplified Chinese and Hindi routes. The header switcher keeps the current product. Vietnamese source copy stays in `content/fixtures/products.json` and the templates; translation modules supply the other locales, including demo labels and feedback. Product names stay the same. Local generation is not proof that every locale is published or editorially reviewed.
+
+Builds generate canonical URLs, reciprocal hreflang links across 10 languages (with x-default), and `dist/sitemap.xml` with all 120+ public pages. Set `SITE_URL` to the production origin when building if it differs from `https://hipe-studio.conghiep1810.workers.dev`. Use the same value when running `scripts/check-output.mjs`. Neither 404 page is indexed in the sitemap.
+
+Product `storeLinks` contain the destination URL and Vietnamese button label, with an English translation in the dictionary. Store buttons append `utm_source=hipe-showcase`, `utm_medium=web`, and the product's `utmCampaign` (or slug). The Lite email form remains a local demo.
 
 
 ## Demo tương tác
 
-- `/products/table-to-csv-extension/`: chọn cột từ bảng HTML mẫu, xem và sao chép CSV. Mọi ô được đặt trong dấu ngoặc kép; ô bắt đầu bằng ký hiệu công thức (kể cả sau khoảng trắng/ký tự điều khiển) được thêm dấu nháy đơn để bảo vệ khi mở bằng bảng tính.
+- `/products/table-to-csv-extension/`: chọn cột từ bảng HTML mẫu, xem và sao chép CSV. Mọi ô được đặt trong dấu ngoặc kép; ô bắt đầu bằng ký hiệu công thức (kể cả sau khoảng trắng/ký tự điều khiển) được thêm dấu nháy đơn để giảm rủi ro công thức; hành vi import của từng phiên bản Excel/Sheets chưa được xác nhận trong demo này.
 - `/products/product-listing-ai-playbook/`: thay tên, thông tin, khách hàng và giọng văn để xem/sao chép prompt theo mẫu. Không gọi AI.
 - Mọi trang sản phẩm có biểu mẫu Lite: kiểm tra email và xác nhận nhận tin, báo lỗi tại trường và thông báo kết quả. Đây là bản demo cục bộ, không gửi/lưu email hay tạo đăng ký thật. Nút chỉ hoạt động khi JavaScript đã khởi tạo.
 
@@ -41,7 +53,7 @@ Thêm sản phẩm bằng slug mới trong `content/fixtures/products.json`, kha
 
 ## Trạng thái nội dung
 
-Shop Profit Calculator là Bản duyệt v0.1.0; Budget là Bản duyệt RC5; chín SKU là Concept; ReelDay Studio là Ứng dụng cục bộ trong nhóm Công cụ liên quan. Ví dụ trên concept là giả lập. Ví dụ PDF 12 trang của Product Listing AI Playbook dựa trên `products/product-listing-ai-playbook/examples/prebuild-sample-cases.md` trong Niche Forge; đây là bản biên tập mẫu, không phải đầu ra của công cụ đã phát hành. Ảnh ReelDay v7 chỉ dùng cho review, quyền phân phối đang chờ. Showcase không có checkout, tài khoản, telemetry hay upload.
+Shop Profit Calculator và Product Image Batch Kit là Bản duyệt v1.0.0; Budget là Bản duyệt RC5; sáu SKU là Sản phẩm có sẵn; hai SKU là Concept; ReelDay Studio là Ứng dụng cục bộ trong nhóm Công cụ liên quan. Ví dụ trên concept là giả lập. Ví dụ PDF 12 trang của Product Listing AI Playbook dựa trên `products/product-listing-ai-playbook/examples/prebuild-sample-cases.md` trong Niche Forge; đây là bản biên tập mẫu, không phải đầu ra của công cụ đã phát hành. Ảnh ReelDay v7 chỉ dùng cho review, quyền phân phối đang chờ. Showcase không có checkout, tài khoản, telemetry hay upload.
 
 ## Repo
 

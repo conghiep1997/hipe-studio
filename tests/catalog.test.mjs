@@ -5,13 +5,32 @@ import { readFile } from 'node:fs/promises';
 const products = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
 const manifest = JSON.parse(await readFile(new URL('../content/media-sources.json', import.meta.url), 'utf8'));
 
+test('all eight live Payhip destinations are present in the catalog', () => {
+  const destinations = {
+    'shop-profit-calculator': 'Pt4gU',
+    'product-listing-ai-playbook': 'WDjM8',
+    'product-image-batch-kit': 'UDgIH',
+    'n8n-content-research-pack': '56zlX',
+    'indie-launch-directory': 'PZeoa',
+    'table-to-csv-extension': 'LRxzE',
+    'commerce-outline-icons': 'zgDKE',
+    'digital-download-starter': 'YGKk6',
+  };
+  for (const [slug, id] of Object.entries(destinations)) {
+    const product = products.find((entry) => entry.slug === slug);
+    assert.ok(product.storeLinks?.some(({ url }) => url === `https://payhip.com/b/${id}`), slug);
+  }
+  assert.equal(products.flatMap(({ storeLinks = [] }) => storeLinks).filter(({ url }) => new URL(url).hostname === 'payhip.com').length, 8);
+});
+
 test('catalog has twelve unique product routes and correct review states', () => {
   assert.equal(products.length, 12);
   assert.equal(new Set(products.map(({ slug }) => slug)).size, 12);
   assert.equal(products[0].stage, 'Bản duyệt v1.0.0');
   assert.equal(products[1].stage, 'Bản duyệt RC5');
   const concepts = products.filter(({ group }) => group === 'Concept đang phát triển');
-  assert.equal(concepts.length, 8);
+  assert.equal(concepts.length, 2);
+  assert.equal(products.find(({ slug }) => slug === 'product-listing-ai-playbook').stage, 'Có sẵn trên Whop');
   assert.ok(concepts.every(({ stage }) => stage === 'Concept'));
   assert.ok(concepts.every(({ example, table }) => example?.length || table?.length));
   assert.equal(products.at(-1).stage, 'Ứng dụng cục bộ');
@@ -46,7 +65,7 @@ test('each product action points to its own visible demonstration', () => {
 
 test('rendered pages use declared media and sized, labelled images', () => {
   const declared = new Set(manifest.map(({ file }) => file));
-  const pages = [renderHome(products), renderNotFound(), ...products.map(renderProduct)];
+  const pages = [renderHome(products), renderNotFound(), ...products.map((product) => renderProduct(product))];
   for (const html of pages) {
     for (const match of html.matchAll(/<(?:img|a)\b[^>]*(?:src|href)="\/media\/([^"?#]+)"[^>]*>/g)) {
       assert.ok(declared.has(decodeURIComponent(match[1])), `undeclared media: ${match[1]}`);
@@ -59,16 +78,11 @@ test('rendered pages use declared media and sized, labelled images', () => {
   }
 });
 
-test('product pages load demos and a local-only Lite form with accessible feedback', () => {
+test('product pages load demos without a misleading Lite signup', () => {
   for (const product of products) {
     const html = renderProduct(product);
     assert.match(html, /src="\/product-page\.mjs"/);
-    assert.match(html, /id="lite-form"[^>]*novalidate/);
-    assert.match(html, /type="email"/);
-    assert.match(html, /id="lite-submit"[^>]*disabled/);
-    assert.match(html, /aria-describedby="lite-email-error"/);
-    assert.match(html, /id="lite-status" role="status"/);
-    assert.match(html, /Email không được gửi hay lưu/);
+    assert.doesNotMatch(html, /id="lite-form"/);
     assert.equal((html.match(/id="example"/g) || []).length, product.example || product.table ? 1 : 0);
   }
   const csv = renderProduct(products.find(({ slug }) => slug === 'table-to-csv-extension'));

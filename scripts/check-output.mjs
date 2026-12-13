@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { locales, localePath, siteOrigin } from '../src/i18n.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../dist');
 const products = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
@@ -9,14 +10,29 @@ const manifest = JSON.parse(await readFile(new URL('../content/media-sources.jso
 assert.deepEqual((await readdir(path.join(root, 'media'))).sort(), manifest.map(({ file }) => file).sort(), 'media output differs from manifest');
 assert.deepEqual((await readdir(path.join(root, 'products'))).sort(), products.map(({ slug }) => slug).sort(), 'product routes differ from catalog');
 for (const route of ['index.html','404.html',...products.map(({ slug }) => `products/${slug}/index.html`)]) assert.ok((await stat(path.join(root, route))).isFile(), `missing route ${route}`);
-const expected = new Set(['index.html','404.html','site.css','shop-profit.mjs','shop-profit-demo.mjs','product-page.mjs','product-demos.mjs','products','media','assets']);
+const expected = new Set(['index.html','404.html','site.css','shop-profit.mjs','shop-profit-demo.mjs','product-page.mjs','product-demos.mjs','i18n.mjs','translations-en.mjs','translations-extra.mjs','products','media','assets',...locales.filter(l => l !== 'en').map(l => l.toLowerCase()),'sitemap.xml','googledf11d98c074555f6.html','google08c273990796fafe.html']);
 assert.deepEqual((await readdir(root)).sort(), [...expected].sort());
 assert.deepEqual((await readdir(path.join(root,'assets/fonts'))).sort(), ['OFL.txt','be-vietnam-pro-400-latin-ext.woff2','be-vietnam-pro-400-latin.woff2','be-vietnam-pro-700-latin-ext.woff2','be-vietnam-pro-700-latin.woff2']);
-for (const product of products) {
-  const html = await readFile(path.join(root,'products',product.slug,'index.html'),'utf8');
-  assert.match(html, /<html lang="vi">/);
-  assert.match(html, /<title>/);
-  assert.match(html, /\/media\/hipe-studio\.png/, 'brand image missing');
+const origin = siteOrigin(process.env.SITE_URL);
+const sitemap = await readFile(path.join(root, 'sitemap.xml'), 'utf8');
+assert.equal((sitemap.match(/<loc>/g) || []).length, (products.length + 1) * locales.length);
+for (const locale of locales) {
+  assert.deepEqual((await readdir(path.join(root, locale === 'en' ? 'products' : `${locale.toLowerCase()}/products`))).sort(), products.map(({ slug }) => slug).sort());
+  for (const route of ['/', ...products.map(({ slug }) => `/products/${slug}/`)]) {
+    const localizedRoute = localePath(route, locale);
+    const html = await readFile(path.join(root, localizedRoute, 'index.html'),'utf8');
+    assert.ok(html.includes(`<html lang="${locale}">`));
+    assert.match(html, /<title>/);
+    assert.match(html, /\/media\/hipe-studio\.png/, 'brand image missing');
+    assert.ok(html.includes(`<link rel="canonical" href="${origin}${localizedRoute}">`));
+    for (const lang of [...locales, 'x-default']) assert.ok(html.includes(`hreflang="${lang}" href="${origin}${localePath(route, lang)}"`));
+    assert.ok(sitemap.includes(`<loc>${origin}${localizedRoute}</loc>`));
+    for (const [, href] of html.matchAll(/href="(\/[^"#]*)(?:#[^"]*)?"/g)) {
+      const file = href.endsWith('/') ? `${href}index.html` : href;
+      assert.ok((await stat(path.join(root, file))).isFile(), `broken link ${href}`);
+    }
+  }
 }
-assert.match(await readFile(path.join(root,'404.html'),'utf8'),/Không tìm thấy/);
-console.log(`Verified ${products.length} direct product routes, 404, and output allowlist.`);
+assert.match(await readFile(path.join(root,'404.html'),'utf8'),/Not found/);
+assert.match(await readFile(path.join(root,'vi/404.html'),'utf8'),/Không tìm thấy/);
+console.log(`Verified ${products.length * locales.length} product routes, localized homepages and 404s, hreflang, internal links, sitemap, and output allowlist.`);

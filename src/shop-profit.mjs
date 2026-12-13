@@ -28,8 +28,9 @@ export function calculateProfit(input) {
       throw new ValidationError(field, 'Nhập một số hợp lệ.');
     }
     if (Number(value) < 0) throw new ValidationError(field, 'Giá trị không thể âm.');
+    if (Number(value) > 1_000_000_000) throw new ValidationError(field, 'Nhập một số hợp lệ.');
   }
-  if (!Number.isInteger(Number(input.units))) throw new ValidationError('units', 'Số lượng phải là số nguyên.');
+  if (!Number.isSafeInteger(Number(input.units))) throw new ValidationError('units', 'Số lượng phải là số nguyên.');
   for (const field of ['discountRate','feeRate']) {
     if (Number(input[field]) > 1) throw new ValidationError(field, 'Tỷ lệ phải nằm từ 0% đến 100%.');
   }
@@ -53,5 +54,8 @@ export function calculateProfit(input) {
   const fixedCosts = fixedFee + shipping + refunds + adSpend;
   const breakEvenUnits = perUnitContribution <= 0 ? null : Math.max(1, Math.ceil(fixedCosts / perUnitContribution));
 
+  if ([grossSales, discount, netSales, variableFee, profit, margin, breakEvenUnits].some((value) => value !== null && (!Number.isFinite(value) || Math.abs(value) > Number.MAX_SAFE_INTEGER / 100))) {
+    throw new ValidationError('units', 'Nhập một số hợp lệ.');
+  }
   return { grossSales, discount, netSales, variableFee, profit, margin, breakEvenUnits };
 }
