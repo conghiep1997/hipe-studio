@@ -45,6 +45,6 @@ Shop Profit Calculator là Bản duyệt v0.1.0; Budget là Bản duyệt RC5; c
 
 ## Repo
 
-`D:\Projects\Web\hipe-studio-showcase` · Git repo độc lập. Demo local: [http://127.0.0.1:4173/](http://127.0.0.1:4173/).
+`D:\Projects\Web\hipe-studio` · Git repo độc lập. Demo local: [http://127.0.0.1:4173/](http://127.0.0.1:4173/).
 
 Ảnh bản build hiện tại và kết quả kiểm tra bổ sung trong [checklist](docs/review-checklist.md) và [review-final](docs/review-final/). Các tiêu chí accessibility và browser còn thiếu được ghi trong [đối chiếu nghiệm thu](docs/acceptance-audit.md); dự án chưa được xác nhận nghiệm thu toàn bộ.
