@@ -2004,7 +2004,7 @@ export const translations = {
     " là khoản có thể dùng sau các cam kết; ": "प्रतिबद्धताओं के बाद उपलब्ध राशि है;",
     " cho biết quỹ dự phòng còn đủ bao lâu theo mức chi mẫu.": "दर्शाता है कि नमूना व्यय दर पर रिज़र्व कितने समय तक चलेगा।",
     "Start Here RC5 hướng dẫn nhập kỳ và mục tiêu; kiểm tra mẫu January G $800, February G $625.": "यहां प्रारंभ करें RC5: अवधि और लक्ष्य निर्धारित करें; नमूना जांच में जनवरी जी $800 और फरवरी जी $625 दिखाया गया है।",
-    "Transactions RC5 với sáu giao dịch mẫu tháng 1–2/2027, gồm khoản thu, chi thiết yếu, chi linh hoạt và chuyển quỹ dự phòng.": "लेनदेन आरसी5: जनवरी-फरवरी 2027 के लिए छह नमूना लेनदेन, जिसमें आय, आवश्यक और लचीला खर्च और आरक्षित हस्तांतरण शामिल हैं।",
+    "Transactions RC5 với sáu giao dịch mẫu tháng 1–2/2027, gồm khoản thu, chi thiết yếu, chi linh hoạt và chuyển quỹ dự phòng.": "लेनदेन: जनवरी-फरवरी 2027 के लिए छह नमूना लेनदेन, जिसमें आय, आवश्यक और लचीला खर्च और आरक्षित हस्तांतरण शामिल हैं।",
     "Dashboard RC5: safe-to-spend $625, reserve buffer $250, runway 0.6 tháng và biểu đồ dòng tiền mẫu.": "डैशबोर्ड RC5: $625 खर्च करने के लिए सुरक्षित, $250 रिजर्व बफर, 0.6 महीने की रिज़र्व अवधि, और एक नमूना नकदी-प्रवाह चार्ट।",
     "← Về danh mục concept": "← अवधारणाओं पर वापस",
     "Điền thông tin sản phẩm để soạn prompt đăng bán và danh sách khẳng định cần kiểm tra. Bản xem trước dùng mẫu có sẵn, không gọi AI hay gửi dữ liệu.": "लिस्टिंग प्रॉम्प्ट और सत्यापित करने के लिए दावों की एक चेकलिस्ट तैयार करने के लिए उत्पाद विवरण दर्ज करें। पूर्वावलोकन AI को कॉल किए बिना या डेटा भेजे बिना एक टेम्पलेट का उपयोग करता है।",

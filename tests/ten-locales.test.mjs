@@ -38,6 +38,7 @@ test('reviewed translations preserve brand and critical financial terms', () => 
   for (const locale of locales) for (const product of products) {
     const html = renderProduct(product, locale);
     for (const [, text] of html.matchAll(/>([^<>]+)</g)) assert.doesNotMatch(text, /\b(?:v\d+(?:\.\d+)*|RC\d+)\b/i, `${locale} ${product.slug}`);
+    assert.doesNotMatch(html, /आरसी\s*\d+/u, `${locale} ${product.slug}: translated release identifier`);
   }
 });
 
