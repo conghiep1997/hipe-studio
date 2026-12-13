@@ -241,4 +241,32 @@ Tải Lite trên itch.io|Download Lite on itch.io
 Mua Pro trên Gumroad|Buy Pro on Gumroad
 Mua trên Gumroad|Buy on Gumroad
 Tải Lite trên Gumroad|Download Lite on Gumroad
+Danh mục kênh ra mắt dành cho sản phẩm độc lập.|A directory of launch channels for independent products.
+Dữ liệu local có 60 mục ứng viên; thông tin từng nguồn cần được kiểm tra trước khi sử dụng.|The local dataset contains 60 candidate entries; check each source before using it.
+Các cột trong dữ liệu|Dataset columns
+name — tên kênh|name — channel name
+url — trang kênh|url — channel page
+category — loại kênh|category — channel type
+submission_url — nơi gửi|submission_url — submission page
+checked_at — ngày kiểm tra|checked_at — review date
+Bộ 10 icon nét mảnh cho giao diện thương mại điện tử.|Ten outline icons for ecommerce interfaces.
+Đây là bộ lõi đang duyệt; bộ đầy đủ và điều khoản cấp phép cuối cùng chưa được hoàn tất.|This core set is under review; the full collection and final license terms are not complete.
+10 icon trong bản lõi|10 icons in the core set
+Xem danh mục icon|Explore the icon catalog
+Xem trước tên tệp, đổi kích thước và tạo bản sao trên Windows. Bản Pro thêm lựa chọn định dạng, chất lượng và tiền tố.|Preview filenames, resize images, and create copies on Windows. Pro adds format, quality, and prefix options.
+Xem quy trình xử lý ảnh|Explore the image workflow
+Luồng chạy tại máy: nhập chủ đề, dựng video, kiểm tra tác vụ và xem hoặc tải MP4.|A local workflow: enter a topic, render video, check the job, and watch or download an MP4.
+Minh họa giao diện|Interface illustration
+Chọn thư mục và kích thước|Choose folders and dimensions
+Thư mục ảnh gốc|Original image folder
+Thư mục đầu ra|Output folder
+Xem trước rồi chạy|Preview, then run
+Ảnh gốc được giữ nguyên; xem tên và trạng thái từng tệp trước khi tạo bản sao.|Originals are preserved; review each filename and status before creating copies.
+Danh mục có 60 kênh, thông tin đối tượng, phí, yêu cầu và đường dẫn gửi; dữ liệu là bản snapshot cố định.|The directory contains 60 channels with audience, fee, requirements, and submission details; it is a fixed snapshot.
+Gồm 10 SVG có thể chỉnh sửa và hướng dẫn sử dụng cho các giao diện thương mại.|Includes 10 editable SVG icons and a setup guide for commerce interfaces.
+audience — đối tượng|audience — audience
+price_status — trạng thái phí|price_status — fee status
+requirements — yêu cầu|requirements — requirements
+source_url — nguồn|source_url — source
+notes — ghi chú|notes — notes
 `.trim().split('\n').map((line) => line.split('|')));

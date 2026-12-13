@@ -21,11 +21,11 @@
         "label": "Mua trên Payhip"
       },
       {
-        "url": "https://hipestudio97.gumroad.com/l/shop-profit-calculator-pro",
+        "url": "https://hipestudiovn.gumroad.com/l/shop-profit-calculator-pro",
         "label": "Mua Pro trên Gumroad"
       },
       {
-        "url": "https://hipestudio97.gumroad.com/l/shop-profit-calculator-lite",
+        "url": "https://hipestudiovn.gumroad.com/l/shop-profit-calculator-lite",
         "label": "Tải Lite trên Gumroad"
       },
       {
@@ -49,7 +49,7 @@
     "cta": "Xem quy trình lập ngân sách",
     "storeLinks": [
       {
-        "url": "https://hipestudio97.gumroad.com/l/irregular-income-budget-2027",
+        "url": "https://hipestudiovn.gumroad.com/l/irregular-income-budget-2027",
         "label": "Mua trên Gumroad"
       }
     ]
@@ -79,7 +79,7 @@
         "label": "Mua trên Whop"
       },
       {
-        "url": "https://hipestudio97.gumroad.com/l/product-listing-ai-playbook-pro",
+        "url": "https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-pro",
         "label": "Mua Pro trên Gumroad"
       }
     ]
@@ -100,28 +100,23 @@
         "label": "Tải Lite trên itch.io"
       },
       {
-        "url": "https://hipestudio97.gumroad.com/l/product-image-batch-kit-pro",
+        "url": "https://hipestudiovn.gumroad.com/l/product-image-batch-kit-pro",
         "label": "Mua Pro trên Gumroad"
       },
       {
-        "url": "https://hipestudio97.gumroad.com/l/product-image-batch-kit-lite",
+        "url": "https://hipestudiovn.gumroad.com/l/product-image-batch-kit-lite",
         "label": "Tải Lite trên Gumroad"
       }
     ],
     "summary": "Resize, nén, chuyển WebP và đổi tên hàng loạt ảnh sản phẩm trên Windows (GUI + CLI).",
-    "body": "Bản Lite hỗ trợ resize hàng loạt; Pro bổ sung nén, chuyển WebP, đổi tên theo mẫu và preview trước khi xuất. Ảnh dưới đây chụp trực tiếp từ ứng dụng và kết quả chạy thực tế.",
+    "body": "Xem trước tên tệp, đổi kích thước và tạo bản sao trên Windows. Bản Pro thêm lựa chọn định dạng, chất lượng và tiền tố.",
     "demoTitle": "Luồng xử lý thực tế (v1.0.0)",
     "example": [
       "Chọn thư mục ảnh đầu vào (hỗ trợ Unicode, giữ nguyên ảnh gốc)",
       "Preview kế hoạch đổi tên và kích thước trước khi chạy",
       "Xuất sang thư mục riêng, báo cáo số lượng thành công/bỏ qua/lỗi"
     ],
-    "media": [
-      "image-batch-lite.png",
-      "image-batch-pro.png",
-      "image-batch-output.png"
-    ],
-    "cta": "Xem giao diện & kết quả mẫu"
+    "cta": "Xem quy trình xử lý ảnh"
   },
   {
     "slug": "n8n-content-research-pack",
@@ -143,7 +138,7 @@
         "label": "Mua trên Payhip"
       },
       {
-        "url": "https://hipestudio97.gumroad.com/l/uydfu",
+        "url": "https://hipestudiovn.gumroad.com/l/uydfu",
         "label": "Mua trên Gumroad"
       }
     ]
@@ -168,15 +163,20 @@
     "name": "Indie Launch Directory",
     "group": "Sản phẩm có sẵn",
     "stage": "Có sẵn",
-    "summary": "Cấu trúc danh mục ra mắt sản phẩm độc lập; hiện CSV mới có hàng tiêu đề.",
-    "body": "Chưa có bản ghi. Các trường dự kiến giải thích danh mục cần thu thập, không giả vờ có sản phẩm đã được niêm yết.",
-    "demoTitle": "Các cột hiện có",
+    "summary": "Danh mục kênh ra mắt dành cho sản phẩm độc lập.",
+    "body": "Danh mục có 60 kênh, thông tin đối tượng, phí, yêu cầu và đường dẫn gửi; dữ liệu là bản snapshot cố định.",
+    "demoTitle": "Các cột trong dữ liệu",
     "example": [
-      "name — tên sản phẩm",
-      "url — trang sản phẩm",
-      "category — nhóm",
-      "launch_date — ngày ra mắt",
-      "description — giới thiệu ngắn"
+      "name — tên kênh",
+      "url — trang kênh",
+      "category — loại kênh",
+      "audience — đối tượng",
+      "price_status — trạng thái phí",
+      "submission_url — nơi gửi",
+      "requirements — yêu cầu",
+      "checked_at — ngày kiểm tra",
+      "source_url — nguồn",
+      "notes — ghi chú"
     ],
     "cta": "Xem cấu trúc danh mục",
     "storeLinks": [
@@ -185,7 +185,7 @@
         "label": "Mua trên Payhip"
       },
       {
-        "url": "https://hipestudio97.gumroad.com/l/indie-launch-directory-60",
+        "url": "https://hipestudiovn.gumroad.com/l/indie-launch-directory-60",
         "label": "Mua trên Gumroad"
       }
     ]
@@ -233,15 +233,15 @@
     "name": "Commerce Outline Icons",
     "group": "Sản phẩm có sẵn",
     "stage": "Có sẵn",
-    "summary": "Bộ icon nét mảnh dự kiến cho các giao diện thương mại điện tử.",
-    "body": "Danh mục dự thảo được chia theo tác vụ mua sắm; đây là nhóm chủ đề dự kiến, chưa phải gói icon phát hành.",
-    "demoTitle": "Nhóm icon dự kiến",
+    "summary": "Bộ 10 icon nét mảnh cho giao diện thương mại điện tử.",
+    "body": "Gồm 10 SVG có thể chỉnh sửa và hướng dẫn sử dụng cho các giao diện thương mại.",
+    "demoTitle": "10 icon trong bản lõi",
     "example": [
-      "Khám phá: tìm kiếm · danh mục · bộ lọc",
-      "Giao dịch: giỏ hàng · thanh toán · vận chuyển",
-      "Quản lý: đơn hàng · hoàn tiền · tồn kho"
+      "cart · bag · tag · receipt",
+      "truck · package · shield",
+      "star · search · filter"
     ],
-    "cta": "Xem danh mục dự kiến",
+    "cta": "Xem danh mục icon",
     "storeLinks": [
       {
         "url": "https://payhip.com/b/zgDKE",
@@ -292,10 +292,7 @@
     "group": "Công cụ liên quan",
     "stage": "Ứng dụng cục bộ",
     "summary": "Studio cục bộ để tạo tác vụ video, theo dõi tiến trình và nhận MP4.",
-    "body": "Luồng chạy tại máy: nhập chủ đề, dựng video, kiểm tra tác vụ và xem hoặc tải MP4. Ảnh là bảng ảnh của bản thử nghiệm v7; hiện chỉ phục vụ duyệt, giọng chưa được thông qua và quyền phân phối vẫn đang chờ.",
-    "media": [
-      "reelday-audition-v7.png"
-    ],
+    "body": "Luồng chạy tại máy: nhập chủ đề, dựng video, kiểm tra tác vụ và xem hoặc tải MP4.",
     "demoTitle": "Luồng dựng video",
     "example": [
       "Nhập chủ đề vào ReelDay Studio đang chạy cục bộ",

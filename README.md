@@ -4,7 +4,7 @@ Portfolio tĩnh để duyệt 12 sản phẩm Hipe Studio. Build chỉ cần Nod
 
 ## Rà soát hiện tại
 
-Kế hoạch rà soát và index sản phẩm trong workspace Niche Forge ghi kết quả kiểm tra localhost 12 trang, lỗi theo mức ưu tiên và nguồn đối chiếu. Các vấn đề đang mở bao gồm calculator trả NaN với số cực lớn, trạng thái EN/VI không nhất quán, form Lite chỉ là demo và nội dung Indie/Icons chưa đồng bộ với hiện vật. Kiểm tra zoom thực 200%, screen reader và nhiều trường hợp tương tác vẫn còn mở. Chỉ kiểm tra server sau khi cải thiện và kiểm tra lại localhost; không coi trạng thái fixture là bằng chứng marketplace.
+Kế hoạch rà soát và index sản phẩm trong workspace Niche Forge ghi kết quả kiểm tra localhost 12 trang, lỗi theo mức ưu tiên và nguồn đối chiếu. Các vấn đề về calculator, nhãn trạng thái, form Lite mô phỏng và nội dung Indie/Icons đã được xử lý trong mã local; kiểm tra lại bản public và các nguồn marketplace là công việc riêng. Kiểm tra zoom thực 200%, screen reader và nhiều trường hợp tương tác vẫn còn mở. Chỉ kiểm tra server sau khi cải thiện và kiểm tra lại localhost; không coi trạng thái fixture là bằng chứng marketplace.
 
 ## Chạy local
 
@@ -53,7 +53,7 @@ Thêm sản phẩm bằng slug mới trong `content/fixtures/products.json`, kha
 
 ## Trạng thái nội dung
 
-Shop Profit Calculator và Product Image Batch Kit là Bản duyệt v1.0.0; Budget là Bản duyệt RC5; sáu SKU là Sản phẩm có sẵn; hai SKU là Concept; ReelDay Studio là Ứng dụng cục bộ trong nhóm Công cụ liên quan. Ví dụ trên concept là giả lập. Ví dụ PDF 12 trang của Product Listing AI Playbook dựa trên `products/product-listing-ai-playbook/examples/prebuild-sample-cases.md` trong Niche Forge; đây là bản biên tập mẫu, không phải đầu ra của công cụ đã phát hành. Ảnh ReelDay v7 chỉ dùng cho review, quyền phân phối đang chờ. Showcase không có checkout, tài khoản, telemetry hay upload.
+Shop Profit Calculator và Product Image Batch Kit là Bản duyệt v1.0.0; Budget là Bản duyệt RC5; sáu SKU là Sản phẩm có sẵn; hai SKU là Concept; ReelDay Studio là Ứng dụng cục bộ trong nhóm Công cụ liên quan. Ví dụ trên concept là giả lập. Ví dụ PDF 12 trang của Product Listing AI Playbook dựa trên `products/product-listing-ai-playbook/examples/prebuild-sample-cases.md` trong Niche Forge; đây là bản biên tập mẫu, không phải đầu ra của công cụ đã phát hành. Ảnh ReelDay review chưa được đưa vào bản build; quy trình hiển thị bằng sơ đồ minh họa. Trang Image Batch dùng minh họa giao diện có nhãn, không gọi đó là ảnh chụp ứng dụng. Showcase không có checkout, tài khoản, telemetry hay upload.
 
 ## Repo
 

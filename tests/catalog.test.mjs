@@ -94,3 +94,22 @@ test('product pages load demos without a misleading Lite signup', () => {
   assert.match(prompt, /id="playbook-form"/);
   assert.match(prompt, /id="prompt-preview"[^>]*readonly/);
 });
+
+test('reviewed catalog matches the available local product artifacts', () => {
+  const indie = products.find(({ slug }) => slug === 'indie-launch-directory');
+  assert.equal(indie.stage, 'Có sẵn');
+  assert.deepEqual(indie.example.map(item => item.split(' — ')[0]), ['name','url','category','audience','price_status','submission_url','requirements','checked_at','source_url','notes']);
+  assert.match(indie.body, /60/);
+  const icons = products.find(({ slug }) => slug === 'commerce-outline-icons');
+  const html = renderProduct(icons);
+  assert.equal((html.match(/class="icon-samples"/g) || []).length, 1);
+  assert.equal((html.match(/<svg\b/g) || []).length, 10);
+  assert.doesNotMatch(html, /not been released|chưa phải gói icon phát hành/);
+});
+
+test('retired versioned artwork is not linked by any page', () => {
+  const pages = [renderHome(products), ...products.map(product => renderProduct(product))];
+  for (const html of pages) {
+    assert.doesNotMatch(html, /\/media\/(?:image-batch-(?:lite|pro|output)|reelday-audition-v7)\.png/);
+  }
+});

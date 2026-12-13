@@ -42,34 +42,10 @@
     "sharing": "review capture"
   },
   {
-    "file": "reelday-audition-v7.png",
-    "source": "ReelDay · docs/qa/product-demo-audition-20261212/phone-review-sheet-v7.png",
-    "basis": "ProductDemo v7 audition review sheet",
-    "sharing": "review only; distribution rights pending"
-  },
-  {
     "file": "hipe-studio.png",
     "source": "E:/Downloads/hipe-studio.png · ảnh do người dùng cung cấp",
     "basis": "Ảnh logo Hipe Studio gốc; biểu tượng được đóng khung bằng CSS",
     "sharing": "Ảnh thương hiệu do người dùng cung cấp cho showcase",
     "role": "brand"
-  },
-  {
-    "file": "image-batch-lite.png",
-    "source": "Niche Forge · products/product-image-batch-kit/marketing/preview/01-lite-actual-app.png",
-    "basis": "Actual Lite GUI capture v1.0.0",
-    "sharing": "review image"
-  },
-  {
-    "file": "image-batch-pro.png",
-    "source": "Niche Forge · products/product-image-batch-kit/marketing/preview/02-pro-actual-app.png",
-    "basis": "Actual Pro GUI capture v1.0.0",
-    "sharing": "review image"
-  },
-  {
-    "file": "image-batch-output.png",
-    "source": "Niche Forge · products/product-image-batch-kit/marketing/preview/03-actual-resize-output.png",
-    "basis": "Actual resize/WebP output preview v1.0.0",
-    "sharing": "review image"
   }
 ]
