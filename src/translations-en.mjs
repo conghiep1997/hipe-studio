@@ -3,7 +3,7 @@ export const english = Object.fromEntries(`
 Bản duyệt cục bộ · 18 sản phẩm|Hipe Studio · 18 products
 Candidate cục bộ|Local candidate
 Hipe Studio · 12 sản phẩm|Hipe Studio · 12 products
-Đang xác minh khả năng nhận Lite|Lite delivery under review
+Đang xác minh giao Lite và media thao tác|Lite delivery and operations media under review
 Đang bổ sung ảnh/video sản phẩm|Product images and video are being prepared
 Đang xác minh giấy phép và media|License and media are under review
 Đang xác minh gói giao và media|Delivery package and media are under review
