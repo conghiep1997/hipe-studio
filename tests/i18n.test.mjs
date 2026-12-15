@@ -90,12 +90,14 @@ test('English lead form uses English errors and confirmation', () => {
   assert.match(nodes['lite-status'].textContent, /has not been sent or saved/);
 });
 
-test('store buttons retain destinations, include campaign tracking, and use localized action labels', () => {
-  const imageKit = products.find(({ slug }) => slug === 'product-image-batch-kit');
-  assert.ok(imageKit.storeLinks.some(({ url }) => url === 'https://hipe-studio.itch.io/product-image-batch-kit-lite'));
+test('verified store buttons retain destinations and pending Lite pages have no external buttons', () => {
+  const gatedSlugs = ['shop-profit-calculator','product-image-batch-kit','product-listing-ai-playbook','indie-launch-directory'];
   for (const locale of ['en', 'vi']) {
     for (const product of products) {
       const html = renderProduct(product, locale);
+      if (gatedSlugs.includes(product.slug)) {
+        assert.doesNotMatch(html, /<a class="button" href="https?:\/\//, `${product.slug}: external button remains`);
+      }
       for (const link of product.storeLinks || []) {
         const external = [...html.matchAll(/<a class="button" href="([^"]+)" target="_blank" rel="noopener noreferrer">([^<]+)<span class="new-tab-note">[^<]+<\/span><\/a>/g)];
         const action = external.find(([, href]) => {

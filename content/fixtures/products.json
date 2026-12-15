@@ -12,13 +12,7 @@
       "shop-profit-lite.png"
     ],
     "demoKind": "shop-profit",
-    "cta": "Thử với số liệu mẫu",
-    "storeLinks": [
-      {
-        "url": "https://hipestudiovn.gumroad.com/l/shop-profit-calculator-lite",
-        "label": "Xem listing Lite trên Gumroad"
-      }
-    ]
+    "cta": "Thử với số liệu mẫu"
   },
   {
     "slug": "irregular-income-budget-2027",
@@ -56,13 +50,7 @@
       "Mô tả nháp: Tải tệp PDF 12 trang để in hoặc xem bằng phần mềm đọc PDF; tệp không chỉnh sửa được.",
       "Cần kiểm tra: khả năng dùng với ứng dụng ghi chú chưa được xác nhận."
     ],
-    "cta": "Xem ví dụ nội dung đăng bán",
-    "storeLinks": [
-      {
-        "url": "https://hipe-studio.itch.io/product-listing-ai-playbook-lite-v101",
-        "label": "Xem listing Lite trên itch.io"
-      }
-    ]
+    "cta": "Xem ví dụ nội dung đăng bán"
   },
   {
     "slug": "product-image-batch-kit",
@@ -71,16 +59,6 @@
     "stage": "Đang xác minh khả năng nhận Lite",
     "visibility": "public",
     "utmCampaign": "sku03-image-batch",
-    "storeLinks": [
-      {
-        "url": "https://hipe-studio.itch.io/product-image-batch-kit-lite",
-        "label": "Xem listing Lite trên itch.io"
-      },
-      {
-        "url": "https://hipestudiovn.gumroad.com/l/product-image-batch-kit-lite",
-        "label": "Xem listing Lite trên Gumroad"
-      }
-    ],
     "summary": "Bản minh họa giao diện; khả năng nhận gói Lite đang chờ xác minh.",
     "body": "",
     "demoTitle": "Luồng xử lý ảnh",
@@ -155,13 +133,7 @@
       "source_url — nguồn",
       "notes — ghi chú"
     ],
-    "cta": "Xem cấu trúc danh mục",
-    "storeLinks": [
-      {
-        "url": "https://hipe-studio.itch.io/indie-launch-directory-lite",
-        "label": "Xem listing Lite trên itch.io"
-      }
-    ]
+    "cta": "Xem cấu trúc danh mục"
   },
   {
     "slug": "table-to-csv-extension",

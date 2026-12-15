@@ -40,14 +40,12 @@ test('source catalog has eighteen records and the public catalog has twelve revi
   assert.deepEqual(products.filter(({ stage }) => stage === 'Candidate cục bộ').map(({ slug }) => slug).sort(), ['dev-local-utility-kit','home-bakery-costing-tracker','laser-3d-quote-calculator','marketplace-profit-calculator','reseller-profit-tax-tracker','shopify-net-profit-calculator'].sort());
 });
 
-test('Lite delivery review pages do not advertise Pro or direct buyers to Pro packages', () => {
+test('Lite delivery review pages have no external store links', () => {
   const slugs = ['shop-profit-calculator','product-image-batch-kit','product-listing-ai-playbook','indie-launch-directory'];
   for (const slug of slugs) {
     const product = products.find((entry) => entry.slug === slug);
     assert.equal(product.stage, 'Đang xác minh khả năng nhận Lite', slug);
-    for (const link of product.storeLinks || []) {
-      assert.doesNotMatch(`${link.label} ${link.url}`, /\bpro\b/i, `${slug}: Pro CTA remains`);
-    }
+    assert.deepEqual(product.storeLinks || [], [], `${slug}: unverified Lite listing CTA remains`);
   }
 });
 
