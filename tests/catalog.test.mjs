@@ -35,7 +35,7 @@ test('catalog has eighteen unique product routes and correct review states', () 
   assert.equal(products.find(({ slug }) => slug === 'product-listing-ai-playbook').stage, 'Có sẵn trên Whop');
   assert.ok(concepts.every(({ stage }) => stage === 'Concept'));
   assert.ok(concepts.every(({ example, table }) => example?.length || table?.length));
-  assert.equal(products.at(-1).stage, 'Ứng dụng cục bộ');
+  assert.equal(products.find(({ slug }) => slug === 'reelday-studio').stage, 'Ứng dụng cục bộ');
   for (const product of products) assert.ok(product.slug && product.name && product.summary && product.stage);
 });
 

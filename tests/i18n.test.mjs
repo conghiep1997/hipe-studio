@@ -38,7 +38,7 @@ test('both locales have reciprocal page switchers, canonical URLs, and hreflang'
   }
 });
 
-test('all twelve products have complete English copy and unchanged Vietnamese source copy', () => {
+test('all eighteen products have complete English copy and unchanged Vietnamese source copy', () => {
   const check = (value) => {
     if (typeof value === 'string') assert.doesNotMatch(translate(value), vietnamese, `Untranslated: ${value}`);
     else if (Array.isArray(value)) value.forEach(check);
@@ -51,7 +51,7 @@ test('all twelve products have complete English copy and unchanged Vietnamese so
   }
 });
 
-test('homepage links all twelve products and derives the concept count from the cards', () => {
+test('homepage links all eighteen products and derives the concept count from the cards', () => {
   const conceptCount = products.filter(({ group }) => group === 'Concept đang phát triển').length;
   for (const locale of ['en', 'vi']) {
     const home = renderHome(products, locale);

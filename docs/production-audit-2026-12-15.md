@@ -53,3 +53,9 @@ See the cross-destination evidence in Niche Forge: distribution/portfolio/websit
 - Added 25 image/video files with source paths, package basis, sharing limits and SHA-256 records. Marketplace and Shopify media are labeled CLI output replays. Reseller and Home Bakery pages identify their app/workbook delivery mismatch. Dev Utility shows images for the latest candidate only; its earlier video was excluded.
 - The catalog now has 18 product pages. This is a local showcase update; no listing was changed and no deployment or release is claimed. Rights, tier, buyer delivery, independent review and publishing gates remain open for candidate SKUs.
 - Full test/build/HTTP verification and production recheck remain pending.
+
+## Showcase verification follow-up — 15 December 2026
+
+- `npm run verify:ci` passed: 45/45 tests, build of 180 localized product routes, output checks, and HTTP smoke for 180 routes, 44 media files, sitemap and localized 404s.
+- Codex in-app browser review confirmed the homepage lists the six added candidates; Laser and Shopify galleries loaded all images and video metadata; Dev Utility displays its two latest-candidate images without a mismatched video. The Vietnamese Reseller page showed the app/workbook limitation. At a 320px viewport, the image-only gallery fit without horizontal overflow.
+- Production deployment and post-deploy route/CTA check are the remaining website release steps. Candidate product status and the media rights/tier/buyer-delivery gates remain open; the showcase does not mark them released.
