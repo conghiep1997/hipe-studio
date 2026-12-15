@@ -23,11 +23,21 @@ npm run verify:ci
 
 `verify:ci` chạy bộ test, gồm 8 ca oracle; build tạo 120+ route sản phẩm và trang chủ cho 10 ngôn ngữ, so sánh media đầu ra với manifest và kiểm tra HTTP các route, ảnh, module trình duyệt và 404 trên server tạm. Các bước browser đã làm, ảnh trước/sau và phần chưa xác nhận được ghi trong [checklist](docs/review-checklist.md); [bảng đối chiếu nghiệm thu](docs/acceptance-audit.md) liên kết từng yêu cầu với bằng chứng.
 
+## Production deployment
+
+Run `npm run verify:ci` and upload the contents of `dist/` to the `hipe-studio` Cloudflare Pages project.
+ClouDNS points `www` to `hipe-studio.pages.dev`. Verify HTTPS on `www.hipestudio.abrdns.com` before deploying the apex redirect.
+For the Netlify apex deployment, add [the redirect rules](netlify-redirect/_redirects) at the root of the upload package.
+Check that an apex product URL returns 301 with the same path and query string on the `www` host.
+The Netlify fallback sends clients with a cached old `www` CNAME to the Pages hostname with a temporary redirect.
+Netlify pairs the apex and `www` on its certificate. After moving `www` to Pages, Netlify reported a renewal failure.
+The apex certificate currently expires March 15, 2027. Netlify support can separate the paired names for apex-only certificate provisioning.
+
 ## Languages and public URLs
 
 English is the default at `/` and `/products/[slug]/`; Vietnamese is under `/vi/`. The local build also generates Spanish, Portuguese, French, German, Japanese, Korean, Simplified Chinese and Hindi routes. The header switcher keeps the current product. Vietnamese source copy stays in `content/fixtures/products.json` and the templates; translation modules supply the other locales, including demo labels and feedback. Product names stay the same. Local generation is not proof that every locale is published or editorially reviewed.
 
-Builds generate canonical URLs, reciprocal hreflang links across 10 languages (with x-default), and `dist/sitemap.xml` with all 120+ public pages. Set `SITE_URL` to the production origin when building if it differs from `https://hipe-studio.conghiep1810.workers.dev`. Use the same value when running `scripts/check-output.mjs`. Neither 404 page is indexed in the sitemap.
+Builds generate canonical URLs, reciprocal hreflang links across 10 languages (with x-default), and `dist/sitemap.xml` with all 120+ public pages. Set `SITE_URL` to the production origin when building if it differs from `https://www.hipestudio.abrdns.com`. Use the same value when running `scripts/check-output.mjs`. Neither 404 page is indexed in the sitemap.
 
 Product `storeLinks` contain the destination URL and Vietnamese button label, with an English translation in the dictionary. Store buttons append `utm_source=hipe-showcase`, `utm_medium=web`, and the product's `utmCampaign` (or slug). The Lite email form remains a local demo.
 

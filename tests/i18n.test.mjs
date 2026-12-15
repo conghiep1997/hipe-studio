@@ -10,6 +10,11 @@ const products = JSON.parse(await readFile(new URL('../content/fixtures/products
 const vietnamese = /[ĂăĐđĨĩŨũƠơƯư\u1ea0-\u1ef9]/u;
 const origin = 'https://studio.example';
 
+test('site origin defaults to the production domain and accepts a local override', () => {
+  assert.equal(siteOrigin(), 'https://www.hipestudio.abrdns.com');
+  assert.equal(siteOrigin('http://127.0.0.1:4173/'), 'http://127.0.0.1:4173');
+});
+
 test('both locales have reciprocal page switchers, canonical URLs, and hreflang', () => {
   for (const locale of locales) {
     for (const product of [null, ...products]) {

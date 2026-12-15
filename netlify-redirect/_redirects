@@ -1,0 +1,4 @@
+# Serve clients that still resolve the old www CNAME to Netlify.
+https://www.hipestudio.abrdns.com/* https://hipe-studio.pages.dev/:splat 302!
+https://hipestudio.abrdns.com/* https://www.hipestudio.abrdns.com/:splat 301!
+http://hipestudio.abrdns.com/* https://www.hipestudio.abrdns.com/:splat 301!

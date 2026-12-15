@@ -10,7 +10,7 @@ const products = JSON.parse(await readFile(path.join(root, 'content/fixtures/pro
 const media = JSON.parse(await readFile(path.join(root, 'content/media-sources.json'), 'utf8'));
 await rm(dist, { recursive: true, force: true });
 await mkdir(dist, { recursive: true });
-const origin = siteOrigin(process.env.SITE_URL || 'https://hipe-studio.conghiep1810.workers.dev');
+const origin = siteOrigin(process.env.SITE_URL || undefined);
 for (const locale of locales) {
   const base = path.join(dist, locale === 'en' ? '' : locale.toLowerCase());
   await mkdir(base, { recursive: true });
