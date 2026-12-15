@@ -34,7 +34,7 @@ await mkdir(path.join(dist, 'assets/fonts'), { recursive:true });
 for (const file of ['OFL.txt','be-vietnam-pro-400-latin-ext.woff2','be-vietnam-pro-400-latin.woff2','be-vietnam-pro-700-latin-ext.woff2','be-vietnam-pro-700-latin.woff2']) {
   await cp(path.join(root, 'assets/fonts', file), path.join(dist, 'assets/fonts', file));
 }
-console.log(`Built ${products.length * locales.length} product routes, localized homepages, sitemap, and ${media.length} selected images into dist/.`);
+console.log(`Built ${products.length * locales.length} product routes, localized homepages, sitemap, and ${media.length} selected media files into dist/.`);
 
 for (const file of ['product-page.mjs', 'product-demos.mjs', 'i18n.mjs', 'translations-en.mjs', 'translations-extra.mjs']) await cp(path.join(root, 'src', file), path.join(dist, file));
 

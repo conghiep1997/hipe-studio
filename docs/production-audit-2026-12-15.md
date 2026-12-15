@@ -39,3 +39,10 @@ The project release policy requires npm run verify:ci with the canonical SITE_UR
 - Production post-deploy route/CTA check: passed. Read-only HTTP GET returned 200 for the canonical homepage and product route. Homepage now shows 3 ideas in development. The product page shows “Concept”, keeps the CSV table/preview demo, and has zero Payhip links. The earlier production Available status and TableSnap CTA are removed. No DNS or certificate configuration was changed.
 
 See the cross-destination evidence in Niche Forge: distribution/portfolio/website-store-matrix-2026-12-15.md.
+
+## Local showcase media update — 15 December 2026
+
+- Added responsive image/video galleries to Shop Profit Calculator, Product Image Batch Kit, Product Listing AI Playbook, Indie Launch Directory and Commerce Outline Icons. Their homepage cards link directly to the media section; Shop Profit links to its Pro-only video.
+- Each new file is listed with its source and SHA-256 in content/media-sources.json. Video captions keep the scope visible: synthetic examples, Lite/Pro, dated snapshots, and the Full60 asset preview are identified accurately.
+- Several source assets remain local review candidates or do not match every currently listed store package. The source has not been deployed, and the formal release status remains unchanged.
+- JavaScript syntax, JSON parsing and referenced-file/manifest consistency checks passed. The full test/build/HTTP verification is pending. Cloudflare Pages deployment and production recheck: not performed.

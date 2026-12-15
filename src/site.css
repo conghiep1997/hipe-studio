@@ -174,3 +174,15 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #176b
 .icon-samples svg { width:38px; height:38px; color:#244c70; }
 .icon-samples figcaption { margin:0; color:#45586b; font-size:13px; }
 @media(max-width:760px){ .icon-samples { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+.showcase-media { margin:42px 0 52px; padding-top:36px; border-top:1px solid #d4dce3; }
+.showcase-media .section-heading { margin-bottom:18px; }
+.showcase-media-grid { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(230px,.75fr); gap:20px; align-items:start; }
+.showcase-media figure { min-width:0; margin:0; }
+.showcase-media-video video { display:block; width:100%; height:auto; aspect-ratio:16/9; border:1px solid #d4dce3; background:#0b1f3a; }
+.showcase-media-video video:focus-visible { outline:3px solid #a74308; outline-offset:3px; }
+.showcase-media-video figcaption { margin-top:10px; max-width:76ch; font-size:14px; }
+.showcase-media-images { display:grid; grid-template-columns:minmax(0,1fr); gap:14px; }
+.showcase-media-image img { background:#f2f5f8; }
+.showcase-media-image figcaption { margin-top:5px; font-size:12px; }
+@media(max-width:760px) { .showcase-media-grid { grid-template-columns:minmax(0,1fr); gap:16px; } .showcase-media-images { grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); } }

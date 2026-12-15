@@ -47,5 +47,93 @@
     "basis": "Ảnh logo Hipe Studio gốc; biểu tượng được đóng khung bằng CSS",
     "sharing": "Ảnh thương hiệu do người dùng cung cấp cho showcase",
     "role": "brand"
+  },
+  {
+    "file": "shop-profit-pro-video-review.jpg",
+    "source": "Niche Forge · work/live-media-refresh/shop-pro-video-review.jpg",
+    "basis": "Ảnh chụp kết quả tính Pro trong Excel; dữ liệu hư cấu, SHA-256 c124e1a47eb40a0e7e8ba41744aed123932ecf7edf8c909f2b8ca98a0f89b48a",
+    "sharing": "Local showcase copy; reuse rights and cross-platform sync remain open",
+    "role": "showcase-image",
+    "sha256": "c124e1a47eb40a0e7e8ba41744aed123932ecf7edf8c909f2b8ca98a0f89b48a"
+  },
+  {
+    "file": "shop-profit-pro-calculation-demo.mp4",
+    "source": "Niche Forge · work/live-media-refresh/shop-profit-pro-calculation-demo.mp4",
+    "basis": "Shop Profit Pro · native Excel calculation snapshots · SHA-256 59fe86be86fea60f479c354796785827cc07cd27bd4feae4567d84ac4758c1c0",
+    "sharing": "Whop video is published; website reuse and Payhip hosting checks remain open",
+    "role": "showcase-video",
+    "sha256": "59fe86be86fea60f479c354796785827cc07cd27bd4feae4567d84ac4758c1c0"
+  },
+  {
+    "file": "batch-lite-v124.png",
+    "source": "Niche Forge · work/live-media-refresh/batch-lite-v124.png",
+    "basis": "Product Image Batch Kit Lite v1.2.4 GUI capture; synthetic input files; SHA-256 846202fd02baf95ae0db03d97101fb6436dcd464af7de1610e6f73bb4cd1600c",
+    "sharing": "Local review copy; not evidence of the package currently attached to every store",
+    "role": "showcase-image",
+    "sha256": "846202fd02baf95ae0db03d97101fb6436dcd464af7de1610e6f73bb4cd1600c"
+  },
+  {
+    "file": "batch-lite-action-zoom-safe.mp4",
+    "source": "Niche Forge · work/live-media-refresh/batch-lite-action-zoom-safe.mp4",
+    "basis": "Product Image Batch Kit Lite v1.2.4 GUI action demo with synthetic inputs; SHA-256 83ec13194b0a93d1e68c3c920f1bb8c1d1a69cbaab78257434d7ee993a097a5d",
+    "sharing": "Unpublished local review candidate; not a match for the Gumroad v1.0.0 package",
+    "role": "showcase-video",
+    "sha256": "83ec13194b0a93d1e68c3c920f1bb8c1d1a69cbaab78257434d7ee993a097a5d"
+  },
+  {
+    "file": "playbook-review.jpg",
+    "source": "Niche Forge · work/live-media-refresh/playbook-review.jpg",
+    "basis": "Retained fictional Product Listing AI Playbook example; SHA-256 dfdee92a35d6e2a58b5fa6fa8180f41c9000c19db51883f136a272964665a631",
+    "sharing": "Local showcase copy; tier alignment and website reuse rights remain open",
+    "role": "showcase-image",
+    "sha256": "dfdee92a35d6e2a58b5fa6fa8180f41c9000c19db51883f136a272964665a631"
+  },
+  {
+    "file": "playbook-retained-example-walkthrough.mp4",
+    "source": "Niche Forge · work/live-media-refresh/playbook-retained-example-walkthrough.mp4",
+    "basis": "Product Listing AI Playbook included Lite workflow; no live AI/copy/send action; SHA-256 ea8170780edd456736a5c06d318b3b0594d6fa8dc54f28ed1b5b48b796e8880f",
+    "sharing": "Whop video is published; website reuse and playback checks remain open",
+    "role": "showcase-video",
+    "sha256": "ea8170780edd456736a5c06d318b3b0594d6fa8dc54f28ed1b5b48b796e8880f"
+  },
+  {
+    "file": "indie-directory-pro-preview.png",
+    "source": "Niche Forge · work/live-media-refresh/directory-action/final-8.png",
+    "basis": "Indie Launch Directory Pro filter sample; dated CSV snapshot; SHA-256 1a974c071dc8aa0d68e41453f2ccb12e1286bddea1a6ad66e321a4d9da4bf7ba",
+    "sharing": "Prepared local candidate; directory data, fee/rule recency and rights remain open",
+    "role": "showcase-image",
+    "sha256": "1a974c071dc8aa0d68e41453f2ccb12e1286bddea1a6ad66e321a4d9da4bf7ba"
+  },
+  {
+    "file": "indie-directory-pro-filter-demo.mp4",
+    "source": "Niche Forge · work/live-media-refresh/directory-action/directory-filter-demo.mp4",
+    "basis": "Indie Launch Directory Pro dated CSV filter demo; SHA-256 1aa5c397fe68d22ab549b9000c90a55370b615c83f977ea09f93db00849334a1",
+    "sharing": "Prepared unpublished candidate; not continuous mouse action; current fees/rules are unverified",
+    "role": "showcase-video",
+    "sha256": "1aa5c397fe68d22ab549b9000c90a55370b615c83f977ea09f93db00849334a1"
+  },
+  {
+    "file": "commerce-icons-full60-overview.png",
+    "source": "Niche Forge · work/commerce-outline-icons-media-2026-12-15/media-v5/commerce-outline-icons-full60-overview.png",
+    "basis": "Exact Full60 candidate ZIP 5a795017b5604fd6d9e269f00fa443d08e4caca5f4938ca154e42218f48dbc4a; SHA-256 63f7d20f0317e0ed28606228d75dbb562d584972678828c47f4e47c51093b7dc",
+    "sharing": "Local asset preview candidate; package, tier, license and optical review remain open",
+    "role": "showcase-image",
+    "sha256": "63f7d20f0317e0ed28606228d75dbb562d584972678828c47f4e47c51093b7dc"
+  },
+  {
+    "file": "commerce-icons-full60-truck-detail.png",
+    "source": "Niche Forge · work/commerce-outline-icons-media-2026-12-15/media-v5/commerce-outline-icons-truck-source-detail.png",
+    "basis": "Exact truck.svg from Full60 candidate at 16/24/32 px; SHA-256 e4200b84bdec7802df8c7861997797b563618baf64ff6a0a862f23bc783de156",
+    "sharing": "Local asset preview candidate; not buyer-package confirmation",
+    "role": "showcase-image",
+    "sha256": "e4200b84bdec7802df8c7861997797b563618baf64ff6a0a862f23bc783de156"
+  },
+  {
+    "file": "commerce-icons-full60-asset-preview.mp4",
+    "source": "Niche Forge · work/commerce-outline-icons-media-2026-12-15/media-v5/commerce-outline-icons-full60-asset-preview.mp4",
+    "basis": "Asset-rendered preview of exact Full60 candidate; H.264, 1280×720, 13 sec; SHA-256 3b70d72be267fc13711d02d38b2d80d6218294a10842db3fbe6b044a7dfa5f2d",
+    "sharing": "Local preview only; not an application operation recording; license and final tier remain open",
+    "role": "showcase-video",
+    "sha256": "3b70d72be267fc13711d02d38b2d80d6218294a10842db3fbe6b044a7dfa5f2d"
   }
 ]

@@ -45,7 +45,8 @@ try {
   for (const {file} of manifest) {
     const response = await fetch(`${address}/media/${file}`);
     assert.equal(response.status, 200, file);
-    assert.match(response.headers.get('content-type'), file.endsWith('.png') ? /^image\/png/ : /^image\/jpeg/);
+    const expectedType = file.endsWith('.png') ? /^image\/png/ : file.endsWith('.jpg') ? /^image\/jpeg/ : /^video\/mp4/;
+    assert.match(response.headers.get('content-type'), expectedType);
     assert.ok((await response.arrayBuffer()).byteLength > 0, `${file}: empty media`);
   }
   const missing = await fetch(`${address}/not-a-product/`);

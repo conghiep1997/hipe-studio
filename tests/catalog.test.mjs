@@ -39,12 +39,13 @@ test('catalog has twelve unique product routes and correct review states', () =>
   for (const product of products) assert.ok(product.slug && product.name && product.summary && product.stage);
 });
 
-test('every referenced image exists in the explicit share manifest', async () => {
+test('every referenced media file exists in the explicit share manifest', async () => {
   const fs = await import('node:fs/promises');
   const listed = new Set(manifest.map(({ file }) => file));
   assert.equal(listed.size, manifest.length, 'duplicate media manifest entry');
-  assert.ok([...listed].every((file) => /^[a-z0-9-]+\.(png|jpg)$/.test(file)), 'unsafe media filename');
-  const used = new Set([...products.flatMap(({ media = [] }) => media), ...manifest.filter(({ role }) => role === 'brand').map(({ file }) => file)]);
+  assert.ok([...listed].every((file) => /^[a-z0-9-]+\.(png|jpg|mp4)$/.test(file)), 'unsafe media filename');
+  const showcaseFiles = products.flatMap(({ showcaseMedia }) => showcaseMedia ? [showcaseMedia.video, showcaseMedia.poster, ...(showcaseMedia.images || []).map(({ file }) => file)] : []);
+  const used = new Set([...products.flatMap(({ media = [] }) => media), ...showcaseFiles, ...manifest.filter(({ role }) => role === 'brand').map(({ file }) => file)]);
   assert.deepEqual([...used].filter((file) => !listed.has(file)), []);
   assert.deepEqual([...listed].filter((file) => !used.has(file)), []);
   for (const file of listed) {

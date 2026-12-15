@@ -53,13 +53,13 @@ Kiểm thử gồm logic CSV/prompt/validation, adapter trình duyệt với DOM
 ## Cấu trúc nội dung
 
 - `content/fixtures/products.json`: danh mục, trạng thái và ví dụ concept.
-- `content/media-sources.json`: danh sách cho phép build, nguồn/version và phạm vi chia sẻ.
-- `content/media/`: ảnh đã chọn và logo Hipe Studio do người dùng cung cấp; không có workbook hoặc phụ thuộc đường dẫn nguồn.
+- `content/media-sources.json`: danh sách cho phép build, nguồn, hash và phạm vi chia sẻ của ảnh/video.
+- `content/media/`: media showcase đã chọn và logo Hipe Studio do người dùng cung cấp; không có workbook hoặc phụ thuộc đường dẫn nguồn.
 - `src/`: template, CSS và phép tính độc lập.
 - `assets/fonts/`: Be Vietnam Pro subset cho Latin và tiếng Việt, kèm SIL OFL 1.1.
-- `scripts/build.mjs`: chỉ chép ảnh trong manifest vào `dist/`.
+- `scripts/build.mjs`: chỉ chép media có trong manifest vào `dist/`.
 
-Thêm sản phẩm bằng slug mới trong `content/fixtures/products.json`, khai báo trạng thái và ví dụ/hành động. Khi cập nhật ảnh, sao chép tệp được phép vào `content/media/`, ghi nguồn, phiên bản và phạm vi chia sẻ trong `content/media-sources.json`, cập nhật kích thước trong `src/templates.mjs`, rồi chạy `npm run verify:ci`.
+Thêm sản phẩm bằng slug mới trong `content/fixtures/products.json`, khai báo trạng thái và ví dụ/hành động. Khi cập nhật ảnh hoặc video, sao chép tệp được phép vào `content/media/`, ghi nguồn, hash và phạm vi chia sẻ trong `content/media-sources.json`, cập nhật kích thước ảnh trong `src/templates.mjs`, rồi chạy `npm run verify:ci`.
 
 ## Trạng thái nội dung
 

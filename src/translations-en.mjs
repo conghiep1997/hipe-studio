@@ -1,5 +1,17 @@
 // Vietnamese is the source copy. Keys stay stable so the original text is preserved.
 export const english = Object.fromEntries(`
+Ảnh và video|Images and video
+Video thao tác|Operations video
+Ảnh sản phẩm:|Product image:
+Ảnh chi tiết sản phẩm:|Product detail image:
+Xem ảnh và video|View images and video
+Xem video Pro|Watch the Pro video
+Trình duyệt của bạn không phát được video này.|Your browser cannot play this video.
+Pro · Tính toán trong Excel với dữ liệu mẫu hư cấu; clip không đại diện cho Lite.|Pro · Excel calculations with fictional sample data; this clip does not represent Lite.
+Lite · Video dùng giao diện Lite với ảnh tổng hợp; chưa xác nhận khớp package cửa hàng hiện tại.|Lite · This video uses the Lite interface with synthetic images; it has not been matched to the current store package.
+Lite · Ví dụ hư cấu; video không gọi AI hoặc tự sao chép/gửi nội dung.|Lite · Fictional example; the video does not call AI or copy/send content.
+Pro · Snapshot CSV có ngày, 8/60 dòng; phí và quy định chưa được xác minh hiện tại.|Pro · Dated CSV snapshot, 8 of 60 rows; current fees and rules have not been verified.
+Candidate Full60 · Preview từ tệp icon, không phải ghi hình thao tác trong app; quyền và package cuối còn mở.|Full60 candidate · Asset preview, not an app operation recording; rights and final package remain open.
 Công cụ số cho người làm độc lập|Digital tools for independent workers
 Chuyển đến nội dung chính|Skip to main content
 Sản phẩm số giúp người làm độc lập hiểu tiền, chuẩn bị nội dung và hoàn tất công việc thường ngày.|Digital products that help independent workers understand their finances, prepare content, and finish everyday tasks.

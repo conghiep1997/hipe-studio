@@ -13,6 +13,17 @@
       "shop-profit-pro-results.png",
       "shop-profit-scenarios.png"
     ],
+    "showcaseMedia": {
+      "video": "shop-profit-pro-calculation-demo.mp4",
+      "poster": "shop-profit-pro-video-review.jpg",
+      "caption": "Pro · Tính toán trong Excel với dữ liệu mẫu hư cấu; clip không đại diện cho Lite.",
+      "images": [
+        {
+          "file": "shop-profit-pro-video-review.jpg",
+          "alt": "Ảnh sản phẩm: Shop Profit Calculator Pro"
+        }
+      ]
+    },
     "demoKind": "shop-profit",
     "cta": "Thử với số liệu mẫu",
     "storeLinks": [
@@ -61,6 +72,17 @@
     "stage": "Có sẵn trên Whop",
     "summary": "Biến bản mô tả sản phẩm thành nội dung đăng bán, rồi kiểm tra các khẳng định trước khi đăng.",
     "body": "Điền thông tin sản phẩm để soạn prompt đăng bán và danh sách khẳng định cần kiểm tra. Bản xem trước dùng mẫu có sẵn, không gọi AI hay gửi dữ liệu.",
+    "showcaseMedia": {
+      "video": "playbook-retained-example-walkthrough.mp4",
+      "poster": "playbook-review.jpg",
+      "caption": "Lite · Ví dụ hư cấu; video không gọi AI hoặc tự sao chép/gửi nội dung.",
+      "images": [
+        {
+          "file": "playbook-review.jpg",
+          "alt": "Ảnh sản phẩm: Product Listing AI Playbook Lite"
+        }
+      ]
+    },
     "demoTitle": "Mô tả → nội dung → kiểm tra khẳng định",
     "example": [
       "Đầu vào: tệp PDF tĩnh, không chỉnh sửa, 12 trang lập kế hoạch tuần; khổ A4 và US Letter.",
@@ -110,7 +132,18 @@
     ],
     "summary": "Resize, nén, chuyển WebP và đổi tên hàng loạt ảnh sản phẩm trên Windows (GUI + CLI).",
     "body": "Xem trước tên tệp, đổi kích thước và tạo bản sao trên Windows. Bản Pro thêm lựa chọn định dạng, chất lượng và tiền tố.",
-    "demoTitle": "Luồng xử lý thực tế (v1.0.0)",
+    "demoTitle": "Luồng xử lý ảnh",
+    "showcaseMedia": {
+      "video": "batch-lite-action-zoom-safe.mp4",
+      "poster": "batch-lite-v124.png",
+      "caption": "Lite · Video dùng giao diện Lite với ảnh tổng hợp; chưa xác nhận khớp package cửa hàng hiện tại.",
+      "images": [
+        {
+          "file": "batch-lite-v124.png",
+          "alt": "Ảnh sản phẩm: Product Image Batch Kit Lite"
+        }
+      ]
+    },
     "example": [
       "Chọn thư mục ảnh đầu vào (hỗ trợ Unicode, giữ nguyên ảnh gốc)",
       "Preview kế hoạch đổi tên và kích thước trước khi chạy",
@@ -179,6 +212,17 @@
       "notes — ghi chú"
     ],
     "cta": "Xem cấu trúc danh mục",
+    "showcaseMedia": {
+      "video": "indie-directory-pro-filter-demo.mp4",
+      "poster": "indie-directory-pro-preview.png",
+      "caption": "Pro · Snapshot CSV có ngày, 8/60 dòng; phí và quy định chưa được xác minh hiện tại.",
+      "images": [
+        {
+          "file": "indie-directory-pro-preview.png",
+          "alt": "Ảnh sản phẩm: Indie Launch Directory Pro"
+        }
+      ]
+    },
     "storeLinks": [
       {
         "url": "https://payhip.com/b/PZeoa",
@@ -235,6 +279,21 @@
       "truck · package · shield",
       "star · search · filter"
     ],
+    "showcaseMedia": {
+      "video": "commerce-icons-full60-asset-preview.mp4",
+      "poster": "commerce-icons-full60-overview.png",
+      "caption": "Candidate Full60 · Preview từ tệp icon, không phải ghi hình thao tác trong app; quyền và package cuối còn mở.",
+      "images": [
+        {
+          "file": "commerce-icons-full60-overview.png",
+          "alt": "Ảnh sản phẩm: Commerce Outline Icons Full60"
+        },
+        {
+          "file": "commerce-icons-full60-truck-detail.png",
+          "alt": "Ảnh chi tiết sản phẩm: Commerce Outline Icons"
+        }
+      ]
+    },
     "cta": "Xem danh mục icon",
     "storeLinks": [
       {
