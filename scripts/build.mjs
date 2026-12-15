@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,6 +12,14 @@ const catalog = JSON.parse(await readFile(path.join(root, 'content/fixtures/prod
 const products = selectPublicProducts(catalog);
 const mediaManifest = JSON.parse(await readFile(path.join(root, 'content/media-sources.json'), 'utf8'));
 const media = selectPublicMedia(products, mediaManifest);
+for (const entry of media) {
+  const source = path.join(root, 'content/media', entry.file);
+  const bytes = await readFile(source);
+  const actual = createHash('sha256').update(bytes).digest('hex');
+  if (actual !== entry.sha256?.toLowerCase()) {
+    throw new Error(`Public media hash mismatch for ${entry.file}: manifest=${entry.sha256 || '(missing)'}, actual=${actual}`);
+  }
+}
 await rm(dist, { recursive: true, force: true });
 await mkdir(dist, { recursive: true });
 const origin = siteOrigin(process.env.SITE_URL || undefined);
