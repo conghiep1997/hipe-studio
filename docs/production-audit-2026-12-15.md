@@ -1,0 +1,42 @@
+# Production and portfolio audit — 15 December 2026
+
+## Scope and observations
+
+- Read the website README, package, product fixture, media source manifest, templates, product page, locale code, review checklist, acceptance audit and deployment configuration. This repository has its own Git history and was clean before this batch; no website-specific AGENTS.md or AGENT.md exists.
+- The canonical site at https://www.hipestudio.abrdns.com opened over HTTPS. Opening https://hipestudio.abrdns.com redirected to the canonical www host without a browser certificate warning.
+- The homepage showed 12 products. All 12 direct product routes loaded in the Codex in-app browser. Ten are portfolio SKUs; Irregular Income Budget and ReelDay are outside the 24-SKU matrix.
+- Visible product titles were version-free. Store CTA links inspected on Shop Profit, Product Image Batch Kit, Playbook, n8n Content, Indie Directory, Table to CSV, Commerce Icons and Digital Download Starter included the expected UTM parameters.
+- The site is a static showcase, not a storefront. It has no checkout, account, telemetry or upload. The Lite email form is a local demo and does not send or store email.
+
+## Website classification
+
+| Group | Products | Current evidence |
+|---|---|---|
+| Existing page; release gates still open | Shop Profit Calculator; Product Image Batch Kit; Product Listing AI Playbook; n8n Content Research Pack; Indie Launch Directory; Commerce Outline Icons; Digital Download Starter | Shop and Image Batch say In review. The other five say Available/Available on Whop in production. Buyer parity, rights, tier claims or required media remain open in their dossiers. |
+| Keep as concept | Freelancer Delivery OS; Creator Desk SFX; Table to CSV Extension | Freelancer and Creator pages are concept pages; Creator page says no audio files exist. Table to CSV has an interactive web sample but no verified sale listing/package tier. |
+| No page yet | The other 14 portfolio SKUs | Add only after package, Lite/Pro, media, rights and claims pass. |
+| Out of 24-SKU scope | Irregular Income Budget & Cash-Flow Buffer; ReelDay Studio | The current site has these two additional routes. |
+
+## Confirmed mismatch and local correction
+
+Production page https://www.hipestudio.abrdns.com/products/table-to-csv-extension/ was marked Available and its Payhip CTA pointed to https://payhip.com/b/LRxzE. That listing is TableSnap and supplies tablesnap-v1.0.3.zip, not the Table to CSV Extension package. Niche Forge already keeps this URL only as a historical MISATTRIBUTED_LISTING and has TODO_URL for the current Lite/Full links.
+
+The local product fixture now marks Table to CSV as Concept and removes the external Payhip CTA. Its browser CSV demo remains. This source change has not been deployed; production still has the old CTA until a deployment succeeds.
+
+## Buyer and media limits
+
+The in-app storefront pages in this audit showed seller-only edit controls. No anonymous buyer session was established; no checkout, email submission, purchase or buyer download was performed. No buyer-delivery or buyer SHA-256 claim is made here.
+
+The website has no operations video for each product. Product Image Batch Kit uses an explicitly labeled interface illustration. Shop Profit uses Excel export images; other product pages use local workflow/demo content. Existing media and rights gates remain as recorded in the portfolio matrix and SKU dossiers.
+
+## Verification and deployment
+
+The project release policy requires npm run verify:ci with the canonical SITE_URL, a preview route/media/CTA check, then a Cloudflare Pages deployment. The first verification run exposed three stale catalog assertions: it required the known-wrong TableSnap Payhip link and expected two concepts. The catalog checks now cover the seven confirmed Payhip destinations, require the misattributed TableSnap link to be absent, and derive concept counts from the fixture.
+
+- Local verification: `SITE_URL=https://www.hipestudio.abrdns.com npm run verify:ci` passed on 15 December 2026. All 45 tests passed; build generated 120 product routes, localized homepages, sitemap and 8 selected images; output checks passed; HTTP smoke passed for both homepages, 120 direct routes, sitemap, 8 media files and localized 404s.
+- Local preview: `http://127.0.0.1:4173/products/table-to-csv-extension/` rendered “Table to CSV Extension” with status “Concept”. The CSV table and preview were visible, `payhipLinks` was empty, and page actions led to the local demo or internal navigation. The preview server was stopped after inspection.
+- Cloudflare Pages deployment: not performed.
+- Production post-deploy route/CTA check: pending.
+- Deployment blocker: `wrangler` was not installed, no Cloudflare environment variables were present, and the available Sites connector has no Cloudflare Pages deploy operation. The Cloudflare Dashboard opened in the in-app browser, but accessibility and screenshot reads timed out, so dashboard access remains unverified. Production still shows the old Available status and the misattributed Payhip CTA. No DNS or certificate configuration was changed.
+
+See the cross-destination evidence in Niche Forge: distribution/portfolio/website-store-matrix-2026-12-15.md.

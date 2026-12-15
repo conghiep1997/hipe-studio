@@ -5,14 +5,13 @@ import { readFile } from 'node:fs/promises';
 const products = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
 const manifest = JSON.parse(await readFile(new URL('../content/media-sources.json', import.meta.url), 'utf8'));
 
-test('all eight live Payhip destinations are present in the catalog', () => {
+test('all seven confirmed Payhip destinations are present in the catalog', () => {
   const destinations = {
     'shop-profit-calculator': 'Pt4gU',
     'product-listing-ai-playbook': 'WDjM8',
     'product-image-batch-kit': 'UDgIH',
     'n8n-content-research-pack': '56zlX',
     'indie-launch-directory': 'PZeoa',
-    'table-to-csv-extension': 'LRxzE',
     'commerce-outline-icons': 'zgDKE',
     'digital-download-starter': 'YGKk6',
   };
@@ -20,7 +19,10 @@ test('all eight live Payhip destinations are present in the catalog', () => {
     const product = products.find((entry) => entry.slug === slug);
     assert.ok(product.storeLinks?.some(({ url }) => url === `https://payhip.com/b/${id}`), slug);
   }
-  assert.equal(products.flatMap(({ storeLinks = [] }) => storeLinks).filter(({ url }) => new URL(url).hostname === 'payhip.com').length, 8);
+  assert.equal(products.flatMap(({ storeLinks = [] }) => storeLinks).filter(({ url }) => new URL(url).hostname === 'payhip.com').length, 7);
+  const csv = products.find(({ slug }) => slug === 'table-to-csv-extension');
+  assert.equal(csv.stage, 'Concept');
+  assert.ok(!csv.storeLinks?.some(({ url }) => url === 'https://payhip.com/b/LRxzE'));
 });
 
 test('catalog has twelve unique product routes and correct review states', () => {
@@ -29,7 +31,7 @@ test('catalog has twelve unique product routes and correct review states', () =>
   assert.equal(products[0].stage, 'Bản duyệt v1.0.0');
   assert.equal(products[1].stage, 'Bản duyệt RC5');
   const concepts = products.filter(({ group }) => group === 'Concept đang phát triển');
-  assert.equal(concepts.length, 2);
+  assert.equal(concepts.length, 3);
   assert.equal(products.find(({ slug }) => slug === 'product-listing-ai-playbook').stage, 'Có sẵn trên Whop');
   assert.ok(concepts.every(({ stage }) => stage === 'Concept'));
   assert.ok(concepts.every(({ example, table }) => example?.length || table?.length));

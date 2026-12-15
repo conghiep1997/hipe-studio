@@ -52,14 +52,16 @@ test('all twelve products have complete English copy and unchanged Vietnamese so
 });
 
 test('homepage links all twelve products and derives the concept count from the cards', () => {
+  const conceptCount = products.filter(({ group }) => group === 'Concept đang phát triển').length;
   for (const locale of ['en', 'vi']) {
     const home = renderHome(products, locale);
     for (const { slug } of products) assert.ok(home.includes(`href="${locale === 'vi' ? '/vi' : ''}/products/${slug}/"`), slug);
     const section = home.split('id="concepts"')[1].split('<section')[0];
-    assert.equal((section.match(/class="catalog-row"/g) || []).length, 2);
-    assert.ok(section.includes(locale === 'vi' ? '2 ý tưởng đang phát triển' : '2 ideas in development'));
+    assert.equal((section.match(/class="catalog-row"/g) || []).length, conceptCount);
+    assert.ok(section.includes(locale === 'vi' ? `${conceptCount} ý tưởng đang phát triển` : `${conceptCount} ideas in development`));
     const reduced = renderHome(products.filter(({ slug }) => slug !== 'creator-desk-sfx'), locale);
-    assert.ok(reduced.includes(locale === 'vi' ? '1 ý tưởng đang phát triển' : '1 ideas in development'));
+    const reducedConceptCount = conceptCount - 1;
+    assert.ok(reduced.includes(locale === 'vi' ? `${reducedConceptCount} ý tưởng đang phát triển` : `${reducedConceptCount} ideas in development`));
   }
 });
 

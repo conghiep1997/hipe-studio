@@ -193,8 +193,8 @@
   {
     "slug": "table-to-csv-extension",
     "name": "Table to CSV Extension",
-    "group": "Sản phẩm có sẵn",
-    "stage": "Có sẵn",
+    "group": "Concept đang phát triển",
+    "stage": "Concept",
     "summary": "Chuyển bảng HTML đang xem thành CSV có thể tải về.",
     "body": "Thử chọn cột từ bảng HTML mẫu, xem và sao chép CSV ngay trong trình duyệt. Ô có thể bị hiểu là công thức được thêm dấu nháy đơn trước khi xuất.",
     "demoTitle": "Bảng HTML · dữ liệu minh họa",
@@ -220,13 +220,7 @@
         "Mẫu kiểm tra công thức"
       ]
     ],
-    "cta": "Xem ví dụ xuất CSV",
-    "storeLinks": [
-      {
-        "url": "https://payhip.com/b/LRxzE",
-        "label": "Mua trên Payhip"
-      }
-    ]
+    "cta": "Xem ví dụ xuất CSV"
   },
   {
     "slug": "commerce-outline-icons",
