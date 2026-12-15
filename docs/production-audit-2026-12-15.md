@@ -137,3 +137,11 @@ The canonical site deployment is live, but media cache invalidation is still ope
 - Wrangler `4.173.1` Direct Upload to Pages project `hipe-studio`, production branch `master`, completed at https://18fbdac9.hipe-studio.pages.dev/ using explicit `dist/`. It warned that `wrangler.jsonc` lacks `pages_build_output_dir` and ignored that config for this upload.
 - Query-busted GET checks to the deployment URL and canonical `www` domain returned HTTP 200 for all four product pages; each rendered the combined English status and no marketplace CTA. Local build/output checks passed; the full test suite and visual browser review were not run. The Codex IAB remains unavailable.
 - No marketplace listings, media, buyer packages, entitlements, prices, DNS or certificates changed. Candidate media and operations video gates remain open; do not mark the portfolio DONE.
+
+## Budget and ReelDay media status — 15 December 2026
+
+- Budget RC5 has three approved workbook screenshots but no approved operations video. ReelDay's workflow diagram is illustrative; the audition sheet remains review-only and rights-pending, and no approved operations media is available.
+- Updated both public product badges in all 10 locales: Budget says its review copy has no operations video; ReelDay says operations media is pending review. ReelDay retains its local-application badge style.
+- Commit `8208c5f` was pushed to `master`. `node scripts/build.mjs` completed with 120 localized product routes and five selected media files. Static checks confirmed the two localized badges across all 10 locale outputs.
+- Wrangler `4.173.1` Direct Upload to Pages project `hipe-studio`, production branch `master`, completed for source `8208c5f`. Latest deployment URL: https://1f8fce9d.hipe-studio.pages.dev/. Read-only query-busted GETs to that deployment and `https://www.hipestudio.abrdns.com/vi/products/irregular-income-budget-2027/` and `/vi/products/reelday-studio/` returned HTTP 200 with the expected Vietnamese status badges.
+- Wrangler warned that `wrangler.jsonc` lacks `pages_build_output_dir` and ignored that config for the explicit `dist/` upload. Codex IAB remains unavailable, so visual browser acceptance is blocked. No seller listings or product packages were edited. Both products remain open until approved operational media and the remaining release gates are complete.
