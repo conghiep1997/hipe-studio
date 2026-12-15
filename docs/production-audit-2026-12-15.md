@@ -90,3 +90,11 @@ The canonical site deployment is live, but media cache invalidation is still ope
 - The Product Image Batch page no longer renders an empty description paragraph.
 - `node scripts/build.mjs` succeeded with 120 localized product routes and five media files. Static inspection found 12 public products, six private products, zero media missing an approval flag, no candidate route in `dist/`, and no empty Product Image Batch body node. The full test suite was not run in this fix pass.
 - Commit `f47e560` was pushed to `master` and deployed to https://577a9e5f.hipe-studio.pages.dev/. Post-deploy HTTP checks: deployment homepage and custom-domain product/home routes returned 200; candidate route and candidate image returned 404; approved image returned 200; sitemap returned 200 with 130 URLs. Product Image Batch has no empty body node.
+
+## Lite listing CTA withdrawal — 15 December 2026
+
+- Commit `719d049d99f579853e53187a8b91d02bdbeea3ff` removes all outgoing store buttons from the four product pages whose Lite delivery remains unverified: Shop Profit Calculator, Product Image Batch Kit, Product Listing AI Playbook and Indie Launch Directory. Local demonstrations and the Lite review status remain available.
+- `SITE_URL=https://www.hipestudio.abrdns.com npm.cmd run verify:ci` passed: 46/46 tests, 120 localized product routes, build/output validation and HTTP smoke. A static post-build check found zero external store buttons across all 40 localized pages for those four products.
+- Wrangler deployed production branch `master` at https://fded09fc.hipe-studio.pages.dev/. Post-deploy direct GET checks returned 200 for 40 localized product routes and eight canonical routes (plain plus cache-busting query); all had zero external store buttons. The Shop Profit page retained its in-page demo link. No checkout or buyer download was attempted.
+- The Codex in-app browser is unavailable in this session (`browsers=[]`; `Local browser access is unavailable for this chat`), so no visual browser preview was performed. The local build and HTTP smoke checks passed.
+- The unreferenced `shop-profit-pro-results.png` edge object still returned `200 HIT`, `Age: 33608`; a cache-busting query returned 404. The Cloudflare account used for Pages still has no `abrdns.com` zone access, so owner-side cache purge remains open. No marketplace listing was changed.
