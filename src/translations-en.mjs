@@ -146,7 +146,7 @@ Xem giao diện & kết quả mẫu|See the interface & sample output
 Lite · chọn thư mục đầu vào/đầu ra và preview tên file|Lite · select input/output folders and preview filenames
 Pro · thêm nén, chuyển WebP và đổi tên theo mẫu|Pro · compression, WebP conversion, and pattern-based renaming
 Kết quả thực tế · giữ nguyên ảnh gốc, báo cáo chi tiết từng file|Actual output · originals preserved, with a detailed per-file report
-Luồng xử lý thực tế (v1.0.0)|Actual processing workflow
+Luồng xử lý ảnh|Image processing workflow
 Luồng mẫu|Sample workflow
 Chọn thư mục ảnh đầu vào (hỗ trợ Unicode, giữ nguyên ảnh gốc)|Choose an input folder (Unicode supported; originals preserved)
 Preview kế hoạch đổi tên và kích thước trước khi chạy|Preview filenames and dimensions before running
