@@ -4,49 +4,56 @@
     "source": "Niche Forge · products/shop-profit-calculator/marketing/preview/01-lite-calculator.png",
     "basis": "Excel desktop export of Shop Profit Calculator Lite v0.1.0",
     "sharing": "review image; no workbook copied",
-    "sha256": "ec38c81a1d3032b13c0e5a2483458b217fe251fdc3cc41e9c93e9713b52998a3"
+    "sha256": "ec38c81a1d3032b13c0e5a2483458b217fe251fdc3cc41e9c93e9713b52998a3",
+    "publishable": true
   },
   {
     "file": "shop-profit-pro-inputs.png",
     "source": "Niche Forge · products/shop-profit-calculator/marketing/preview/pro-products-inputs-zoom.png",
     "basis": "Excel export, Pro input columns",
     "sharing": "fictional sample row",
-    "sha256": "f395f54a8e5add9a4d4034695a926ee1fbc8d8b3d48ce6abce598b08fd7d0369"
+    "sha256": "f395f54a8e5add9a4d4034695a926ee1fbc8d8b3d48ce6abce598b08fd7d0369",
+    "publishable": false
   },
   {
     "file": "shop-profit-pro-results.png",
     "source": "Niche Forge · products/shop-profit-calculator/marketing/preview/pro-products-calculations-zoom.png",
     "basis": "Excel export, calculated columns",
     "sharing": "fictional sample row",
-    "sha256": "51454722f59ed84d1aea100355baca5209c3acdef15360d897ad83ecc4071f28"
+    "sha256": "51454722f59ed84d1aea100355baca5209c3acdef15360d897ad83ecc4071f28",
+    "publishable": false
   },
   {
     "file": "shop-profit-scenarios.png",
     "source": "Niche Forge · products/shop-profit-calculator/marketing/preview/04-pro-scenarios.png",
     "basis": "Excel desktop export",
     "sharing": "review image",
-    "sha256": "33cd0490308bfb48e902864b2574babc91c2ab74bc006816f8aa010652fd861c"
+    "sha256": "33cd0490308bfb48e902864b2574babc91c2ab74bc006816f8aa010652fd861c",
+    "publishable": false
   },
   {
     "file": "budget-start-here.png",
     "source": "Niche Forge · work/hipe-studio-irregular-income-budget-2027-rc5/qa/captures/start-here.png",
     "basis": "RC5 capture manifest sha256 aa3b9bd9e3e18ac34633e0d3d330f601349114a9f1b458a106a19811a64f6cf2",
     "sharing": "review capture",
-    "sha256": "aa3b9bd9e3e18ac34633e0d3d330f601349114a9f1b458a106a19811a64f6cf2"
+    "sha256": "aa3b9bd9e3e18ac34633e0d3d330f601349114a9f1b458a106a19811a64f6cf2",
+    "publishable": true
   },
   {
     "file": "budget-transactions.png",
     "source": "Niche Forge · work/hipe-studio-irregular-income-budget-2027-rc5/qa/captures/transactions.png",
     "basis": "RC5 capture manifest sha256 6701f63be4c3e9137b0ede2f1dd5d487d7dffe9a279ebd71164f75e3d221e5fc",
     "sharing": "review capture",
-    "sha256": "6701f63be4c3e9137b0ede2f1dd5d487d7dffe9a279ebd71164f75e3d221e5fc"
+    "sha256": "6701f63be4c3e9137b0ede2f1dd5d487d7dffe9a279ebd71164f75e3d221e5fc",
+    "publishable": true
   },
   {
     "file": "budget-dashboard.png",
     "source": "Niche Forge · work/hipe-studio-irregular-income-budget-2027-rc5/qa/captures/dashboard.png",
     "basis": "RC5 capture manifest sha256 ae43963212434f4e9e852661ca1aefbbb875b697c4bbca023534a84c9eeadcfb",
     "sharing": "review capture",
-    "sha256": "ae43963212434f4e9e852661ca1aefbbb875b697c4bbca023534a84c9eeadcfb"
+    "sha256": "ae43963212434f4e9e852661ca1aefbbb875b697c4bbca023534a84c9eeadcfb",
+    "publishable": true
   },
   {
     "file": "hipe-studio.png",
@@ -54,7 +61,8 @@
     "basis": "Ảnh logo Hipe Studio gốc; biểu tượng được đóng khung bằng CSS",
     "sharing": "Ảnh thương hiệu do người dùng cung cấp cho showcase",
     "role": "brand",
-    "sha256": "ca5016c05f4efe0940dc9573329056bc25451cf8ce46c7332fe4a73712538be6"
+    "sha256": "ca5016c05f4efe0940dc9573329056bc25451cf8ce46c7332fe4a73712538be6",
+    "publishable": true
   },
   {
     "file": "shop-profit-pro-video-review.jpg",
@@ -62,7 +70,8 @@
     "basis": "Ảnh chụp kết quả tính Pro trong Excel; dữ liệu hư cấu, SHA-256 c124e1a47eb40a0e7e8ba41744aed123932ecf7edf8c909f2b8ca98a0f89b48a",
     "sharing": "Local showcase copy; reuse rights and cross-platform sync remain open",
     "role": "showcase-image",
-    "sha256": "c124e1a47eb40a0e7e8ba41744aed123932ecf7edf8c909f2b8ca98a0f89b48a"
+    "sha256": "c124e1a47eb40a0e7e8ba41744aed123932ecf7edf8c909f2b8ca98a0f89b48a",
+    "publishable": false
   },
   {
     "file": "shop-profit-pro-calculation-demo.mp4",
@@ -70,7 +79,8 @@
     "basis": "Shop Profit Pro · native Excel calculation snapshots · SHA-256 59fe86be86fea60f479c354796785827cc07cd27bd4feae4567d84ac4758c1c0",
     "sharing": "Whop video is published; website reuse and Payhip hosting checks remain open",
     "role": "showcase-video",
-    "sha256": "59fe86be86fea60f479c354796785827cc07cd27bd4feae4567d84ac4758c1c0"
+    "sha256": "59fe86be86fea60f479c354796785827cc07cd27bd4feae4567d84ac4758c1c0",
+    "publishable": false
   },
   {
     "file": "batch-lite-v124.png",
@@ -78,7 +88,8 @@
     "basis": "Product Image Batch Kit Lite v1.2.4 GUI capture; synthetic input files; SHA-256 846202fd02baf95ae0db03d97101fb6436dcd464af7de1610e6f73bb4cd1600c",
     "sharing": "Local review copy; not evidence of the package currently attached to every store",
     "role": "showcase-image",
-    "sha256": "846202fd02baf95ae0db03d97101fb6436dcd464af7de1610e6f73bb4cd1600c"
+    "sha256": "846202fd02baf95ae0db03d97101fb6436dcd464af7de1610e6f73bb4cd1600c",
+    "publishable": false
   },
   {
     "file": "batch-lite-action-zoom-safe.mp4",
@@ -86,7 +97,8 @@
     "basis": "Product Image Batch Kit Lite v1.2.4 GUI action demo with synthetic inputs; SHA-256 83ec13194b0a93d1e68c3c920f1bb8c1d1a69cbaab78257434d7ee993a097a5d",
     "sharing": "Unpublished local review candidate; not a match for the Gumroad v1.0.0 package",
     "role": "showcase-video",
-    "sha256": "83ec13194b0a93d1e68c3c920f1bb8c1d1a69cbaab78257434d7ee993a097a5d"
+    "sha256": "83ec13194b0a93d1e68c3c920f1bb8c1d1a69cbaab78257434d7ee993a097a5d",
+    "publishable": false
   },
   {
     "file": "playbook-review.jpg",
@@ -94,7 +106,8 @@
     "basis": "Retained fictional Product Listing AI Playbook example; SHA-256 dfdee92a35d6e2a58b5fa6fa8180f41c9000c19db51883f136a272964665a631",
     "sharing": "Local showcase copy; tier alignment and website reuse rights remain open",
     "role": "showcase-image",
-    "sha256": "dfdee92a35d6e2a58b5fa6fa8180f41c9000c19db51883f136a272964665a631"
+    "sha256": "dfdee92a35d6e2a58b5fa6fa8180f41c9000c19db51883f136a272964665a631",
+    "publishable": false
   },
   {
     "file": "playbook-retained-example-walkthrough.mp4",
@@ -102,7 +115,8 @@
     "basis": "Product Listing AI Playbook included Lite workflow; no live AI/copy/send action; SHA-256 ea8170780edd456736a5c06d318b3b0594d6fa8dc54f28ed1b5b48b796e8880f",
     "sharing": "Whop video is published; website reuse and playback checks remain open",
     "role": "showcase-video",
-    "sha256": "ea8170780edd456736a5c06d318b3b0594d6fa8dc54f28ed1b5b48b796e8880f"
+    "sha256": "ea8170780edd456736a5c06d318b3b0594d6fa8dc54f28ed1b5b48b796e8880f",
+    "publishable": false
   },
   {
     "file": "indie-directory-pro-preview.png",
@@ -110,7 +124,8 @@
     "basis": "Indie Launch Directory Pro filter sample; dated CSV snapshot; SHA-256 1a974c071dc8aa0d68e41453f2ccb12e1286bddea1a6ad66e321a4d9da4bf7ba",
     "sharing": "Prepared local candidate; directory data, fee/rule recency and rights remain open",
     "role": "showcase-image",
-    "sha256": "1a974c071dc8aa0d68e41453f2ccb12e1286bddea1a6ad66e321a4d9da4bf7ba"
+    "sha256": "1a974c071dc8aa0d68e41453f2ccb12e1286bddea1a6ad66e321a4d9da4bf7ba",
+    "publishable": false
   },
   {
     "file": "indie-directory-pro-filter-demo.mp4",
@@ -118,7 +133,8 @@
     "basis": "Indie Launch Directory Pro dated CSV filter demo; SHA-256 1aa5c397fe68d22ab549b9000c90a55370b615c83f977ea09f93db00849334a1",
     "sharing": "Prepared unpublished candidate; not continuous mouse action; current fees/rules are unverified",
     "role": "showcase-video",
-    "sha256": "1aa5c397fe68d22ab549b9000c90a55370b615c83f977ea09f93db00849334a1"
+    "sha256": "1aa5c397fe68d22ab549b9000c90a55370b615c83f977ea09f93db00849334a1",
+    "publishable": false
   },
   {
     "file": "commerce-icons-full60-overview.png",
@@ -126,7 +142,8 @@
     "basis": "Exact Full60 candidate ZIP 5a795017b5604fd6d9e269f00fa443d08e4caca5f4938ca154e42218f48dbc4a; SHA-256 63f7d20f0317e0ed28606228d75dbb562d584972678828c47f4e47c51093b7dc",
     "sharing": "Local asset preview candidate; package, tier, license and optical review remain open",
     "role": "showcase-image",
-    "sha256": "63f7d20f0317e0ed28606228d75dbb562d584972678828c47f4e47c51093b7dc"
+    "sha256": "63f7d20f0317e0ed28606228d75dbb562d584972678828c47f4e47c51093b7dc",
+    "publishable": false
   },
   {
     "file": "commerce-icons-full60-truck-detail.png",
@@ -134,7 +151,8 @@
     "basis": "Exact truck.svg from Full60 candidate at 16/24/32 px; SHA-256 e4200b84bdec7802df8c7861997797b563618baf64ff6a0a862f23bc783de156",
     "sharing": "Local asset preview candidate; not buyer-package confirmation",
     "role": "showcase-image",
-    "sha256": "e4200b84bdec7802df8c7861997797b563618baf64ff6a0a862f23bc783de156"
+    "sha256": "e4200b84bdec7802df8c7861997797b563618baf64ff6a0a862f23bc783de156",
+    "publishable": false
   },
   {
     "file": "commerce-icons-full60-asset-preview.mp4",
@@ -142,7 +160,8 @@
     "basis": "Asset-rendered preview of exact Full60 candidate; H.264, 1280×720, 13 sec; SHA-256 3b70d72be267fc13711d02d38b2d80d6218294a10842db3fbe6b044a7dfa5f2d",
     "sharing": "Local preview only; not an application operation recording; license and final tier remain open",
     "role": "showcase-video",
-    "sha256": "3b70d72be267fc13711d02d38b2d80d6218294a10842db3fbe6b044a7dfa5f2d"
+    "sha256": "3b70d72be267fc13711d02d38b2d80d6218294a10842db3fbe6b044a7dfa5f2d",
+    "publishable": false
   },
   {
     "file": "laser-quote-live.png",
@@ -150,7 +169,8 @@
     "basis": "Laser & 3D Print Quote candidate 1c24392be735f7a029215acd5633a4f10367f409ed096536324b58dcd86b5e1e; SHA-256 47abfcee64603f4061e685b0c05b283368086455b83962bc337e4324bf0809b2",
     "sharing": "Local candidate; independent review, rights/tier and buyer package parity remain open.",
     "role": "showcase-image",
-    "sha256": "47abfcee64603f4061e685b0c05b283368086455b83962bc337e4324bf0809b2"
+    "sha256": "47abfcee64603f4061e685b0c05b283368086455b83962bc337e4324bf0809b2",
+    "publishable": false
   },
   {
     "file": "laser-quote-focus.png",
@@ -158,7 +178,8 @@
     "basis": "Laser & 3D Print Quote candidate 1c24392be735f7a029215acd5633a4f10367f409ed096536324b58dcd86b5e1e; SHA-256 5f48659984fa31a86d8d0304ad9f84c75c194d325565e70511e3af9ca802f3d3",
     "sharing": "Local candidate; independent review, rights/tier and buyer package parity remain open.",
     "role": "showcase-image",
-    "sha256": "5f48659984fa31a86d8d0304ad9f84c75c194d325565e70511e3af9ca802f3d3"
+    "sha256": "5f48659984fa31a86d8d0304ad9f84c75c194d325565e70511e3af9ca802f3d3",
+    "publishable": false
   },
   {
     "file": "laser-quote-zoom-out.png",
@@ -166,7 +187,8 @@
     "basis": "Laser & 3D Print Quote candidate 1c24392be735f7a029215acd5633a4f10367f409ed096536324b58dcd86b5e1e; SHA-256 de4d0ee3217a2baac73bef8bdaa3947f76801f9e4de953d175eb23cf02591ee9",
     "sharing": "Local candidate; independent review, rights/tier and buyer package parity remain open.",
     "role": "showcase-image",
-    "sha256": "de4d0ee3217a2baac73bef8bdaa3947f76801f9e4de953d175eb23cf02591ee9"
+    "sha256": "de4d0ee3217a2baac73bef8bdaa3947f76801f9e4de953d175eb23cf02591ee9",
+    "publishable": false
   },
   {
     "file": "laser-quote-reset.png",
@@ -174,7 +196,8 @@
     "basis": "Laser & 3D Print Quote candidate 1c24392be735f7a029215acd5633a4f10367f409ed096536324b58dcd86b5e1e; SHA-256 d5b8bdabff663d81a47c383d128d17aa87f02d68e0db63e8535c8c9798c94634",
     "sharing": "Local candidate; independent review, rights/tier and buyer package parity remain open.",
     "role": "showcase-image",
-    "sha256": "d5b8bdabff663d81a47c383d128d17aa87f02d68e0db63e8535c8c9798c94634"
+    "sha256": "d5b8bdabff663d81a47c383d128d17aa87f02d68e0db63e8535c8c9798c94634",
+    "publishable": false
   },
   {
     "file": "laser-quote-operations.mp4",
@@ -182,7 +205,8 @@
     "basis": "Laser & 3D Print Quote candidate 1c24392be735f7a029215acd5633a4f10367f409ed096536324b58dcd86b5e1e; SHA-256 b0683ca6df380496866e637266b7381641ea33384bb079052925fca349baa787",
     "sharing": "Local candidate; independent review, rights/tier and buyer package parity remain open.",
     "role": "showcase-video",
-    "sha256": "b0683ca6df380496866e637266b7381641ea33384bb079052925fca349baa787"
+    "sha256": "b0683ca6df380496866e637266b7381641ea33384bb079052925fca349baa787",
+    "publishable": false
   },
   {
     "file": "reseller-profit-after-sale.png",
@@ -190,7 +214,8 @@
     "basis": "Reseller app candidate a2206a8c488e3dd6fcd703585f9fbe6387f677195f6fcf79d3d0bb5b822e73ab; SHA-256 e9dbacf55f54187083f6955fd3e99c7a5e72acdba9242292d73780744713422c",
     "sharing": "Local app only; current workbook/app mapping, independent review, rights/tier and buyer delivery remain open.",
     "role": "showcase-image",
-    "sha256": "e9dbacf55f54187083f6955fd3e99c7a5e72acdba9242292d73780744713422c"
+    "sha256": "e9dbacf55f54187083f6955fd3e99c7a5e72acdba9242292d73780744713422c",
+    "publishable": false
   },
   {
     "file": "reseller-profit-focus.png",
@@ -198,7 +223,8 @@
     "basis": "Reseller app candidate a2206a8c488e3dd6fcd703585f9fbe6387f677195f6fcf79d3d0bb5b822e73ab; SHA-256 f7806a371138289cbfe7931c2ec1c5f3f8a9e89a93ce800419e9e714221e1684",
     "sharing": "Local app only; current workbook/app mapping, independent review, rights/tier and buyer delivery remain open.",
     "role": "showcase-image",
-    "sha256": "f7806a371138289cbfe7931c2ec1c5f3f8a9e89a93ce800419e9e714221e1684"
+    "sha256": "f7806a371138289cbfe7931c2ec1c5f3f8a9e89a93ce800419e9e714221e1684",
+    "publishable": false
   },
   {
     "file": "reseller-profit-operations.mp4",
@@ -206,7 +232,8 @@
     "basis": "Reseller app candidate a2206a8c488e3dd6fcd703585f9fbe6387f677195f6fcf79d3d0bb5b822e73ab; SHA-256 b2677d0f384c9e83d5e55aec36302165fd791655fb6a25f1b51017574624575b",
     "sharing": "Local app only; current workbook/app mapping, independent review, rights/tier and buyer delivery remain open.",
     "role": "showcase-video",
-    "sha256": "b2677d0f384c9e83d5e55aec36302165fd791655fb6a25f1b51017574624575b"
+    "sha256": "b2677d0f384c9e83d5e55aec36302165fd791655fb6a25f1b51017574624575b",
+    "publishable": false
   },
   {
     "file": "bakery-full-preview.png",
@@ -214,7 +241,8 @@
     "basis": "Home Bakery app candidate 87b8c9e6c5b937b5f85d366817e141bb8fccf04e3ce241a46f8a8dbad9cd8d66; SHA-256 0e78196871de170832ffad104a512064635b12a221178a74ac14832efaca709b",
     "sharing": "Title-normalized local app candidate; not the mapped Lite/Pro workbook package; rights, Excel and buyer parity remain open.",
     "role": "showcase-image",
-    "sha256": "0e78196871de170832ffad104a512064635b12a221178a74ac14832efaca709b"
+    "sha256": "0e78196871de170832ffad104a512064635b12a221178a74ac14832efaca709b",
+    "publishable": false
   },
   {
     "file": "bakery-calculation-focus.png",
@@ -222,7 +250,8 @@
     "basis": "Home Bakery app candidate 87b8c9e6c5b937b5f85d366817e141bb8fccf04e3ce241a46f8a8dbad9cd8d66; SHA-256 5eefe427ace0ca6b5c717e2b91140d57f92629f5000c6fb7d33210198723e9fb",
     "sharing": "Title-normalized local app candidate; not the mapped Lite/Pro workbook package; rights, Excel and buyer parity remain open.",
     "role": "showcase-image",
-    "sha256": "5eefe427ace0ca6b5c717e2b91140d57f92629f5000c6fb7d33210198723e9fb"
+    "sha256": "5eefe427ace0ca6b5c717e2b91140d57f92629f5000c6fb7d33210198723e9fb",
+    "publishable": false
   },
   {
     "file": "bakery-zoom-in-focus.png",
@@ -230,7 +259,8 @@
     "basis": "Home Bakery app candidate 87b8c9e6c5b937b5f85d366817e141bb8fccf04e3ce241a46f8a8dbad9cd8d66; SHA-256 9b8737649417fc8433135aeb8890d9295a29905be9b0f10605eb0223e4a53094",
     "sharing": "Title-normalized local app candidate; not the mapped Lite/Pro workbook package; rights, Excel and buyer parity remain open.",
     "role": "showcase-image",
-    "sha256": "9b8737649417fc8433135aeb8890d9295a29905be9b0f10605eb0223e4a53094"
+    "sha256": "9b8737649417fc8433135aeb8890d9295a29905be9b0f10605eb0223e4a53094",
+    "publishable": false
   },
   {
     "file": "bakery-zoom-out-overview.png",
@@ -238,7 +268,8 @@
     "basis": "Home Bakery app candidate 87b8c9e6c5b937b5f85d366817e141bb8fccf04e3ce241a46f8a8dbad9cd8d66; SHA-256 c43232fc9af0dc89247abba8fa8f80679cb9069975911db055d569a62be0040a",
     "sharing": "Title-normalized local app candidate; not the mapped Lite/Pro workbook package; rights, Excel and buyer parity remain open.",
     "role": "showcase-image",
-    "sha256": "c43232fc9af0dc89247abba8fa8f80679cb9069975911db055d569a62be0040a"
+    "sha256": "c43232fc9af0dc89247abba8fa8f80679cb9069975911db055d569a62be0040a",
+    "publishable": false
   },
   {
     "file": "bakery-operations-review.mp4",
@@ -246,7 +277,8 @@
     "basis": "Home Bakery app candidate 87b8c9e6c5b937b5f85d366817e141bb8fccf04e3ce241a46f8a8dbad9cd8d66; SHA-256 30f21944bca4d4f02e99c64cb3456aef314410d8e07cb3c219bedaa270b4bc9b",
     "sharing": "Title-normalized local app candidate; not the mapped Lite/Pro workbook package; rights, Excel and buyer parity remain open.",
     "role": "showcase-video",
-    "sha256": "30f21944bca4d4f02e99c64cb3456aef314410d8e07cb3c219bedaa270b4bc9b"
+    "sha256": "30f21944bca4d4f02e99c64cb3456aef314410d8e07cb3c219bedaa270b4bc9b",
+    "publishable": false
   },
   {
     "file": "dev-utility-bytes-320.png",
@@ -254,7 +286,8 @@
     "basis": "Dev Local Utility Kit latest Pro package candidate 830fc78289d9edc38a48e54f8e74acb64edadf77c6c76be182f88c70bc239abe; SHA-256 ab7beb37a44db9e7dd60e6563ade9f777973b9beca615ec9e124830c52a84cda",
     "sharing": "Image matches latest Pro candidate; no video is tied to this package hash. File-origin review, rights/tier and Lite buyer gate remain open.",
     "role": "showcase-image",
-    "sha256": "ab7beb37a44db9e7dd60e6563ade9f777973b9beca615ec9e124830c52a84cda"
+    "sha256": "ab7beb37a44db9e7dd60e6563ade9f777973b9beca615ec9e124830c52a84cda",
+    "publishable": false
   },
   {
     "file": "dev-utility-bytes-1280.png",
@@ -262,7 +295,8 @@
     "basis": "Dev Local Utility Kit latest Pro package candidate 830fc78289d9edc38a48e54f8e74acb64edadf77c6c76be182f88c70bc239abe; SHA-256 2e06488f5715d1d7642c95a1ce779cb9764ad0524fac63f03967389c3f198383",
     "sharing": "Image matches latest Pro candidate; no video is tied to this package hash. File-origin review, rights/tier and Lite buyer gate remain open.",
     "role": "showcase-image",
-    "sha256": "2e06488f5715d1d7642c95a1ce779cb9764ad0524fac63f03967389c3f198383"
+    "sha256": "2e06488f5715d1d7642c95a1ce779cb9764ad0524fac63f03967389c3f198383",
+    "publishable": false
   },
   {
     "file": "marketplace-cli-overview.png",
@@ -270,7 +304,8 @@
     "basis": "Marketplace Profit Calculator package candidate cb5d14f5de92d3682d498f1341b2fad48d1993d3a1dbe866b86fa296b75f401a; SHA-256 29d788c722d002de9696db0316d6338f41f07eac69a2cfe631355d5498fe04d7",
     "sharing": "CLI output replay; not a native terminal capture or browser UI. Fee assumptions are illustrative; rights, tier, delivery and review remain open.",
     "role": "showcase-image",
-    "sha256": "29d788c722d002de9696db0316d6338f41f07eac69a2cfe631355d5498fe04d7"
+    "sha256": "29d788c722d002de9696db0316d6338f41f07eac69a2cfe631355d5498fe04d7",
+    "publishable": false
   },
   {
     "file": "marketplace-cli-result-focus.png",
@@ -278,7 +313,8 @@
     "basis": "Marketplace Profit Calculator package candidate cb5d14f5de92d3682d498f1341b2fad48d1993d3a1dbe866b86fa296b75f401a; SHA-256 a3b55a95ab117da49ef6e257136f1f86678cddb565aecbbfbc3ea1e4f3225f98",
     "sharing": "CLI output replay; not a native terminal capture or browser UI. Fee assumptions are illustrative; rights, tier, delivery and review remain open.",
     "role": "showcase-image",
-    "sha256": "a3b55a95ab117da49ef6e257136f1f86678cddb565aecbbfbc3ea1e4f3225f98"
+    "sha256": "a3b55a95ab117da49ef6e257136f1f86678cddb565aecbbfbc3ea1e4f3225f98",
+    "publishable": false
   },
   {
     "file": "marketplace-cli-zoom-in.png",
@@ -286,7 +322,8 @@
     "basis": "Marketplace Profit Calculator package candidate cb5d14f5de92d3682d498f1341b2fad48d1993d3a1dbe866b86fa296b75f401a; SHA-256 e7863674483b2123faef1fc4b5ced83d4476d3e261c998c1fbcd87ae6c82345f",
     "sharing": "CLI output replay; not a native terminal capture or browser UI. Fee assumptions are illustrative; rights, tier, delivery and review remain open.",
     "role": "showcase-image",
-    "sha256": "e7863674483b2123faef1fc4b5ced83d4476d3e261c998c1fbcd87ae6c82345f"
+    "sha256": "e7863674483b2123faef1fc4b5ced83d4476d3e261c998c1fbcd87ae6c82345f",
+    "publishable": false
   },
   {
     "file": "marketplace-cli-zoom-out.png",
@@ -294,7 +331,8 @@
     "basis": "Marketplace Profit Calculator package candidate cb5d14f5de92d3682d498f1341b2fad48d1993d3a1dbe866b86fa296b75f401a; SHA-256 e03b433b6c96850cdca60a5550d15b418cc81d9d7a1950d836d43e4a5b60735a",
     "sharing": "CLI output replay; not a native terminal capture or browser UI. Fee assumptions are illustrative; rights, tier, delivery and review remain open.",
     "role": "showcase-image",
-    "sha256": "e03b433b6c96850cdca60a5550d15b418cc81d9d7a1950d836d43e4a5b60735a"
+    "sha256": "e03b433b6c96850cdca60a5550d15b418cc81d9d7a1950d836d43e4a5b60735a",
+    "publishable": false
   },
   {
     "file": "marketplace-cli-output-replay.mp4",
@@ -302,7 +340,8 @@
     "basis": "Marketplace Profit Calculator package candidate cb5d14f5de92d3682d498f1341b2fad48d1993d3a1dbe866b86fa296b75f401a; SHA-256 4d8cdb2cadeb4fd526beeb096ee138cf1983983aea7cdf8ac1ab45bf6ffb5c85",
     "sharing": "CLI output replay; not a native terminal capture or browser UI. Fee assumptions are illustrative; rights, tier, delivery and review remain open.",
     "role": "showcase-video",
-    "sha256": "4d8cdb2cadeb4fd526beeb096ee138cf1983983aea7cdf8ac1ab45bf6ffb5c85"
+    "sha256": "4d8cdb2cadeb4fd526beeb096ee138cf1983983aea7cdf8ac1ab45bf6ffb5c85",
+    "publishable": false
   },
   {
     "file": "shopify-cli-overview.png",
@@ -310,7 +349,8 @@
     "basis": "Shopify Net Profit Calculator package candidate 58c3dba558fce58ca23f13a1d181cfefe9af3f23d097040e114ac619e51a388c; SHA-256 4cc3223d747695fc626473276d43b28dba92122d1153daa36618a5811ff1f475",
     "sharing": "CLI output replay; not a native terminal capture or browser UI or live Shopify connection. Sample assumptions, rights, tier, delivery and review remain open.",
     "role": "showcase-image",
-    "sha256": "4cc3223d747695fc626473276d43b28dba92122d1153daa36618a5811ff1f475"
+    "sha256": "4cc3223d747695fc626473276d43b28dba92122d1153daa36618a5811ff1f475",
+    "publishable": false
   },
   {
     "file": "shopify-cli-result-focus.png",
@@ -318,7 +358,8 @@
     "basis": "Shopify Net Profit Calculator package candidate 58c3dba558fce58ca23f13a1d181cfefe9af3f23d097040e114ac619e51a388c; SHA-256 9d35d3fba1347f4994606c8e85b27fb292fdb9e9388eedad7b0b9cf0bd846f9d",
     "sharing": "CLI output replay; not a native terminal capture or browser UI or live Shopify connection. Sample assumptions, rights, tier, delivery and review remain open.",
     "role": "showcase-image",
-    "sha256": "9d35d3fba1347f4994606c8e85b27fb292fdb9e9388eedad7b0b9cf0bd846f9d"
+    "sha256": "9d35d3fba1347f4994606c8e85b27fb292fdb9e9388eedad7b0b9cf0bd846f9d",
+    "publishable": false
   },
   {
     "file": "shopify-cli-zoom-in.png",
@@ -326,7 +367,8 @@
     "basis": "Shopify Net Profit Calculator package candidate 58c3dba558fce58ca23f13a1d181cfefe9af3f23d097040e114ac619e51a388c; SHA-256 a4429e85d6ff22e0cb864ab9931154243c36fcd57b5ea2b15015bd5ce7dadc67",
     "sharing": "CLI output replay; not a native terminal capture or browser UI or live Shopify connection. Sample assumptions, rights, tier, delivery and review remain open.",
     "role": "showcase-image",
-    "sha256": "a4429e85d6ff22e0cb864ab9931154243c36fcd57b5ea2b15015bd5ce7dadc67"
+    "sha256": "a4429e85d6ff22e0cb864ab9931154243c36fcd57b5ea2b15015bd5ce7dadc67",
+    "publishable": false
   },
   {
     "file": "shopify-cli-zoom-out.png",
@@ -334,7 +376,8 @@
     "basis": "Shopify Net Profit Calculator package candidate 58c3dba558fce58ca23f13a1d181cfefe9af3f23d097040e114ac619e51a388c; SHA-256 368348372d055852cc8ad4eb29af70fe2eaa5c160778faeadaa54431b37ba7ce",
     "sharing": "CLI output replay; not a native terminal capture or browser UI or live Shopify connection. Sample assumptions, rights, tier, delivery and review remain open.",
     "role": "showcase-image",
-    "sha256": "368348372d055852cc8ad4eb29af70fe2eaa5c160778faeadaa54431b37ba7ce"
+    "sha256": "368348372d055852cc8ad4eb29af70fe2eaa5c160778faeadaa54431b37ba7ce",
+    "publishable": false
   },
   {
     "file": "shopify-cli-output-replay.mp4",
@@ -342,6 +385,7 @@
     "basis": "Shopify Net Profit Calculator package candidate 58c3dba558fce58ca23f13a1d181cfefe9af3f23d097040e114ac619e51a388c; SHA-256 3a2e28ff55e6cc644f942e089477fca0c0c75a83bf13f7d49d497c84957ce94c",
     "sharing": "CLI output replay; not a native terminal capture or browser UI or live Shopify connection. Sample assumptions, rights, tier, delivery and review remain open.",
     "role": "showcase-video",
-    "sha256": "3a2e28ff55e6cc644f942e089477fca0c0c75a83bf13f7d49d497c84957ce94c"
+    "sha256": "3a2e28ff55e6cc644f942e089477fca0c0c75a83bf13f7d49d497c84957ce94c",
+    "publishable": false
   }
 ]

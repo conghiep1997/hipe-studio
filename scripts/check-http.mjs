@@ -40,7 +40,7 @@ try {
       const html = await response.text();
       assert.ok(html.includes(product.name.replaceAll('&','&amp;')), `${product.slug}: missing title`);
     }
-    for (const candidate of catalog.filter(({ stage }) => stage === 'Candidate cục bộ')) {
+    for (const candidate of catalog.filter(({ visibility }) => visibility !== 'public')) {
       const response = await fetch(`${address}${prefix}/products/${candidate.slug}/`);
       assert.equal(response.status, 404, `${candidate.slug} must remain private`);
     }

@@ -52,9 +52,10 @@ Kiểm thử gồm logic CSV/prompt/validation, adapter trình duyệt với DOM
 
 ## Cấu trúc nội dung
 
-- `content/fixtures/products.json`: danh mục, trạng thái và ví dụ concept.
-- `content/media-sources.json`: danh sách cho phép build, nguồn, hash và phạm vi chia sẻ của ảnh/video.
+- `content/fixtures/products.json`: danh mục, trạng thái, `visibility` public/private và ví dụ concept.
+- `content/media-sources.json`: nguồn, hash, phạm vi chia sẻ và cờ `publishable` rõ ràng cho từng ảnh/video.
 - `content/media/`: ảnh/video đã duyệt chia sẻ, media review local-only và logo Hipe Studio do người dùng cung cấp; build chỉ chép các tệp được `src/public-catalog.mjs` chọn. Không có workbook hoặc phụ thuộc đường dẫn nguồn trong public build.
+- `src/public-catalog.mjs`: default-deny sản phẩm không có `visibility: "public"`; build dừng nếu media được tham chiếu chưa có `publishable: true`.
 - `src/`: template, CSS và phép tính độc lập.
 - `assets/fonts/`: Be Vietnam Pro subset cho Latin và tiếng Việt, kèm SIL OFL 1.1.
 - `scripts/build.mjs`: chỉ chép media có trong manifest vào `dist/`.

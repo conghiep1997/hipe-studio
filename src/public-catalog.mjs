@@ -1,11 +1,10 @@
-const PRIVATE_STAGES = new Set(['Candidate cục bộ']);
-
 export function selectPublicProducts(catalog) {
-  return catalog.filter(({ stage }) => !PRIVATE_STAGES.has(stage));
+  return catalog.filter(({ visibility }) => visibility === 'public');
 }
 
 export function selectPublicMedia(products, manifest) {
   const files = new Set(manifest.filter(({ role }) => role === 'brand').map(({ file }) => file));
+  const mediaByFile = new Map(manifest.map((entry) => [entry.file, entry]));
 
   for (const product of products) {
     for (const file of product.media || []) files.add(file);
@@ -18,8 +17,10 @@ export function selectPublicMedia(products, manifest) {
     }
   }
 
-  const missing = [...files].filter((file) => !manifest.some((entry) => entry.file === file));
+  const missing = [...files].filter((file) => !mediaByFile.has(file));
   if (missing.length) throw new Error(`Public media missing from content/media-sources.json: ${missing.join(', ')}`);
+  const unapproved = [...files].filter((file) => mediaByFile.get(file).publishable !== true);
+  if (unapproved.length) throw new Error(`Public media not approved for publication: ${unapproved.join(', ')}`);
 
-  return manifest.filter(({ file }) => files.has(file));
+  return manifest.filter(({ file, publishable }) => files.has(file) && publishable === true);
 }
