@@ -82,6 +82,8 @@ Danh mục âm thanh giao diện cho các khoảnh khắc làm việc của ngư
 Mô tả luồng từ thanh toán đến cấp quyền tải cho sản phẩm số.|A workflow from payment to download access for digital products.
 Chạy trên máy cá nhân|Runs on your computer
 Ứng dụng cục bộ|Local application
+Bản duyệt RC5 · chưa có video thao tác|Review RC5 · no operations video yet
+Ứng dụng cục bộ · media thao tác đang chờ duyệt|Local app · product operations media under review
 Studio cục bộ để tạo tác vụ video, theo dõi tiến trình và nhận MP4.|A local studio for creating video jobs, tracking progress, and receiving MP4 files.
  Sơ đồ bên cạnh minh họa luồng sử dụng.| The diagram illustrates the workflow.
 Xem quy trình dựng video|Explore the video workflow

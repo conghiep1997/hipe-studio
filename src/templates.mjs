@@ -3,7 +3,7 @@ import { csvDemo, playbookDemo } from './product-demo-templates.mjs';
 import { localizePage } from './i18n.mjs';
 const esc = (value = '') => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const href = (slug) => `/products/${encodeURIComponent(slug)}/`;
-const stageClass = (stage) => stage.startsWith('Concept') ? 'concept' : stage === 'Ứng dụng cục bộ' ? 'local' : 'review';
+const stageClass = (stage) => stage.startsWith('Concept') ? 'concept' : stage.startsWith('Ứng dụng cục bộ') ? 'local' : 'review';
 const badge = (stage) => `<span class="status ${stageClass(stage)}">${esc(stage)}</span>`;
 const trackedUrl = (baseUrl, campaign) => {
   const url = new URL(baseUrl);
