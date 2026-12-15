@@ -3,9 +3,12 @@ import { spawn } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import { once } from 'node:events';
 import { locales } from '../src/i18n.mjs';
+import { selectPublicMedia, selectPublicProducts } from '../src/public-catalog.mjs';
 
-const products = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
+const catalog = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
+const products = selectPublicProducts(catalog);
 const manifest = JSON.parse(await readFile(new URL('../content/media-sources.json', import.meta.url), 'utf8'));
+const media = selectPublicMedia(products, manifest);
 const child = spawn(process.execPath, ['scripts/preview.mjs'], { env: { ...process.env, PORT:'0' }, stdio: ['ignore','pipe','pipe'] });
 let stderr = '';
 child.stderr.setEncoding('utf8');
@@ -37,17 +40,25 @@ try {
       const html = await response.text();
       assert.ok(html.includes(product.name.replaceAll('&','&amp;')), `${product.slug}: missing title`);
     }
+    for (const candidate of catalog.filter(({ stage }) => stage === 'Candidate cục bộ')) {
+      const response = await fetch(`${address}${prefix}/products/${candidate.slug}/`);
+      assert.equal(response.status, 404, `${candidate.slug} must remain private`);
+    }
   }
   const sitemap = await fetch(`${address}/sitemap.xml`);
   assert.equal(sitemap.status, 200);
   assert.match(sitemap.headers.get('content-type'), /^application\/xml/);
   assert.equal(((await sitemap.text()).match(/<loc>/g) || []).length, (products.length + 1) * locales.length);
-  for (const {file} of manifest) {
+  for (const {file} of media) {
     const response = await fetch(`${address}/media/${file}`);
     assert.equal(response.status, 200, file);
     const expectedType = file.endsWith('.png') ? /^image\/png/ : file.endsWith('.jpg') ? /^image\/jpeg/ : /^video\/mp4/;
     assert.match(response.headers.get('content-type'), expectedType);
     assert.ok((await response.arrayBuffer()).byteLength > 0, `${file}: empty media`);
+  }
+  for (const {file} of manifest.filter(({ file }) => !media.some((entry) => entry.file === file))) {
+    const response = await fetch(`${address}/media/${file}`);
+    assert.equal(response.status, 404, `${file} is excluded from the public media catalog`);
   }
   const missing = await fetch(`${address}/not-a-product/`);
   for (const module of ['product-page.mjs', 'product-demos.mjs', 'shop-profit-demo.mjs', 'shop-profit.mjs', 'i18n.mjs', 'translations-en.mjs', 'translations-extra.mjs']) {
@@ -61,7 +72,7 @@ try {
   const missingVi = await fetch(`${address}/vi/not-a-product/`);
   assert.equal(missingVi.status, 404);
   assert.match(await missingVi.text(), /Không tìm thấy/);
-  console.log(`HTTP smoke passed: both homepages, ${products.length * locales.length} direct routes, sitemap, ${manifest.length} media, and localized 404s.`);
+  console.log(`HTTP smoke passed: both homepages, ${products.length * locales.length} direct routes, sitemap, ${media.length} selected public media files, and localized 404s.`);
 } finally {
   child.kill();
   if (child.exitCode === null && child.signalCode === null) await once(child, 'exit');

@@ -3,11 +3,14 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { renderHome, renderNotFound, renderProduct } from '../src/templates.mjs';
 import { locales, localePath, siteOrigin } from '../src/i18n.mjs';
+import { selectPublicMedia, selectPublicProducts } from '../src/public-catalog.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
-const products = JSON.parse(await readFile(path.join(root, 'content/fixtures/products.json'), 'utf8'));
-const media = JSON.parse(await readFile(path.join(root, 'content/media-sources.json'), 'utf8'));
+const catalog = JSON.parse(await readFile(path.join(root, 'content/fixtures/products.json'), 'utf8'));
+const products = selectPublicProducts(catalog);
+const mediaManifest = JSON.parse(await readFile(path.join(root, 'content/media-sources.json'), 'utf8'));
+const media = selectPublicMedia(products, mediaManifest);
 await rm(dist, { recursive: true, force: true });
 await mkdir(dist, { recursive: true });
 const origin = siteOrigin(process.env.SITE_URL || undefined);
@@ -19,7 +22,7 @@ for (const locale of locales) {
   for (const product of products) {
     const folder = path.join(base, 'products', product.slug);
     await mkdir(folder, { recursive: true });
-    await writeFile(path.join(folder, 'index.html'), renderProduct(product, locale, origin));
+    await writeFile(path.join(folder, 'index.html'), renderProduct(product, locale, origin, products.length));
   }
 }
 const routes = ['/', ...products.map(({ slug }) => `/products/${slug}/`)];

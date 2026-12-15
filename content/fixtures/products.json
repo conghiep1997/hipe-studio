@@ -3,45 +3,19 @@
     "slug": "shop-profit-calculator",
     "name": "Shop Profit Calculator",
     "group": "Sản phẩm đang duyệt",
-    "stage": "Bản duyệt v1.0.0",
+    "stage": "Đang xác minh khả năng nhận Lite",
     "utmCampaign": "sku01-shop-profit",
     "summary": "Tính lợi nhuận sau phí sàn, chi phí, quảng cáo và hoàn tiền trước khi chốt giá bán.",
-    "body": "Bản Lite giữ phép tính gọn trong một trang; Pro mở rộng sang danh mục và kịch bản. Ảnh là bản xuất từ bảng tính Excel thật. Mẫu tương tác bên dưới tính ở trình duyệt và không lưu dữ liệu.",
+    "body": "Mẫu tương tác bên dưới tính ở trình duyệt và không lưu dữ liệu.",
     "media": [
-      "shop-profit-lite.png",
-      "shop-profit-pro-inputs.png",
-      "shop-profit-pro-results.png",
-      "shop-profit-scenarios.png"
+      "shop-profit-lite.png"
     ],
-    "showcaseMedia": {
-      "video": "shop-profit-pro-calculation-demo.mp4",
-      "poster": "shop-profit-pro-video-review.jpg",
-      "caption": "Pro · Tính toán trong Excel với dữ liệu mẫu hư cấu; clip không đại diện cho Lite.",
-      "images": [
-        {
-          "file": "shop-profit-pro-video-review.jpg",
-          "alt": "Ảnh sản phẩm: Shop Profit Calculator Pro"
-        }
-      ]
-    },
     "demoKind": "shop-profit",
     "cta": "Thử với số liệu mẫu",
     "storeLinks": [
       {
-        "url": "https://payhip.com/b/Pt4gU",
-        "label": "Mua trên Payhip"
-      },
-      {
-        "url": "https://hipestudiovn.gumroad.com/l/shop-profit-calculator-pro",
-        "label": "Mua Pro trên Gumroad"
-      },
-      {
         "url": "https://hipestudiovn.gumroad.com/l/shop-profit-calculator-lite",
-        "label": "Tải Lite trên Gumroad"
-      },
-      {
-        "url": "https://whop.com/niche-forgeh/shop-profit-margin-calculator-google-sheets-excel/",
-        "label": "Mua trên Whop"
+        "label": "Xem listing Lite trên Gumroad"
       }
     ]
   },
@@ -68,21 +42,10 @@
   {
     "slug": "product-listing-ai-playbook",
     "name": "Product Listing AI Playbook",
-    "group": "Sản phẩm có sẵn",
-    "stage": "Có sẵn trên Whop",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Đang xác minh khả năng nhận Lite",
     "summary": "Biến bản mô tả sản phẩm thành nội dung đăng bán, rồi kiểm tra các khẳng định trước khi đăng.",
     "body": "Điền thông tin sản phẩm để soạn prompt đăng bán và danh sách khẳng định cần kiểm tra. Bản xem trước dùng mẫu có sẵn, không gọi AI hay gửi dữ liệu.",
-    "showcaseMedia": {
-      "video": "playbook-retained-example-walkthrough.mp4",
-      "poster": "playbook-review.jpg",
-      "caption": "Lite · Ví dụ hư cấu; video không gọi AI hoặc tự sao chép/gửi nội dung.",
-      "images": [
-        {
-          "file": "playbook-review.jpg",
-          "alt": "Ảnh sản phẩm: Product Listing AI Playbook Lite"
-        }
-      ]
-    },
     "demoTitle": "Mô tả → nội dung → kiểm tra khẳng định",
     "example": [
       "Đầu vào: tệp PDF tĩnh, không chỉnh sửa, 12 trang lập kế hoạch tuần; khổ A4 và US Letter.",
@@ -93,16 +56,8 @@
     "cta": "Xem ví dụ nội dung đăng bán",
     "storeLinks": [
       {
-        "url": "https://payhip.com/b/WDjM8",
-        "label": "Mua trên Payhip"
-      },
-      {
-        "url": "https://whop.com/niche-forgeh/e-commerce-product-listing-ai-prompt-playbook/",
-        "label": "Mua trên Whop"
-      },
-      {
-        "url": "https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-pro",
-        "label": "Mua trên Gumroad"
+        "url": "https://hipe-studio.itch.io/product-listing-ai-playbook-lite-v101",
+        "label": "Xem listing Lite trên itch.io"
       }
     ]
   },
@@ -110,46 +65,28 @@
     "slug": "product-image-batch-kit",
     "name": "Product Image Batch Kit",
     "group": "Sản phẩm đang duyệt",
-    "stage": "Bản duyệt v1.0.0",
+    "stage": "Đang xác minh khả năng nhận Lite",
     "utmCampaign": "sku03-image-batch",
     "storeLinks": [
       {
-        "url": "https://payhip.com/b/UDgIH",
-        "label": "Mua trên Payhip"
-      },
-      {
         "url": "https://hipe-studio.itch.io/product-image-batch-kit-lite",
-        "label": "Tải Lite trên itch.io"
-      },
-      {
-        "url": "https://hipestudiovn.gumroad.com/l/product-image-batch-kit-pro",
-        "label": "Mua Pro trên Gumroad"
+        "label": "Xem listing Lite trên itch.io"
       },
       {
         "url": "https://hipestudiovn.gumroad.com/l/product-image-batch-kit-lite",
-        "label": "Tải Lite trên Gumroad"
+        "label": "Xem listing Lite trên Gumroad"
       }
     ],
-    "summary": "Resize, nén, chuyển WebP và đổi tên hàng loạt ảnh sản phẩm trên Windows (GUI + CLI).",
-    "body": "Xem trước tên tệp, đổi kích thước và tạo bản sao trên Windows. Bản Pro thêm lựa chọn định dạng, chất lượng và tiền tố.",
+    "summary": "Bản minh họa giao diện; khả năng nhận gói Lite đang chờ xác minh.",
+    "body": "",
     "demoTitle": "Luồng xử lý ảnh",
-    "showcaseMedia": {
-      "video": "batch-lite-action-zoom-safe.mp4",
-      "poster": "batch-lite-v124.png",
-      "caption": "Lite · Video dùng giao diện Lite với ảnh tổng hợp; chưa xác nhận khớp package cửa hàng hiện tại.",
-      "images": [
-        {
-          "file": "batch-lite-v124.png",
-          "alt": "Ảnh sản phẩm: Product Image Batch Kit Lite"
-        }
-      ]
-    },
     "example": [
       "Chọn thư mục ảnh đầu vào (hỗ trợ Unicode, giữ nguyên ảnh gốc)",
       "Preview kế hoạch đổi tên và kích thước trước khi chạy",
       "Xuất sang thư mục riêng, báo cáo số lượng thành công/bỏ qua/lỗi"
     ],
-    "cta": "Xem quy trình xử lý ảnh"
+    "cta": "Xem quy trình xử lý ảnh",
+    "media": []
   },
   {
     "slug": "n8n-content-research-pack",
@@ -194,8 +131,8 @@
   {
     "slug": "indie-launch-directory",
     "name": "Indie Launch Directory",
-    "group": "Sản phẩm có sẵn",
-    "stage": "Có sẵn",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Đang xác minh khả năng nhận Lite",
     "summary": "Danh mục kênh ra mắt dành cho sản phẩm độc lập.",
     "body": "Danh mục có 60 kênh, thông tin đối tượng, phí, yêu cầu và đường dẫn gửi; dữ liệu là bản snapshot cố định.",
     "demoTitle": "Các cột trong dữ liệu",
@@ -212,25 +149,10 @@
       "notes — ghi chú"
     ],
     "cta": "Xem cấu trúc danh mục",
-    "showcaseMedia": {
-      "video": "indie-directory-pro-filter-demo.mp4",
-      "poster": "indie-directory-pro-preview.png",
-      "caption": "Pro · Snapshot CSV có ngày, 8/60 dòng; phí và quy định chưa được xác minh hiện tại.",
-      "images": [
-        {
-          "file": "indie-directory-pro-preview.png",
-          "alt": "Ảnh sản phẩm: Indie Launch Directory Pro"
-        }
-      ]
-    },
     "storeLinks": [
       {
-        "url": "https://payhip.com/b/PZeoa",
-        "label": "Mua trên Payhip"
-      },
-      {
-        "url": "https://hipestudiovn.gumroad.com/l/indie-launch-directory-60",
-        "label": "Mua trên Gumroad"
+        "url": "https://hipe-studio.itch.io/indie-launch-directory-lite",
+        "label": "Xem listing Lite trên itch.io"
       }
     ]
   },
@@ -279,21 +201,6 @@
       "truck · package · shield",
       "star · search · filter"
     ],
-    "showcaseMedia": {
-      "video": "commerce-icons-full60-asset-preview.mp4",
-      "poster": "commerce-icons-full60-overview.png",
-      "caption": "Candidate Full60 · Preview từ tệp icon, không phải ghi hình thao tác trong app; quyền và package cuối còn mở.",
-      "images": [
-        {
-          "file": "commerce-icons-full60-overview.png",
-          "alt": "Ảnh sản phẩm: Commerce Outline Icons Full60"
-        },
-        {
-          "file": "commerce-icons-full60-truck-detail.png",
-          "alt": "Ảnh chi tiết sản phẩm: Commerce Outline Icons"
-        }
-      ]
-    },
     "cta": "Xem danh mục icon",
     "storeLinks": [
       {

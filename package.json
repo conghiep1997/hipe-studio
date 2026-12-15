@@ -7,6 +7,6 @@
     "build": "node scripts/build.mjs",
     "preview": "node scripts/preview.mjs",
     "test": "node --test",
-    "verify:ci": "node --test && npm run build && node scripts/check-output.mjs && node scripts/check-http.mjs"
+    "verify:ci": "node --test --test-concurrency=1 && npm run build && node scripts/check-output.mjs && node scripts/check-http.mjs"
   }
 }

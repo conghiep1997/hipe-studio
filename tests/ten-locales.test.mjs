@@ -43,9 +43,10 @@ test('reviewed translations preserve brand and critical financial terms', () => 
 });
 
 test('review badges have complete localized status without version identifiers', () => {
-  const expected = {ja:'レビュー中',de:'In Prüfung',vi:'Bản duyệt',en:'In review'};
-  for (const [locale, label] of Object.entries(expected)) {
-    assert.ok(renderProduct(products[0], locale).includes(`>${label}</span>`));
-    assert.ok(renderProduct(products[1], locale).includes(`>${label}</span>`));
+  const lite = {en:'Lite delivery under review',vi:'Đang xác minh khả năng nhận Lite',es:'Entrega de Lite en revisión',pt:'Entrega do Lite em análise',fr:'Livraison Lite en cours de vérification',de:'Lite-Bereitstellung wird geprüft',ja:'Liteの受け取り方法を確認中',ko:'Lite 제공 여부 확인 중','zh-CN':'正在核实 Lite 的获取方式',hi:'Lite की उपलब्धता की जाँच जारी'};
+  const review = {en:'In review',vi:'Bản duyệt',es:'En revisión',pt:'Em revisão',fr:'En cours de révision',de:'In Prüfung',ja:'レビュー中',ko:'검토 중','zh-CN':'审核中',hi:'समीक्षाधीन'};
+  for (const locale of locales) {
+    assert.ok(renderProduct(products[0], locale).includes(`>${lite[locale]}</span>`));
+    assert.ok(renderProduct(products[1], locale).includes(`>${review[locale]}</span>`));
   }
 });

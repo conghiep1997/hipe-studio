@@ -2,6 +2,14 @@
 export const english = Object.fromEntries(`
 Bản duyệt cục bộ · 18 sản phẩm|Hipe Studio · 18 products
 Candidate cục bộ|Local candidate
+Hipe Studio · 12 sản phẩm|Hipe Studio · 12 products
+Đang xác minh khả năng nhận Lite|Lite delivery under review
+Bản minh họa giao diện; khả năng nhận gói Lite đang chờ xác minh.|Interface illustration; Lite delivery is still being verified.
+Xem listing Lite trên Gumroad|View the Lite listing on Gumroad
+Xem listing Lite trên itch.io|View the Lite listing on itch.io
+Mẫu tương tác bên dưới tính ở trình duyệt và không lưu dữ liệu.|The interactive sample below runs in your browser and does not save data.
+Bản Lite · ảnh xuất trực tiếp từ Excel|Lite · exported directly from Excel
+sản phẩm|products
 Ảnh sản phẩm|Product images
 Ảnh candidate|Candidate images
 Xem ảnh candidate|View candidate images

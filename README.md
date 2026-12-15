@@ -1,6 +1,6 @@
 # Hipe Studio Showcase
 
-Portfolio tĩnh để duyệt 18 trang sản phẩm Hipe Studio. Build chỉ cần Node.js; không cần Niche Forge hay ReelDay sau khi checkout.
+Portfolio tĩnh với 12 trang sản phẩm public cho Hipe Studio. Fixture giữ 18 mục; sáu sản phẩm `Candidate cục bộ` và media liên quan không được xuất bản cho tới khi qua các cổng phát hành. Build chỉ cần Node.js; không cần Niche Forge hay ReelDay sau khi checkout.
 
 ## Rà soát hiện tại
 
@@ -21,7 +21,7 @@ Mở [http://127.0.0.1:4173/](http://127.0.0.1:4173/). `npm run preview` phục 
 npm run verify:ci
 ```
 
-`verify:ci` chạy bộ test, gồm 8 ca oracle; build tạo 180+ route sản phẩm và trang chủ cho 10 ngôn ngữ, so sánh media đầu ra với manifest và kiểm tra HTTP các route, ảnh, module trình duyệt và 404 trên server tạm. Các bước browser đã làm, ảnh trước/sau và phần chưa xác nhận được ghi trong [checklist](docs/review-checklist.md); [bảng đối chiếu nghiệm thu](docs/acceptance-audit.md) liên kết từng yêu cầu với bằng chứng.
+`verify:ci` chạy bộ test, gồm 8 ca oracle; build tạo 120 route sản phẩm và 10 trang chủ theo ngôn ngữ. Kiểm tra xác nhận các ứng viên không có route public, media output chỉ gồm tệp được chọn, media bị loại trả 404, và các route, module trình duyệt, sitemap cùng trang 404 hoạt động trên server tạm. Các bước browser đã làm, ảnh trước/sau và phần chưa xác nhận được ghi trong [checklist](docs/review-checklist.md); [bảng đối chiếu nghiệm thu](docs/acceptance-audit.md) liên kết từng yêu cầu với bằng chứng.
 
 ## Production deployment
 
@@ -37,7 +37,7 @@ The apex certificate currently expires March 15, 2027. Netlify support can separ
 
 English is the default at `/` and `/products/[slug]/`; Vietnamese is under `/vi/`. The local build also generates Spanish, Portuguese, French, German, Japanese, Korean, Simplified Chinese and Hindi routes. The header switcher keeps the current product. Vietnamese source copy stays in `content/fixtures/products.json` and the templates; translation modules supply the other locales, including demo labels and feedback. Product names stay the same. Local generation is not proof that every locale is published or editorially reviewed.
 
-Builds generate canonical URLs, reciprocal hreflang links across 10 languages (with x-default), and `dist/sitemap.xml` with all 180+ public pages. Set `SITE_URL` to the production origin when building if it differs from `https://www.hipestudio.abrdns.com`. Use the same value when running `scripts/check-output.mjs`. Neither 404 page is indexed in the sitemap.
+Builds generate canonical URLs, reciprocal hreflang links across 10 languages (with x-default), and `dist/sitemap.xml` with 130 localized URLs: 12 product pages and one homepage per locale. Set `SITE_URL` to the production origin when building if it differs from `https://www.hipestudio.abrdns.com`. Use the same value when running `scripts/check-output.mjs`. Neither 404 page is indexed in the sitemap.
 
 Product `storeLinks` contain the destination URL and Vietnamese button label, with an English translation in the dictionary. Store buttons append `utm_source=hipe-showcase`, `utm_medium=web`, and the product's `utmCampaign` (or slug). The Lite email form remains a local demo.
 
@@ -54,7 +54,7 @@ Kiểm thử gồm logic CSV/prompt/validation, adapter trình duyệt với DOM
 
 - `content/fixtures/products.json`: danh mục, trạng thái và ví dụ concept.
 - `content/media-sources.json`: danh sách cho phép build, nguồn, hash và phạm vi chia sẻ của ảnh/video.
-- `content/media/`: media showcase đã chọn và logo Hipe Studio do người dùng cung cấp; không có workbook hoặc phụ thuộc đường dẫn nguồn.
+- `content/media/`: ảnh/video đã duyệt chia sẻ, media review local-only và logo Hipe Studio do người dùng cung cấp; build chỉ chép các tệp được `src/public-catalog.mjs` chọn. Không có workbook hoặc phụ thuộc đường dẫn nguồn trong public build.
 - `src/`: template, CSS và phép tính độc lập.
 - `assets/fonts/`: Be Vietnam Pro subset cho Latin và tiếng Việt, kèm SIL OFL 1.1.
 - `scripts/build.mjs`: chỉ chép media có trong manifest vào `dist/`.
@@ -63,7 +63,7 @@ Thêm sản phẩm bằng slug mới trong `content/fixtures/products.json`, kha
 
 ## Trạng thái nội dung
 
-Shop Profit Calculator và Product Image Batch Kit là Bản duyệt v1.0.0; Budget là Bản duyệt RC5; các trang sản phẩm còn lại giữ nguyên nhóm và trạng thái trong fixture. Sáu SKU bổ sung (Laser, Reseller, Home Bakery, Marketplace, Shopify và Dev Utility) được gắn nhãn Candidate cục bộ; đây là trang media review, không xác nhận phát hành, package người mua, quyền hay nghiệm thu. Candidate CLI được ghi rõ là output replay; Dev Utility chỉ có ảnh khớp package mới nhất, không gắn video từ candidate cũ. Ví dụ PDF 12 trang của Product Listing AI Playbook dựa trên `products/product-listing-ai-playbook/examples/prebuild-sample-cases.md` trong Niche Forge; đây là bản biên tập mẫu, không phải đầu ra của công cụ đã phát hành. Ảnh ReelDay review chưa được đưa vào bản build; quy trình hiển thị bằng sơ đồ minh họa. Trang Image Batch dùng minh họa giao diện có nhãn, không gọi đó là ảnh chụp ứng dụng. Showcase không có checkout, tài khoản, telemetry hay upload.
+Shop Profit Calculator, Product Image Batch Kit, Product Listing AI Playbook và Indie Launch Directory được gắn trạng thái “Đang xác minh khả năng nhận Lite”; website không còn CTA dẫn sang gói Pro cho các SKU này. Các listing bán hàng bên ngoài chưa được sửa, và khả năng giao Lite vẫn cần xác minh. Các trang public còn lại giữ nhóm và trạng thái trong fixture. Sáu SKU bổ sung (Laser, Reseller, Home Bakery, Marketplace, Shopify và Dev Utility) vẫn là `Candidate cục bộ` và không có route/media trong build public cho tới khi quyền, tier, package buyer và review được xác nhận. Media candidate được giữ ở nguồn và manifest để duyệt nội bộ; candidate CLI được ghi rõ là output replay. Showcase không có checkout, tài khoản, telemetry hay upload.
 
 ## Repo
 
@@ -76,4 +76,4 @@ Shop Profit Calculator và Product Image Batch Kit là Bản duyệt v1.0.0; Bud
 
 - Added six local candidate routes for Laser & 3D Print Quote, Reseller Profit Tax Tracker, Home Bakery Costing Tracker, Marketplace Profit Calculator, Shopify Net Profit Calculator, and Dev Local Utility Kit. The latter shows only images verified against its latest package candidate; an older video was excluded.
 - Added 25 image/video assets with per-file SHA-256, source, package basis, sharing limits and role in content/media-sources.json. Captions identify the CLI output replays and the app/workbook mismatch where applicable.
-- Product routes now total 18 (180 localized product routes). This source update is not a release or deployment; review, rights, tier, buyer parity and publishing gates remain open for the local candidates.
+- Source fixture has 18 entries, but `src/public-catalog.mjs` keeps the six local candidates out of the 12-page public catalog and excludes their assets. No product is marked DONE by the presence of media; review, rights, tier, buyer parity and publishing gates remain open for local candidates.

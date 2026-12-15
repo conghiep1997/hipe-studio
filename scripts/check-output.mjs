@@ -3,12 +3,18 @@ import { readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { locales, localePath, siteOrigin } from '../src/i18n.mjs';
+import { selectPublicMedia, selectPublicProducts } from '../src/public-catalog.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../dist');
-const products = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
+const catalog = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
+const products = selectPublicProducts(catalog);
 const manifest = JSON.parse(await readFile(new URL('../content/media-sources.json', import.meta.url), 'utf8'));
-assert.deepEqual((await readdir(path.join(root, 'media'))).sort(), manifest.map(({ file }) => file).sort(), 'media output differs from manifest');
+const media = selectPublicMedia(products, manifest);
+assert.deepEqual((await readdir(path.join(root, 'media'))).sort(), media.map(({ file }) => file).sort(), 'public media output differs from the selected catalog media');
 assert.deepEqual((await readdir(path.join(root, 'products'))).sort(), products.map(({ slug }) => slug).sort(), 'product routes differ from catalog');
+assert.equal(catalog.length, 18, 'source catalog changed unexpectedly');
+assert.equal(products.length, 12, 'public catalog must contain only the 12 reviewed pages');
+assert.ok(catalog.filter(({ stage }) => stage === 'Candidate cục bộ').every(({ slug }) => !products.some((product) => product.slug === slug)), 'local candidate leaked into the public catalog');
 for (const route of ['index.html','404.html',...products.map(({ slug }) => `products/${slug}/index.html`)]) assert.ok((await stat(path.join(root, route))).isFile(), `missing route ${route}`);
 const expected = new Set(['index.html','404.html','site.css','shop-profit.mjs','shop-profit-demo.mjs','product-page.mjs','product-demos.mjs','i18n.mjs','translations-en.mjs','translations-extra.mjs','products','media','assets',...locales.filter(l => l !== 'en').map(l => l.toLowerCase()),'sitemap.xml','googledf11d98c074555f6.html','google08c273990796fafe.html']);
 assert.deepEqual((await readdir(root)).sort(), [...expected].sort());
@@ -26,6 +32,9 @@ for (const locale of locales) {
     assert.match(html, /\/media\/hipe-studio\.png/, 'brand image missing');
     assert.ok(html.includes(`<link rel="canonical" href="${origin}${localizedRoute}">`));
     for (const lang of [...locales, 'x-default']) assert.ok(html.includes(`hreflang="${lang}" href="${origin}${localePath(route, lang)}"`));
+    const footer = html.match(/<footer class="site-footer">[\s\S]*?<p>([^<]+)<\/p>/)?.[1] || '';
+    assert.ok(footer.includes('Hipe Studio') && footer.includes('12'), `${localizedRoute}: incorrect public product count`);
+    for (const candidate of catalog.filter(({ stage }) => stage === 'Candidate cục bộ')) assert.ok(!html.includes(`/products/${candidate.slug}/`), `${localizedRoute}: candidate link leaked`);
     assert.ok(sitemap.includes(`<loc>${origin}${localizedRoute}</loc>`));
     for (const [, href] of html.matchAll(/href="(\/[^"#]*)(?:#[^"]*)?"/g)) {
       const file = href.endsWith('/') ? `${href}index.html` : href;

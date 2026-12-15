@@ -108,7 +108,7 @@ test('store buttons retain destinations, include campaign tracking, and use loca
         assert.equal(url.searchParams.get('utm_source'), 'hipe-showcase');
         assert.equal(url.searchParams.get('utm_medium'), 'web');
         assert.equal(url.searchParams.get('utm_campaign'), product.utmCampaign || product.slug);
-        assert.match(action[2], locale === 'en' ? /Buy|Download/ : /Mua|Tải/);
+        assert.match(action[2], locale === 'en' ? /Buy|Download|View/ : /Mua|Tải|Xem/);
       }
     }
   }
