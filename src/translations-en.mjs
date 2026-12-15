@@ -1,5 +1,26 @@
 // Vietnamese is the source copy. Keys stay stable so the original text is preserved.
 export const english = Object.fromEntries(`
+Bản duyệt cục bộ · 18 sản phẩm|Hipe Studio · 18 products
+Candidate cục bộ|Local candidate
+Ảnh sản phẩm|Product images
+Ảnh candidate|Candidate images
+Xem ảnh candidate|View candidate images
+Video candidate|Candidate video
+App candidate|Candidate app
+CLI output replay|CLI output replay
+Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.|Local media review candidate; this page does not confirm release, buyer package, usage rights, or acceptance.
+Candidate calculator báo giá việc cắt/khắc laser và in 3D.|Candidate calculator for laser cutting, engraving, and 3D-print quotes.
+Candidate app theo dõi lợi nhuận và thuế cho người bán lại.|Candidate app for tracking reseller profit and tax data.
+Candidate app tính giá vốn công thức và theo dõi đơn bánh.|Candidate app for recipe costing and bakery order tracking.
+Candidate Python CLI tính lợi nhuận marketplace.|Candidate Python CLI for marketplace profit calculations.
+Candidate Python CLI phân tích lợi nhuận, MER và ROAS.|Candidate Python CLI for profit, MER, and ROAS analysis.
+Candidate Pro xác minh tệp cục bộ, manifest và output.|Candidate Pro utility for validating local files, manifests, and outputs.
+Calculator candidate cục bộ; package buyer, quyền media và review độc lập còn mở.|Local calculator candidate; buyer package, media rights, and independent review remain open.
+App candidate; workbook Lite/Pro là deliverable riêng, mapping và buyer delivery còn mở.|App candidate; Lite/Pro workbooks are separate deliverables, and buyer mapping remains open.
+App candidate; video không đại diện workbook Lite/Pro, Excel và buyer parity còn mở.|App candidate; this video does not represent the Lite/Pro workbook, and Excel and buyer parity remain open.
+CLI output replay, không phải terminal native hay browser UI; fee profile chỉ minh họa.|CLI output replay, not a native terminal capture or browser UI; fee profiles are illustrative.
+CLI output replay, không phải terminal native hay Shopify live; số liệu mẫu.|CLI output replay, not a native terminal capture or live Shopify connection; figures are samples.
+Ảnh Pro candidate mới nhất; không có video khớp hash này, clip cũ đã loại.|Latest Pro candidate images; no video matches this hash, so the older clip was excluded.
 Ảnh và video|Images and video
 Video thao tác|Operations video
 Ảnh sản phẩm:|Product image:
@@ -58,7 +79,6 @@ Dựng video|Render video
 Theo dõi tiến trình|Track progress
 Nhận MP4|Get the MP4
 Xem và duyệt|Watch and review
-Bản duyệt cục bộ · 12 sản phẩm|Hipe Studio · 12 products
 Hipe Studio, trang chủ|Hipe Studio, home
 Điều hướng chính|Main navigation
 Ảnh Excel thật của Shop Profit Calculator Lite|Actual Excel screenshot of Shop Profit Calculator Lite

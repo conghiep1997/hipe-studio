@@ -46,3 +46,10 @@ See the cross-destination evidence in Niche Forge: distribution/portfolio/websit
 - Each new file is listed with its source and SHA-256 in content/media-sources.json. Video captions keep the scope visible: synthetic examples, Lite/Pro, dated snapshots, and the Full60 asset preview are identified accurately.
 - Several source assets remain local review candidates or do not match every currently listed store package. The source has not been deployed, and the formal release status remains unchanged.
 - JavaScript syntax, JSON parsing and referenced-file/manifest consistency checks passed. The full test/build/HTTP verification is pending. Cloudflare Pages deployment and production recheck: not performed.
+
+## Expanded local media catalog — 15 December 2026
+
+- Added six local candidate routes for Laser & 3D Print Quote, Reseller Profit Tax Tracker, Home Bakery Costing Tracker, Marketplace Profit Calculator, Shopify Net Profit Calculator and Dev Local Utility Kit.
+- Added 25 image/video files with source paths, package basis, sharing limits and SHA-256 records. Marketplace and Shopify media are labeled CLI output replays. Reseller and Home Bakery pages identify their app/workbook delivery mismatch. Dev Utility shows images for the latest candidate only; its earlier video was excluded.
+- The catalog now has 18 product pages. This is a local showcase update; no listing was changed and no deployment or release is claimed. Rights, tier, buyer delivery, independent review and publishing gates remain open for candidate SKUs.
+- Full test/build/HTTP verification and production recheck remain pending.

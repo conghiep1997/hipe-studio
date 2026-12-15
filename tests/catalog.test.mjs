@@ -25,9 +25,9 @@ test('all seven confirmed Payhip destinations are present in the catalog', () =>
   assert.ok(!csv.storeLinks?.some(({ url }) => url === 'https://payhip.com/b/LRxzE'));
 });
 
-test('catalog has twelve unique product routes and correct review states', () => {
-  assert.equal(products.length, 12);
-  assert.equal(new Set(products.map(({ slug }) => slug)).size, 12);
+test('catalog has eighteen unique product routes and correct review states', () => {
+  assert.equal(products.length, 18);
+  assert.equal(new Set(products.map(({ slug }) => slug)).size, 18);
   assert.equal(products[0].stage, 'Bản duyệt v1.0.0');
   assert.equal(products[1].stage, 'Bản duyệt RC5');
   const concepts = products.filter(({ group }) => group === 'Concept đang phát triển');
@@ -44,7 +44,7 @@ test('every referenced media file exists in the explicit share manifest', async 
   const listed = new Set(manifest.map(({ file }) => file));
   assert.equal(listed.size, manifest.length, 'duplicate media manifest entry');
   assert.ok([...listed].every((file) => /^[a-z0-9-]+\.(png|jpg|mp4)$/.test(file)), 'unsafe media filename');
-  const showcaseFiles = products.flatMap(({ showcaseMedia }) => showcaseMedia ? [showcaseMedia.video, showcaseMedia.poster, ...(showcaseMedia.images || []).map(({ file }) => file)] : []);
+  const showcaseFiles = products.flatMap(({ showcaseMedia }) => showcaseMedia ? [...(showcaseMedia.video ? [showcaseMedia.video] : []), ...(showcaseMedia.poster ? [showcaseMedia.poster] : []), ...(showcaseMedia.images || []).map(({ file }) => file)] : []);
   const used = new Set([...products.flatMap(({ media = [] }) => media), ...showcaseFiles, ...manifest.filter(({ role }) => role === 'brand').map(({ file }) => file)]);
   assert.deepEqual([...used].filter((file) => !listed.has(file)), []);
   assert.deepEqual([...listed].filter((file) => !used.has(file)), []);
@@ -59,6 +59,10 @@ import { renderHome, renderNotFound, renderProduct } from '../src/templates.mjs'
 test('each product action points to its own visible demonstration', () => {
   for (const product of products) {
     const html = renderProduct(product);
+    if (product.showcaseMedia && !product.cta && !product.demoKind) {
+      assert.ok(html.includes('id="showcase-media"'), `${product.slug}: missing media section`);
+      continue;
+    }
     const expected = product.demoKind === 'shop-profit' ? 'demo' : product.slug === 'irregular-income-budget-2027' ? 'walkthrough' : product.slug === 'product-image-batch-kit' ? 'input-example' : product.slug === 'reelday-studio' ? 'reelday-flow' : 'example';
     assert.ok(html.includes(`href="#${expected}"`), `${product.slug}: missing action`);
     assert.ok(html.includes(`id="${expected}"`), `${product.slug}: missing target`);

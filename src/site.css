@@ -183,6 +183,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #176b
 .showcase-media-video video:focus-visible { outline:3px solid #a74308; outline-offset:3px; }
 .showcase-media-video figcaption { margin-top:10px; max-width:76ch; font-size:14px; }
 .showcase-media-images { display:grid; grid-template-columns:minmax(0,1fr); gap:14px; }
+.showcase-media-grid-images-only .showcase-media-images { grid-column:1/-1; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
 .showcase-media-image img { background:#f2f5f8; }
 .showcase-media-image figcaption { margin-top:5px; font-size:12px; }
 @media(max-width:760px) { .showcase-media-grid { grid-template-columns:minmax(0,1fr); gap:16px; } .showcase-media-images { grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); } }

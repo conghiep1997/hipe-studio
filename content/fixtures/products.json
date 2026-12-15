@@ -353,5 +353,191 @@
       "Xem hoặc tải MP4 để duyệt trước khi tự đăng"
     ],
     "cta": "Xem quy trình dựng video"
+  },
+  {
+    "slug": "laser-3d-quote-calculator",
+    "name": "Laser & 3D Print Quote Calculator",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Candidate cục bộ",
+    "utmCampaign": "laser-3d-quote-calculator",
+    "summary": "Candidate calculator báo giá việc cắt/khắc laser và in 3D.",
+    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "media": [],
+    "showcaseMedia": {
+      "video": "laser-quote-operations.mp4",
+      "poster": "laser-quote-focus.png",
+      "caption": "Calculator candidate cục bộ; package buyer, quyền media và review độc lập còn mở.",
+      "images": [
+        {
+          "file": "laser-quote-live.png",
+          "alt": "Laser quote calculator live quote screen"
+        },
+        {
+          "file": "laser-quote-focus.png",
+          "alt": "Laser quote calculator result focus"
+        },
+        {
+          "file": "laser-quote-zoom-out.png",
+          "alt": "Laser quote calculator zoomed-out overview"
+        },
+        {
+          "file": "laser-quote-reset.png",
+          "alt": "Laser quote calculator reset state"
+        }
+      ],
+      "label": "Video candidate"
+    }
+  },
+  {
+    "slug": "reseller-profit-tax-tracker",
+    "name": "Reseller Profit Tax Tracker",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Candidate cục bộ",
+    "utmCampaign": "reseller-profit-tax-tracker",
+    "summary": "Candidate app theo dõi lợi nhuận và thuế cho người bán lại.",
+    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "media": [],
+    "showcaseMedia": {
+      "video": "reseller-profit-operations.mp4",
+      "poster": "reseller-profit-focus.png",
+      "caption": "App candidate; workbook Lite/Pro là deliverable riêng, mapping và buyer delivery còn mở.",
+      "images": [
+        {
+          "file": "reseller-profit-after-sale.png",
+          "alt": "Reseller profit tracker after-sale screen"
+        },
+        {
+          "file": "reseller-profit-focus.png",
+          "alt": "Reseller profit tracker profit detail"
+        }
+      ],
+      "label": "App candidate"
+    }
+  },
+  {
+    "slug": "home-bakery-costing-tracker",
+    "name": "Home Bakery Costing Tracker",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Candidate cục bộ",
+    "utmCampaign": "home-bakery-costing-tracker",
+    "summary": "Candidate app tính giá vốn công thức và theo dõi đơn bánh.",
+    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "media": [],
+    "showcaseMedia": {
+      "video": "bakery-operations-review.mp4",
+      "poster": "bakery-calculation-focus.png",
+      "caption": "App candidate; video không đại diện workbook Lite/Pro, Excel và buyer parity còn mở.",
+      "images": [
+        {
+          "file": "bakery-full-preview.png",
+          "alt": "Home Bakery costing app full preview"
+        },
+        {
+          "file": "bakery-calculation-focus.png",
+          "alt": "Home Bakery recipe calculation detail"
+        },
+        {
+          "file": "bakery-zoom-in-focus.png",
+          "alt": "Home Bakery close-up workflow"
+        },
+        {
+          "file": "bakery-zoom-out-overview.png",
+          "alt": "Home Bakery full workflow overview"
+        }
+      ],
+      "label": "App candidate"
+    }
+  },
+  {
+    "slug": "dev-local-utility-kit",
+    "name": "Dev Local Utility Kit",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Candidate cục bộ",
+    "utmCampaign": "dev-local-utility-kit",
+    "summary": "Candidate Pro xác minh tệp cục bộ, manifest và output.",
+    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "media": [],
+    "showcaseMedia": {
+      "caption": "Ảnh Pro candidate mới nhất; không có video khớp hash này, clip cũ đã loại.",
+      "images": [
+        {
+          "file": "dev-utility-bytes-320.png",
+          "alt": "Dev Local Utility Kit narrow bytes column"
+        },
+        {
+          "file": "dev-utility-bytes-1280.png",
+          "alt": "Dev Local Utility Kit wide bytes column"
+        }
+      ],
+      "label": "Ảnh candidate"
+    }
+  },
+  {
+    "slug": "marketplace-profit-calculator",
+    "name": "Marketplace Profit Calculator",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Candidate cục bộ",
+    "utmCampaign": "marketplace-profit-calculator",
+    "summary": "Candidate Python CLI tính lợi nhuận marketplace.",
+    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "media": [],
+    "showcaseMedia": {
+      "video": "marketplace-cli-output-replay.mp4",
+      "poster": "marketplace-cli-overview.png",
+      "caption": "CLI output replay, không phải terminal native hay browser UI; fee profile chỉ minh họa.",
+      "images": [
+        {
+          "file": "marketplace-cli-overview.png",
+          "alt": "Marketplace Profit Calculator CLI output overview"
+        },
+        {
+          "file": "marketplace-cli-result-focus.png",
+          "alt": "Marketplace Profit Calculator result focus"
+        },
+        {
+          "file": "marketplace-cli-zoom-in.png",
+          "alt": "Marketplace Profit Calculator zoom-in output"
+        },
+        {
+          "file": "marketplace-cli-zoom-out.png",
+          "alt": "Marketplace Profit Calculator zoom-out output"
+        }
+      ],
+      "label": "CLI output replay"
+    }
+  },
+  {
+    "slug": "shopify-net-profit-calculator",
+    "name": "Shopify Net Profit Calculator",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Candidate cục bộ",
+    "utmCampaign": "shopify-net-profit-calculator",
+    "summary": "Candidate Python CLI phân tích lợi nhuận, MER và ROAS.",
+    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "media": [],
+    "showcaseMedia": {
+      "video": "shopify-cli-output-replay.mp4",
+      "poster": "shopify-cli-overview.png",
+      "caption": "CLI output replay, không phải terminal native hay Shopify live; số liệu mẫu.",
+      "images": [
+        {
+          "file": "shopify-cli-overview.png",
+          "alt": "Shopify Net Profit Calculator CLI output overview"
+        },
+        {
+          "file": "shopify-cli-result-focus.png",
+          "alt": "Shopify Net Profit Calculator result focus"
+        },
+        {
+          "file": "shopify-cli-zoom-in.png",
+          "alt": "Shopify Net Profit Calculator zoom-in output"
+        },
+        {
+          "file": "shopify-cli-zoom-out.png",
+          "alt": "Shopify Net Profit Calculator zoom-out output"
+        }
+      ],
+      "label": "CLI output replay"
+    }
   }
 ]
