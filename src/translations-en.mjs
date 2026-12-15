@@ -4,9 +4,14 @@ Bản duyệt cục bộ · 18 sản phẩm|Hipe Studio · 18 products
 Candidate cục bộ|Local candidate
 Hipe Studio · 12 sản phẩm|Hipe Studio · 12 products
 Đang xác minh khả năng nhận Lite|Lite delivery under review
+Đang bổ sung ảnh/video sản phẩm|Product images and video are being prepared
+Đang xác minh giấy phép và media|License and media are under review
+Đang xác minh gói giao|Delivery package is under review
 Bản minh họa giao diện; khả năng nhận gói Lite đang chờ xác minh.|Interface illustration; Lite delivery is still being verified.
 Xem listing Lite trên Gumroad|View the Lite listing on Gumroad
 Xem listing Lite trên itch.io|View the Lite listing on itch.io
+Xem listing trên Payhip|View the Payhip listing
+Mua trên itch.io|View on itch.io
 Mẫu tương tác bên dưới tính ở trình duyệt và không lưu dữ liệu.|The interactive sample below runs in your browser and does not save data.
 Bản Lite · ảnh xuất trực tiếp từ Excel|Lite · exported directly from Excel
 sản phẩm|products
@@ -304,6 +309,13 @@ Xem trước rồi chạy|Preview, then run
 Ảnh gốc được giữ nguyên; xem tên và trạng thái từng tệp trước khi tạo bản sao.|Originals are preserved; review each filename and status before creating copies.
 Danh mục có 60 kênh, thông tin đối tượng, phí, yêu cầu và đường dẫn gửi; dữ liệu là bản snapshot cố định.|The directory contains 60 channels with audience, fee, requirements, and submission details; it is a fixed snapshot.
 Gồm 10 SVG có thể chỉnh sửa và hướng dẫn sử dụng cho các giao diện thương mại.|Includes 10 editable SVG icons and a setup guide for commerce interfaces.
+Bản Lite có 10 kênh; listing Pro giới thiệu 60 kênh.|Lite has 10 channels; the Pro listing presents 60.
+Bản Lite có 10 điểm đến. Bản Pro có 60 điểm đến theo listing riêng; khả năng nhận gói Pro vẫn đang được xác minh. Dữ liệu là snapshot cố định, nên cần kiểm tra phí, điều kiện và đường dẫn trước khi gửi.|Lite contains 10 destinations. Pro contains 60 destinations according to its separate listing; Pro delivery is still being verified. The data is a fixed snapshot, so check fees, requirements, and links before submitting.
+Các cột trong bản Lite|Lite data columns
+Bộ 10 icon nét mảnh cho giao diện thương mại điện tử.|A set of 10 thin-line icons for ecommerce interfaces.
+Gồm 10 SVG có thể chỉnh sửa và hướng dẫn sử dụng. Điều khoản về quyền sử dụng thương mại và phân phối lại chưa được chốt; hãy xác minh giấy phép trước khi dùng trong sản phẩm thương mại.|Includes 10 editable SVG icons and a setup guide. Commercial-use and redistribution terms are not finalized; verify the license before using these in a commercial product.
+Bộ starter kỹ thuật cho luồng giao sản phẩm số bằng Python và SQLite.|A technical starter for digital product delivery flows using Python and SQLite.
+Gói gồm mã nguồn, schema, tài liệu và kiểm thử cục bộ với dữ liệu mô phỏng; yêu cầu Python 3.12 trở lên. Đây không phải dịch vụ đã triển khai; tích hợp thanh toán, email, lưu trữ tệp và giao hàng cho khách chưa được nghiệm thu. Sơ đồ bên dưới chỉ minh họa trạng thái đơn.|The package includes source code, a schema, documentation, and local tests with synthetic data; it requires Python 3.12 or later. This is not a deployed service; payment, email, file storage, and customer delivery integrations have not been accepted. The diagram below only illustrates order states.
 audience — đối tượng|audience — audience
 price_status — trạng thái phí|price_status — fee status
 requirements — yêu cầu|requirements — requirements
