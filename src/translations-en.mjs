@@ -6,7 +6,7 @@ Hipe Studio · 12 sản phẩm|Hipe Studio · 12 products
 Đang xác minh khả năng nhận Lite|Lite delivery under review
 Đang bổ sung ảnh/video sản phẩm|Product images and video are being prepared
 Đang xác minh giấy phép và media|License and media are under review
-Đang xác minh gói giao|Delivery package is under review
+Đang xác minh gói giao và media|Delivery package and media are under review
 Bản minh họa giao diện; khả năng nhận gói Lite đang chờ xác minh.|Interface illustration; Lite delivery is still being verified.
 Xem listing Lite trên Gumroad|View the Lite listing on Gumroad
 Xem listing Lite trên itch.io|View the Lite listing on itch.io

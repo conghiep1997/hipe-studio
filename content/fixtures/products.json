@@ -214,7 +214,7 @@
     "slug": "digital-download-starter",
     "name": "Digital Download Starter Kit",
     "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao",
+    "stage": "Đang xác minh gói giao và media",
     "visibility": "public",
     "summary": "Bộ starter kỹ thuật cho luồng giao sản phẩm số bằng Python và SQLite.",
     "body": "Gói gồm mã nguồn, schema, tài liệu và kiểm thử cục bộ với dữ liệu mô phỏng; yêu cầu Python 3.12 trở lên. Đây không phải dịch vụ đã triển khai; tích hợp thanh toán, email, lưu trữ tệp và giao hàng cho khách chưa được nghiệm thu. Sơ đồ bên dưới chỉ minh họa trạng thái đơn.",
